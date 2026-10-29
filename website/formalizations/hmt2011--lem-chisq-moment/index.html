@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moment bound for a chi-square variable · FARMS</title><meta name="description" content="The source bounds the Lq moment of a chi-square variable by its degrees of freedom plus q.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Moment bound for a chi-square variable · FARMS"><meta property="og:description" content="The source bounds the Lq moment of a chi-square variable by its degrees of freedom plus q."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Lemma · Statement with omitted proof</span></div>
+<h1>Moment bound for a chi-square variable</h1><p class="lead">The source bounds the Lq moment of a chi-square variable by its degrees of freedom plus q.</p>
+<p class="source-line"><a href="https://doi.org/10.1137/090771806">Halko, Martinsson &amp; Tropp ↗</a><br>Source label: lem:chisq-moment</p>
+<div class="actions"><a class="button" href="../../artifacts/hmt2011--lem-chisq-moment.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The source bounds the Lq moment of a chi-square variable by its degrees of freedom plus q.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="double-struck">E</mi><mi mathvariant="normal">∣</mi><mi mathvariant="normal">Ξ</mi><msup><mi mathvariant="normal">∣</mi><mi>q</mi></msup><msup><mo stretchy="false">)</mo><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mi>q</mi></mrow></msup><mo>≤</mo><mi>k</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">(\mathbb E|\Xi|^q)^{1/q}\le k+q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.188em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathbb">E</span><span class="mord">∣Ξ</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span></span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>Ξ has a chi-square law with k degrees of freedom, and q ≥ 1.</li></ul>
+<h3>Source</h3><p class="small">Halko, Martinsson &amp; Tropp. Finding structure with randomness.</p><p class="small">Source label: lem:chisq-moment</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem chisq_moment
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (k : ℕ) (Ξ : Ω → ℝ)
+    (hΞ : ProbabilityTheory.HasLaw Ξ
+      (ProbabilityTheory.gammaMeasure ((k : ℝ) / 2) (1 / 2)) P)
+    (q : ℝ) (hq : 1 ≤ q) :
+    LqNorm P Ξ q ≤ ENNReal.ofReal ((k : ℝ) + q) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.HMT2011ChisqMoment
+
+/-- The source&#x27;s `L_q` norm of a random variable `Z`:
+`E^q(Z) = (E |Z|^q)^{1/q}`, for `q ≥ 1`. It is written with the lower Lebesgue integral
+in `ℝ≥0∞`, so the value is the genuine (possibly infinite) `L_q` norm and not a junk
+value of a Bochner integral for a non-integrable function. -/
+noncomputable def LqNorm {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    (Z : Ω → ℝ) (q : ℝ) : ℝ≥0∞ :=
+  (∫⁻ ω, ENNReal.ofReal |Z ω| ^ q ∂P) ^ (1 / q)
+
+/-- HMT 2011, Lemma (lem:chisq-moment): let `Ξ` be a `χ²` variate with `k` degrees of
+freedom. For `q ≥ 1`, `E^q(Ξ) ≤ k + q`.
+
+The `χ²` law with `k` degrees of freedom is realized as the Gamma law with shape `k/2`
+and rate `1/2`. -/
+theorem chisq_moment
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (k : ℕ) (Ξ : Ω → ℝ)
+    (hΞ : ProbabilityTheory.HasLaw Ξ
+      (ProbabilityTheory.gammaMeasure ((k : ℝ) / 2) (1 / 2)) P)
+    (q : ℝ) (hq : 1 ≤ q) :
+    LqNorm P Ξ q ≤ ENNReal.ofReal ((k : ℝ) + q) := by
+  sorry
+
+end RNLAPhaseB.HMT2011ChisqMoment
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The chi-square law is represented by a gamma measure with shape k/2 and rate 1/2; the moment is an Lq quantity.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--lem-inv-chisq-moment/">Moment bound for an inverse chi-square variable →</a><a href="../hmt2011--lem-convert-id/">Error bound for SVD via row extraction →</a><a href="../hmt2011--prop-perturb-inv/">Positive semidefinite inverse perturbation inequality →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../hmt2011--prop-bidiag/"><span class="small-caps">Previous statement</span>Bidiagonal representation of a Gaussian matrix →</a><a href="../hmt2011--prop-chisq-moment-exact/"><span class="small-caps">Next statement</span>Exact positive and negative chi-square moments →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

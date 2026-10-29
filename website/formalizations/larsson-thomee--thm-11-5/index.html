@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy stability for symmetric hyperbolic systems · FARMS</title><meta name="description" content="The L2 norm of a symmetric hyperbolic solution is bounded by the initial data and a time-integrated forcing norm.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Energy stability for symmetric hyperbolic systems · FARMS"><meta property="og:description" content="The L2 norm of a symmetric hyperbolic solution is bounded by the initial data and a time-integrated forcing norm."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Energy stability for symmetric hyperbolic systems</h1><p class="lead">The L2 norm of a symmetric hyperbolic solution is bounded by the initial data and a time-integrated forcing norm.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 11.5 · printed p. 178</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-11-5.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The L2 norm of a symmetric hyperbolic solution is bounded by the initial data and a time-integrated forcing norm.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup></msub><mo>≤</mo><mi>C</mi><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mi mathvariant="normal">∥</mi><mi>v</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup></msub><mo>+</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><mi mathvariant="normal">∥</mi><mi>f</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><msubsup><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup><mn>2</mn></msubsup><mtext> </mtext><mi>d</mi><mi>s</mi><msup><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><mo separator="true">,</mo><mspace width="1em"/><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>T</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u(t)\|_{L^2}\le C(T)\Bigl(\|v\|_{L^2}+\bigl(\int_0^T\|f(s)\|_{L^2}^2\,ds\bigr)^{1/2}\Bigr),\quad 0\le t\le T.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mclose">)</span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.5032em;vertical-align:-0.9119em;"></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5912em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.4306em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2694em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span><span class="mclose"><span class="mclose"><span class="delimsizing size1">)</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.1279em;"><span style="top:-3.3029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/2</span></span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing size2">)</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>Symmetric principal matrices, smooth bounded coefficients and data, a nonnegative time horizon, and the stated decay at spatial infinity.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 11.5 · printed p. 178</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem energy_estimate (d N : ℕ)
+    (A : Fin d → Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (B : Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (hAsymm : ∀ j p, (A j p).IsSymm)
+    (hA : ∀ j a b, SmoothBounded (fun p =&gt; A j p a b))
+    (hB : ∀ a b, SmoothBounded (fun p =&gt; B p a b))
+    (T : ℝ) (hT : 0 ≤ T) :
+    ∃ C : NNReal, ∀ (f : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N))
+      (v : Euclidean d → EuclideanSpace ℝ (Fin N))
+      (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N)),
+      SmoothBounded f → SmoothBounded v →
+      IsSolution11_21 A B f v u → SmallForLargeX T u →
+      ∀ t ∈ Set.Icc (0 : ℝ) T,
+        eLpNorm (fun x =&gt; u (x, t)) 2 volume ≤
+          (C : ℝ≥0∞) * (eLpNorm v 2 volume +
+            (∫⁻ s in Set.Icc (0 : ℝ) T,
+              eLpNorm (fun x =&gt; f (x, s)) 2 volume ^ 2) ^ (1 / 2 : ℝ)) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm11_5
+
+/-- &quot;Depending smoothly and boundedly on its variables&quot;: smooth, with every derivative bounded (C_b^∞). -/
+def SmoothBounded {E Y : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    [NormedAddCommGroup Y] [NormedSpace ℝ Y] (F : E → Y) : Prop :=
+  ContDiff ℝ (⊤ : ℕ∞) F ∧ ∀ k : ℕ, ∃ M : ℝ, ∀ p, ‖iteratedFDeriv ℝ k F p‖ ≤ M
+
+/-- Classical time derivative ∂u/∂t at (x,t). -/
+def timeDeriv {d N : ℕ} (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N))
+    (p : Euclidean d × ℝ) : EuclideanSpace ℝ (Fin N) :=
+  fderiv ℝ u p (0, 1)
+
+/-- Classical spatial partial derivative ∂u/∂x_j at (x,t). -/
+def spaceDeriv {d N : ℕ} (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N)) (j : Fin d)
+    (p : Euclidean d × ℝ) : EuclideanSpace ℝ (Fin N) :=
+  fderiv ℝ u p (EuclideanSpace.single j 1, 0)
+
+/-- u is a (classical) solution of (11.21):
+∂u/∂t + Σ_j A_j ∂u/∂x_j + B u = f in ℝ^d × ℝ_+, u(·,0) = v in ℝ^d. -/
+def IsSolution11_21 {d N : ℕ}
+    (A : Fin d → Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (B : Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (f : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N))
+    (v : Euclidean d → EuclideanSpace ℝ (Fin N))
+    (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N)) : Prop :=
+  ContinuousOn u (Set.univ ×ˢ Set.Ici 0) ∧
+  ContDiffOn ℝ 1 u (Set.univ ×ˢ Set.Ioi 0) ∧
+  (∀ x : Euclidean d, ∀ t : ℝ, 0 &lt; t →
+    timeDeriv u (x, t) + ∑ j, Matrix.toEuclideanLin (A j (x, t)) (spaceDeriv u j (x, t))
+      + Matrix.toEuclideanLin (B (x, t)) (u (x, t)) = f (x, t)) ∧
+  ∀ x : Euclidean d, u (x, 0) = v x
+
+/-- Realization of &quot;solutions are small for large |x| in such a way that the following
+analysis is valid&quot; on [0,T]: u and its first derivatives are dominated, uniformly in
+t ∈ [0,T], by a fixed function in L²(ℝ^d). -/
+def SmallForLargeX {d N : ℕ} (T : ℝ)
+    (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N)) : Prop :=
+  ∃ g : Euclidean d → ℝ, MemLp g 2 volume ∧ ∀ x : Euclidean d,
+    (∀ t ∈ Set.Icc (0 : ℝ) T, ‖u (x, t)‖ ≤ g x) ∧
+    (∀ t ∈ Set.Ioc (0 : ℝ) T,
+      ‖timeDeriv u (x, t)‖ + ∑ j, ‖spaceDeriv u j (x, t)‖ ≤ g x)
+
+/-- Theorem 11.5 (energy estimate for the symmetric hyperbolic system (11.21)).
+For smooth bounded coefficients with A_j symmetric, and each T ≥ 0, there is C = C(T)
+(depending also on the fixed coefficients A_j, B) such that every solution satisfies
+‖u(t)‖ ≤ C(‖v‖ + (∫_0^T ‖f‖² ds)^{1/2}) for 0 ≤ t ≤ T, norms in L²(ℝ^d). Stated in ℝ≥0∞
+so that an infinite right-hand side is not truncated. -/
+theorem energy_estimate (d N : ℕ)
+    (A : Fin d → Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (B : Euclidean d × ℝ → Matrix (Fin N) (Fin N) ℝ)
+    (hAsymm : ∀ j p, (A j p).IsSymm)
+    (hA : ∀ j a b, SmoothBounded (fun p =&gt; A j p a b))
+    (hB : ∀ a b, SmoothBounded (fun p =&gt; B p a b))
+    (T : ℝ) (hT : 0 ≤ T) :
+    ∃ C : NNReal, ∀ (f : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N))
+      (v : Euclidean d → EuclideanSpace ℝ (Fin N))
+      (u : Euclidean d × ℝ → EuclideanSpace ℝ (Fin N)),
+      SmoothBounded f → SmoothBounded v →
+      IsSolution11_21 A B f v u → SmallForLargeX T u →
+      ∀ t ∈ Set.Icc (0 : ℝ) T,
+        eLpNorm (fun x =&gt; u (x, t)) 2 volume ≤
+          (C : ℝ≥0∞) * (eLpNorm v 2 volume +
+            (∫⁻ s in Set.Icc (0 : ℝ) T,
+              eLpNorm (fun x =&gt; f (x, s)) 2 volume ^ 2) ^ (1 / 2 : ℝ)) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm11_5
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The constant is chosen for the coefficients and time horizon before the forcing and solution.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-8-1/">Heat-kernel solution for bounded continuous data →</a><a href="../larsson-thomee--thm-a-3/">Lax–Milgram existence and energy bound →</a><a href="../larsson-thomee--thm-2-2/">Supremum-norm stability in one dimension →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-11-3/"><span class="small-caps">Previous statement</span>Wave energy inside a backward cone →</a><a href="../larsson-thomee--lem-12-1/"><span class="small-caps">Next statement</span>Contractive symbols from positive matrix weights →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

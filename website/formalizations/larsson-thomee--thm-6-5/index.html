@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Min–max characterization of Dirichlet eigenvalues · FARMS</title><meta name="description" content="The nth Dirichlet eigenvalue is characterized by the smallest worst-case Rayleigh quotient over n-dimensional trial spaces.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Min–max characterization of Dirichlet eigenvalues · FARMS"><meta property="og:description" content="The nth Dirichlet eigenvalue is characterized by the smallest worst-case Rayleigh quotient over n-dimensional trial spaces."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Min–max characterization of Dirichlet eigenvalues</h1><p class="lead">The nth Dirichlet eigenvalue is characterized by the smallest worst-case Rayleigh quotient over n-dimensional trial spaces.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 6.5 · printed p. 84</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-6-5.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The nth Dirichlet eigenvalue is characterized by the smallest worst-case Rayleigh quotient over n-dimensional trial spaces.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>λ</mi><mi>n</mi></msub><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mstyle scriptlevel="1"><mtable rowspacing="0.1em" columnalign="center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="1" displaystyle="false"><mrow><mi>V</mi><mo>⊂</mo><msubsup><mi>H</mi><mn>0</mn><mn>1</mn></msubsup><mo stretchy="false">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="1" displaystyle="false"><mrow><mi>dim</mi><mo>⁡</mo><mi>V</mi><mo>=</mo><mi>n</mi></mrow></mstyle></mtd></mtr></mtable></mstyle></munder><mtext> </mtext><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mrow><mn>0</mn><mo mathvariant="normal">≠</mo><mi>v</mi><mo>∈</mo><mi>V</mi></mrow></munder><mfrac><mrow><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∇</mi><mi>v</mi><msubsup><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup><mn>2</mn></msubsup></mrow><mrow><mi mathvariant="normal">∥</mi><mi>v</mi><msubsup><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup><mn>2</mn></msubsup></mrow></mfrac><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\lambda_n=\min_{\substack{V\subset H_0^1(\Omega)\\\dim V=n}}\ \max_{0\ne v\in V}\frac{\|\nabla v\|_{L^2}^2}{\|v\|_{L^2}^2}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:3.2258em;vertical-align:-1.7022em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-1.9409em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mtable"><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.2759em;"><span style="top:-3.2759em;"><span class="pstrut" style="height:2.8913em;"></span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.2222em;">V</span><span class="mrel mtight">⊂</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.214em;margin-left:-0.0813em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">0</span></span></span><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286em;"><span></span></span></span></span></span></span><span class="mopen mtight">(</span><span class="mord mtight">Ω</span><span class="mclose mtight">)</span></span></span><span style="top:-2.2954em;"><span class="pstrut" style="height:2.8913em;"></span><span class="mord mtight"><span class="mop mtight"><span class="mtight">d</span><span class="mtight">i</span><span class="mtight">m</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mord mathnormal mtight" style="margin-right:0.2222em;">V</span><span class="mrel mtight">=</span><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7759em;"><span></span></span></span></span></span></span></span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.7022em;"><span></span></span></span></span></span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.4306em;"><span style="top:-2.3479em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span><span class="mrel mtight"><span class="mrel mtight"><span class="mord katex-vbox mtight"><span class="katex-thinbox mtight"><span class="rlap mtight"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="katex-inner"><span class="mord mtight"><span class="mrel mtight"></span></span></span><span class="katex-fix"></span></span></span></span></span><span class="mspace nobreak mtight"></span><span class="mrel mtight">=</span></span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">v</span><span class="mrel mtight">∈</span><span class="mord mathnormal mtight" style="margin-right:0.2222em;">V</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">max</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8882em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5235em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7959em;"><span style="top:-2.3624em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.0448em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3376em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.7094em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∥∇</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-2.3806em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3194em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.0236em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A bounded connected smooth domain, a Dirichlet eigensystem, and a positive eigenvalue index.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 6.5 · printed p. 84</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem minmax_dirichlet_eigenvalue {d : ℕ} (Ω : Set (Euclidean d))
+    (hΩopen : IsOpen Ω) (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (hΩsmooth : HasSmoothBoundary Ω)
+    (lam : ℕ → ℝ) (φ : ℕ → Euclidean d → ℝ) (hEig : IsDirichletEigenSequence Ω lam φ)
+    (n : ℕ) (hn : 1 ≤ n) :
+    (∀ V : Submodule ℝ (Euclidean d → ℝ), IsH10Subspace Ω n V →
+        ∃ M : ℝ, IsGreatest (rayleighSet Ω V) M ∧ lam n ≤ M) ∧
+    (∃ V : Submodule ℝ (Euclidean d → ℝ), IsH10Subspace Ω n V ∧
+        IsGreatest (rayleighSet Ω V) (lam n)) := by sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm65
+
+/-- Smooth (C^∞) boundary of a bounded open set, realized by a smooth defining function
+`ρ` with `Ω = {ρ &lt; 0}` and nonvanishing differential on the boundary `Γ = frontier Ω`. -/
+def HasSmoothBoundary {d : ℕ} (Ω : Set (Euclidean d)) : Prop :=
+  ∃ ρ : Euclidean d → ℝ, ContDiff ℝ (⊤ : ℕ∞) ρ ∧ Ω = {x | ρ x &lt; 0} ∧
+    ∀ x ∈ frontier Ω, fderiv ℝ ρ x ≠ 0
+
+/-- The L² scalar product `(u,v) = ∫_Ω u v dx` of (6.7) (real-valued functions). -/
+def l2Prod {d : ℕ} (Ω : Set (Euclidean d)) (u v : Euclidean d → ℝ) : ℝ :=
+  ∫ x in Ω, u x * v x
+
+open Classical in
+/-- The bilinear form `a(u,v) = ∫_Ω ∇u · ∇v dx` of (6.7), using (weak) H¹ gradients. -/
+def dirichletForm {d : ℕ} (Ω : Set (Euclidean d)) (u v : Euclidean d → ℝ) : ℝ :=
+  if hu : InH1 Ω u then
+    if hv : InH1 Ω v then ∫ x in Ω, ∑ i, hu.choose i x * hv.choose i x else 0
+  else 0
+
+/-- Rayleigh quotient `a(v,v)/‖v‖²`. -/
+def rayleigh {d : ℕ} (Ω : Set (Euclidean d)) (v : Euclidean d → ℝ) : ℝ :=
+  dirichletForm Ω v v / l2Prod Ω v v
+
+/-- The Dirichlet eigenvalues `λ_n` (indices `n ≥ 1`) with orthonormal eigenfunctions `φ_n`:
+weak eigen-equation (6.4) in `H_0^1`, and the characterization (6.13)
+`λ_n = a(φ_n,φ_n) = inf {a(v,v) : v ∈ H_0^1, ‖v‖ = 1, (v,φ_j) = 0, j = 1,…,n-1}`. -/
+def IsDirichletEigenSequence {d : ℕ} (Ω : Set (Euclidean d))
+    (lam : ℕ → ℝ) (φ : ℕ → Euclidean d → ℝ) : Prop :=
+  ∀ n : ℕ, 1 ≤ n →
+    InH10Closure Ω (φ n) ∧
+    (∀ m : ℕ, 1 ≤ m → l2Prod Ω (φ n) (φ m) = if n = m then 1 else 0) ∧
+    (∀ v : Euclidean d → ℝ, InH10Closure Ω v →
+      dirichletForm Ω (φ n) v = lam n * l2Prod Ω (φ n) v) ∧
+    lam n = dirichletForm Ω (φ n) (φ n) ∧
+    IsGLB {r : ℝ | ∃ v : Euclidean d → ℝ, InH10Closure Ω v ∧ l2Prod Ω v v = 1 ∧
+        (∀ j : ℕ, 1 ≤ j → j &lt; n → l2Prod Ω v (φ j) = 0) ∧ r = dirichletForm Ω v v}
+      (lam n)
+
+/-- An `n`-dimensional subspace of `H_0^1`, represented by a space of representatives on
+which the L² norm is definite (so it is `n`-dimensional as a space of a.e. classes). -/
+def IsH10Subspace {d : ℕ} (Ω : Set (Euclidean d)) (n : ℕ)
+    (V : Submodule ℝ (Euclidean d → ℝ)) : Prop :=
+  Module.finrank ℝ V = n ∧ (∀ v ∈ V, InH10Closure Ω v) ∧
+    (∀ v ∈ V, l2Prod Ω v v = 0 → v = 0)
+
+/-- The set of Rayleigh quotients over the nonzero elements of `V`. -/
+def rayleighSet {d : ℕ} (Ω : Set (Euclidean d)) (V : Submodule ℝ (Euclidean d → ℝ)) :
+    Set ℝ :=
+  {r : ℝ | ∃ v ∈ V, v ≠ 0 ∧ r = rayleigh Ω v}
+
+/-- Theorem 6.5 (min–max, (6.18)): `λ_n = min_{V_n} max_{v ∈ V_n} a(v,v)/‖v‖²`, where `V_n`
+ranges over all `n`-dimensional subspaces of `H_0^1(Ω)`, for the Dirichlet eigenvalue
+problem (6.5) on a bounded domain `Ω ⊂ ℝ^d` with smooth boundary. The max is attained for
+every `V_n`, and the min over `V_n` is attained and equals `λ_n`. -/
+theorem minmax_dirichlet_eigenvalue {d : ℕ} (Ω : Set (Euclidean d))
+    (hΩopen : IsOpen Ω) (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (hΩsmooth : HasSmoothBoundary Ω)
+    (lam : ℕ → ℝ) (φ : ℕ → Euclidean d → ℝ) (hEig : IsDirichletEigenSequence Ω lam φ)
+    (n : ℕ) (hn : 1 ≤ n) :
+    (∀ V : Submodule ℝ (Euclidean d → ℝ), IsH10Subspace Ω n V →
+        ∃ M : ℝ, IsGreatest (rayleighSet Ω V) M ∧ lam n ≤ M) ∧
+    (∃ V : Submodule ℝ (Euclidean d → ℝ), IsH10Subspace Ω n V ∧
+        IsGreatest (rayleighSet Ω V) (lam n)) := by sorry
+
+end PDETextbook.LarssonThomee.Thm65
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The formalization records an attaining subspace and the extremal property, with zero vectors excluded from quotient evaluations.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-6-2/">Attainment of the first Dirichlet Rayleigh quotient →</a><a href="../larsson-thomee--thm-6-3/">Divergence of the Dirichlet eigenvalue sequence →</a><a href="../larsson-thomee--thm-6-1/">Positivity and orthogonality of Dirichlet eigenpairs →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-6-4/"><span class="small-caps">Previous statement</span>Spectral characterization of the zero-boundary Sobolev space →</a><a href="../larsson-thomee--thm-6-6/"><span class="small-caps">Next statement</span>Second-order approximation of the first interval eigenvalue →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

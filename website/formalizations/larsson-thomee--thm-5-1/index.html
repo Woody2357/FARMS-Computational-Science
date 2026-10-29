@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy approximation by linear elements on an interval · FARMS</title><meta name="description" content="The Galerkin solution is a best approximation in the energy norm and has a first-order derivative error bound.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Energy approximation by linear elements on an interval · FARMS"><meta property="og:description" content="The Galerkin solution is a best approximation in the energy norm and has a first-order derivative error bound."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Energy approximation by linear elements on an interval</h1><p class="lead">The Galerkin solution is a best approximation in the energy norm and has a first-order derivative error bound.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 5.1 · printed p. 54</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-5-1.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The Galerkin solution is a best approximation in the energy norm and has a first-order derivative error bound.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>u</mi><mo>−</mo><msub><mi>u</mi><mi>h</mi></msub><msub><mi mathvariant="normal">∥</mi><mi>a</mi></msub><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi>χ</mi><mo>∈</mo><msub><mi>S</mi><mi>h</mi></msub></mrow></munder><mi mathvariant="normal">∥</mi><mi>u</mi><mo>−</mo><mi>χ</mi><msub><mi mathvariant="normal">∥</mi><mi>a</mi></msub><mo separator="true">,</mo><mspace width="2em"/><mi mathvariant="normal">∣</mi><mi>u</mi><mo>−</mo><msub><mi>u</mi><mi>h</mi></msub><msub><mi mathvariant="normal">∣</mi><mn>1</mn></msub><mo>≤</mo><mi>C</mi><mi>h</mi><mi mathvariant="normal">∥</mi><mi>u</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u-u_h\|_a=\min_{\chi\in S_h}\|u-\chi\|_a,\qquad |u-u_h|_1\le Ch\|u\|_{H^2}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.6304em;vertical-align:-0.8804em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3557em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">χ</span><span class="mrel mtight">∈</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.3488em;margin-left:-0.0576em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1512em;"><span></span></span></span></span></span></span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">χ</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∣</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal">h</span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>An interval partition, smooth positive diffusion and nonnegative reaction, and a weak solution with second-order Sobolev regularity.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 5.1 · printed p. 54</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_5_1 (a c : ℝ → ℝ)
+    (ha_smooth : ContDiffOn ℝ (⊤ : ℕ∞) a (Set.Icc 0 1))
+    (hc_smooth : ContDiffOn ℝ (⊤ : ℕ∞) c (Set.Icc 0 1))
+    (ha_pos : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ t ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a t)
+    (hc_nonneg : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c t) :
+    (∀ (P : Partition) (f u u1 u2 : Euclidean 1 → ℝ) (uh : ℝ → ℝ) (uh1 : Euclidean 1 → ℝ),
+      InL2 Omega f →
+      IsVariationalSolution a c f u u1 →
+      HasH1Gradient Omega u1 (fun _ =&gt; u2) →
+      IsGalerkinSolution a c P f uh uh1 →
+      IsLeast
+        {r : ℝ | ∃ (χ : ℝ → ℝ) (χ1 : Euclidean 1 → ℝ), InSh P χ ∧
+            HasH1Gradient Omega (liftFn χ) (fun _ =&gt; χ1) ∧
+            r = energyNorm a c (fun x =&gt; liftFn χ x - u x) (fun x =&gt; χ1 x - u1 x)}
+        (energyNorm a c (fun x =&gt; liftFn uh x - u x) (fun x =&gt; uh1 x - u1 x))) ∧
+    (∃ C : ℝ, ∀ (P : Partition) (f u u1 u2 : Euclidean 1 → ℝ) (uh : ℝ → ℝ)
+        (uh1 : Euclidean 1 → ℝ),
+      InL2 Omega f →
+      IsVariationalSolution a c f u u1 →
+      HasH1Gradient Omega u1 (fun _ =&gt; u2) →
+      IsGalerkinSolution a c P f uh uh1 →
+      l2Norm (fun x =&gt; uh1 x - u1 x) ≤ C * meshSize P * h2Norm u u1 u2) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm51
+
+/-- The coordinate of a point of the one-dimensional Euclidean space. -/
+def coord (x : Euclidean 1) : ℝ := x 0
+
+/-- `Ω = (0,1)`, realized inside `Euclidean 1`. -/
+def Omega : Set (Euclidean 1) := {x | 0 &lt; coord x ∧ coord x &lt; 1}
+
+/-- A function on `ℝ` (only its values on `Ω̄ = [0,1]` matter) viewed on `Euclidean 1`. -/
+def liftFn (v : ℝ → ℝ) : Euclidean 1 → ℝ := fun x =&gt; v (coord x)
+
+/-- A partition `0 = x_0 &lt; x_1 &lt; ⋯ &lt; x_M = 1` of `Ω`. -/
+structure Partition where
+  M : ℕ
+  x : Fin (M + 1) → ℝ
+  strictMono : StrictMono x
+  first : x 0 = 0
+  last : x (Fin.last M) = 1
+
+/-- `h = max_j h_j`, where `h_j = x_j - x_{j-1}`. -/
+def meshSize (P : Partition) : ℝ :=
+  ⨆ j : Fin P.M, (P.x j.succ - P.x j.castSucc)
+
+/-- `S_h = { v ∈ C(Ω̄) : v linear on each K_j = [x_{j-1}, x_j], v(0) = v(1) = 0 }`. -/
+def InSh (P : Partition) (v : ℝ → ℝ) : Prop :=
+  ContinuousOn v (Set.Icc 0 1) ∧
+  (∀ j : Fin P.M, ∃ α β : ℝ, ∀ t ∈ Set.Icc (P.x j.castSucc) (P.x j.succ), v t = α * t + β) ∧
+  v 0 = 0 ∧ v 1 = 0
+
+/-- `a(v,w) = ∫_Ω (a v&#x27; w&#x27; + c v w) dx`, with `v&#x27;, w&#x27;` the given weak derivatives. -/
+def bilinA (a c : ℝ → ℝ) (v v&#x27; w w&#x27; : Euclidean 1 → ℝ) : ℝ :=
+  ∫ x in Omega, (a (coord x) * v&#x27; x * w&#x27; x + c (coord x) * v x * w x)
+
+/-- Energy norm (5.11): `‖v‖_a = a(v,v)^{1/2}`. -/
+def energyNorm (a c : ℝ → ℝ) (v v&#x27; : Euclidean 1 → ℝ) : ℝ :=
+  Real.sqrt (bilinA a c v v&#x27; v v&#x27;)
+
+/-- The `L_2(Ω)` norm `‖·‖`. -/
+def l2Norm (v : Euclidean 1 → ℝ) : ℝ :=
+  (eLpNorm v 2 (domainMeasure Omega)).toReal
+
+/-- `‖v‖_2 = (‖v‖² + ‖v&#x27;‖² + ‖v&#x27;&#x27;‖²)^{1/2}` (the `H²(Ω)` norm in one dimension). -/
+def h2Norm (v v&#x27; v&#x27;&#x27; : Euclidean 1 → ℝ) : ℝ :=
+  Real.sqrt (l2Norm v ^ 2 + l2Norm v&#x27; ^ 2 + l2Norm v&#x27;&#x27; ^ 2)
+
+/-- (5.2): `u ∈ H_0^1` with weak derivative `u1`, and `a(u,φ) = (f,φ)` for all `φ ∈ H_0^1`. -/
+def IsVariationalSolution (a c : ℝ → ℝ) (f u u1 : Euclidean 1 → ℝ) : Prop :=
+  InH10Closure Omega u ∧ HasH1Gradient Omega u (fun _ =&gt; u1) ∧
+  ∀ φ φ1 : Euclidean 1 → ℝ, InH10Closure Omega φ → HasH1Gradient Omega φ (fun _ =&gt; φ1) →
+    bilinA a c u u1 φ φ1 = ∫ x in Omega, f x * φ x
+
+/-- (5.3): `u_h ∈ S_h` with weak derivative `uh1`, and `a(u_h,χ) = (f,χ)` for all `χ ∈ S_h`. -/
+def IsGalerkinSolution (a c : ℝ → ℝ) (P : Partition) (f : Euclidean 1 → ℝ)
+    (uh : ℝ → ℝ) (uh1 : Euclidean 1 → ℝ) : Prop :=
+  InSh P uh ∧ HasH1Gradient Omega (liftFn uh) (fun _ =&gt; uh1) ∧
+  ∀ (χ : ℝ → ℝ) (χ1 : Euclidean 1 → ℝ), InSh P χ →
+    HasH1Gradient Omega (liftFn χ) (fun _ =&gt; χ1) →
+    bilinA a c (liftFn uh) uh1 (liftFn χ) χ1 = ∫ x in Omega, f x * liftFn χ x
+
+/-- Theorem 5.1 (Larsson–Thomée). For `-(au&#x27;)&#x27; + cu = f` in `Ω = (0,1)`, `u(0)=u(1)=0`,
+with `a, c` smooth on `Ω̄`, `a ≥ a₀ &gt; 0`, `c ≥ 0`, `f ∈ L₂`: if `u` solves (5.2)
+(`u ∈ H²`, `u1 = u&#x27;`, `u2 = u&#x27;&#x27;`) and `u_h` solves (5.3), then
+(5.12) `‖u_h - u‖_a = min_{χ ∈ S_h} ‖χ - u‖_a` and (5.13) `‖u_h&#x27; - u&#x27;‖ ≤ C h ‖u‖_2`,
+with `C` independent of the partition, `h`, `f` and `u`. -/
+theorem thm_5_1 (a c : ℝ → ℝ)
+    (ha_smooth : ContDiffOn ℝ (⊤ : ℕ∞) a (Set.Icc 0 1))
+    (hc_smooth : ContDiffOn ℝ (⊤ : ℕ∞) c (Set.Icc 0 1))
+    (ha_pos : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ t ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a t)
+    (hc_nonneg : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c t) :
+    (∀ (P : Partition) (f u u1 u2 : Euclidean 1 → ℝ) (uh : ℝ → ℝ) (uh1 : Euclidean 1 → ℝ),
+      InL2 Omega f →
+      IsVariationalSolution a c f u u1 →
+      HasH1Gradient Omega u1 (fun _ =&gt; u2) →
+      IsGalerkinSolution a c P f uh uh1 →
+      IsLeast
+        {r : ℝ | ∃ (χ : ℝ → ℝ) (χ1 : Euclidean 1 → ℝ), InSh P χ ∧
+            HasH1Gradient Omega (liftFn χ) (fun _ =&gt; χ1) ∧
+            r = energyNorm a c (fun x =&gt; liftFn χ x - u x) (fun x =&gt; χ1 x - u1 x)}
+        (energyNorm a c (fun x =&gt; liftFn uh x - u x) (fun x =&gt; uh1 x - u1 x))) ∧
+    (∃ C : ℝ, ∀ (P : Partition) (f u u1 u2 : Euclidean 1 → ℝ) (uh : ℝ → ℝ)
+        (uh1 : Euclidean 1 → ℝ),
+      InL2 Omega f →
+      IsVariationalSolution a c f u u1 →
+      HasH1Gradient Omega u1 (fun _ =&gt; u2) →
+      IsGalerkinSolution a c P f uh uh1 →
+      l2Norm (fun x =&gt; uh1 x - u1 x) ≤ C * meshSize P * h2Norm u u1 u2) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm51
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The least-error property is an attained minimum, and the derivative error is an <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">L^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> quantity.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-5-2/">Second-order L2 error for interval finite elements →</a><a href="../larsson-thomee--thm-13-5/">Galerkin error for stationary transport with reaction →</a><a href="../larsson-thomee--thm-4-2/">Second-order convergence of the five-point Poisson scheme →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--lem-5-1/"><span class="small-caps">Previous statement</span>Coercivity and consistency of finite-element quadrature →</a><a href="../larsson-thomee--thm-5-2/"><span class="small-caps">Next statement</span>Second-order L2 error for interval finite elements →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

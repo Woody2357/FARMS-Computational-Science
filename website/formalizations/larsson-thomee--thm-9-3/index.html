@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Von Neumann criterion for discrete L2 stability · FARMS</title><meta name="description" content="For a scalar finite-stencil scheme, the Fourier-symbol condition is equivalent to stability in the discrete square-integrable norm.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Von Neumann criterion for discrete L2 stability · FARMS"><meta property="og:description" content="For a scalar finite-stencil scheme, the Fourier-symbol condition is equivalent to stability in the discrete square-integrable norm."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Von Neumann criterion for discrete L2 stability</h1><p class="lead">For a scalar finite-stencil scheme, the Fourier-symbol condition is equivalent to stability in the discrete square-integrable norm.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 9.3 · printed p. 134</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-9-3.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>For a scalar finite-stencil scheme, the Fourier-symbol condition is equivalent to stability in the discrete square-integrable norm.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>stability in </mtext><msub><mi mathvariant="normal">ℓ</mi><mrow><mn>2</mn><mo separator="true">,</mo><mi>h</mi></mrow></msub><mspace width="1em"/><mo>⟺</mo><mspace width="1em"/><mi mathvariant="normal">∣</mi><mover accent="true"><mi>E</mi><mo stretchy="true">~</mo></mover><mo stretchy="false">(</mo><mi>ξ</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi><mo>≤</mo><mn>1</mn><mtext> for every </mtext><mi>ξ</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\text{stability in }\ell_{2,h}\quad\Longleftrightarrow\quad |\widetilde E(\xi)|\le1\ \text{for every }\xi.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9805em;vertical-align:-0.2861em;"></span><span class="mord text"><span class="mord">stability in </span></span><span class="mord"><span class="mord">ℓ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">h</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⟺</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1933em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9433em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span></span><span class="svg-align" style="width:calc(100% - 0.1667em);margin-left:0.1667em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.26em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.26em" viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M200 55.538c-77 0-168 73.953-177 73.953-3 0-7
+-2.175-9-5.437L2 97c-1-2-2-4-2-6 0-4 2-7 5-9l20-12C116 12 171 0 207 0c86 0
+ 114 68 191 68 78 0 168-68 177-68 4 0 7 2 9 5l12 19c1 2.175 2 4.35 2 6.525 0
+ 4.35-2 7.613-5 9.788l-19 13.05c-92 63.077-116.937 75.308-183 76.128
+-68.267.847-113-73.952-191-73.952z"/></svg></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.046em;">ξ</span><span class="mclose">)</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord text"><span class="mord">for every </span></span><span class="mord mathnormal" style="margin-right:0.046em;">ξ</span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>Finitely supported real stencil coefficients, with the stability and symbol conditions defined in the complete file.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 9.3 · printed p. 134</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_9_3 (a : ℤ →₀ ℝ) :
+    StableL2h a ↔ VonNeumannCondition a := by sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm93
+
+/-- The explicit finite difference operator (9.8): `(E_k V)_j = ∑_p a_p V_{j-p}`.
+The sum is finite: the coefficients `a_p = a_p(λ)`, with `λ = k/h^2` fixed, are given
+as a finitely supported family `a : ℤ →₀ ℝ`. -/
+def applyE (a : ℤ →₀ ℝ) (V : ℤ → ℝ) : ℤ → ℝ :=
+  fun j =&gt; ∑ p ∈ a.support, a p * V (j - p)
+
+/-- The symbol `Ẽ(ξ) = ∑_p a_p e^{-i p ξ}` of the operator `E_k`. -/
+def symbol (a : ℤ →₀ ℝ) (ξ : ℝ) : ℂ :=
+  ∑ p ∈ a.support, (a p : ℂ) * Complex.exp (-(Complex.I * (p : ℂ) * (ξ : ℂ)))
+
+/-- Membership in `l_{2,h}`: a mesh function `V = {V_j}` with finite `l_{2,h}` norm. -/
+def InL2h (V : ℤ → ℝ) : Prop :=
+  Summable (fun j : ℤ =&gt; V j ^ 2)
+
+/-- The discrete norm `‖V‖_{2,h} = (h ∑_j V_j^2)^{1/2}`. -/
+def l2hNorm (h : ℝ) (V : ℤ → ℝ) : ℝ :=
+  Real.sqrt (h * ∑&#x27; j : ℤ, V j ^ 2)
+
+/-- Stability of `E_k^n` in `l_{2,h}`: `‖E_k^n V‖_{2,h} ≤ C ‖V‖_{2,h}` for all `n ≥ 0`
+and all `V ∈ l_{2,h}`, with `C` independent of `n`, `V` and the mesh-width `h`
+(for the fixed ratio `λ = k/h^2` on which the coefficients depend). -/
+def StableL2h (a : ℤ →₀ ℝ) : Prop :=
+  ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → ∀ n : ℕ, ∀ V : ℤ → ℝ, InL2h V →
+    l2hNorm h ((applyE a)^[n] V) ≤ C * l2hNorm h V
+
+/-- Von Neumann&#x27;s condition (9.10): `|Ẽ(ξ)| ≤ 1` for `ξ ∈ ℝ`. -/
+def VonNeumannCondition (a : ℤ →₀ ℝ) : Prop :=
+  ∀ ξ : ℝ, ‖symbol a ξ‖ ≤ 1
+
+/-- Theorem 9.3: von Neumann&#x27;s condition (9.10) is necessary and sufficient for
+stability of the operator `E_k^n` in `l_{2,h}`. -/
+theorem thm_9_3 (a : ℤ →₀ ℝ) :
+    StableL2h a ↔ VonNeumannCondition a := by sorry
+
+end PDETextbook.LarssonThomee.Thm93
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Unlike the neighboring maximum-norm result, this statement supplies both directions of the criterion.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-5-2/">Second-order L2 error for interval finite elements →</a><a href="../larsson-thomee--thm-9-2/">A necessary Fourier condition for maximum-norm stability →</a><a href="../larsson-thomee--thm-11-5/">Energy stability for symmetric hyperbolic systems →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-9-2/"><span class="small-caps">Previous statement</span>A necessary Fourier condition for maximum-norm stability →</a><a href="../larsson-thomee--thm-9-4/"><span class="small-caps">Next statement</span>Consistency and L2 convergence of heat difference schemes →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

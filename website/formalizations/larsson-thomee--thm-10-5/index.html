@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backward Euler–Galerkin heat error · FARMS</title><meta name="description" content="Fully discrete heat error separates second-order spatial approximation from first-order time stepping.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Backward Euler–Galerkin heat error · FARMS"><meta property="og:description" content="Fully discrete heat error separates second-order spatial approximation from first-order time stepping."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Backward Euler–Galerkin heat error</h1><p class="lead">Fully discrete heat error separates second-order spatial approximation from first-order time stepping.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 10.5 · printed p. 156</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-10-5.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Fully discrete heat error separates second-order spatial approximation from first-order time stepping.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msup><mi>U</mi><mi>n</mi></msup><mo>−</mo><mi>u</mi><mo stretchy="false">(</mo><msub><mi>t</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">∥</mi><mo>≤</mo><mi>C</mi><msup><mi>h</mi><mn>2</mn></msup><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mi mathvariant="normal">∥</mi><mi>v</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><msub><mi>t</mi><mi>n</mi></msub></msubsup><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mi>t</mi></msub><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mtext> </mtext><mi>d</mi><mi>s</mi><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><mo>+</mo><mi>C</mi><mi>k</mi><msubsup><mo>∫</mo><mn>0</mn><msub><mi>t</mi><mi>n</mi></msub></msubsup><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mrow><mi>t</mi><mi>t</mi></mrow></msub><mi mathvariant="normal">∥</mi><mtext> </mtext><mi>d</mi><mi>s</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|U^n-u(t_n)\|\le Ch^2\Bigl(\|v\|_{H^2}+\int_0^{t_n}\|u_t\|_{H^2}\,ds\Bigr)+Ck\int_0^{t_n}\|u_{tt}\|\,ds.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4554em;vertical-align:-0.9119em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5435em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1645em;"><span style="top:-2.357em;margin-left:0em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.143em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span><span class="mclose"><span class="delimsizing size2">)</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4554em;vertical-align:-0.9119em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5435em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1645em;"><span style="top:-2.357em;margin-left:0em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.143em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">tt</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∥</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A smooth convex planar domain, admissible triangular meshes, positive time step, a second-order accurate discrete initial value, and the backward Euler–Galerkin equations.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 10.5 · printed p. 156</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_10_5 (Ω : Set (Euclidean 2)) (hopen : IsOpen Ω) (hconv : Convex ℝ Ω)
+    (hbdd : Bornology.IsBounded Ω) (hne : Ω.Nonempty) (hsmooth : HasSmoothBoundary Ω)
+    (θ₀ cw C₀ : ℝ) (hθ : 0 &lt; θ₀) :
+    ∃ C : ℝ, ∀ (T : Finset (Finset (Euclidean 2))) (h : ℝ), 0 &lt; h → h &lt; 1 →
+      AdmissibleTriangulation Ω θ₀ cw h T →
+      ∀ k : ℝ, 0 &lt; k →
+      ∀ (f u : ℝ → Euclidean 2 → ℝ) (v vh : Euclidean 2 → ℝ) (U : ℕ → Euclidean 2 → ℝ),
+        IsHeatSolution Ω f u v →
+        InSh T vh →
+        eLpNorm (fun x =&gt; vh x - v x) 2 (domainMeasure Ω) ≤
+          ENNReal.ofReal (C₀ * h ^ 2) * h2NormE Ω v →
+        IsBackwardEulerGalerkin Ω T k f vh U →
+        ∀ n : ℕ,
+          eLpNorm (fun x =&gt; U n x - u ((n : ℝ) * k) x) 2 (domainMeasure Ω) ≤
+            ENNReal.ofReal (C * h ^ 2) *
+                (h2NormE Ω v + ∫⁻ s in Set.Ioc 0 ((n : ℝ) * k), h2NormE Ω (timeDeriv u s)) +
+              ENNReal.ofReal (C * k) * uttIntegralE Ω u ((n : ℝ) * k) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm10_5
+
+open Classical
+
+/-- Smooth boundary Γ of Ω, realized by a smooth defining function with nonvanishing gradient on Γ. -/
+def HasSmoothBoundary (Ω : Set (Euclidean 2)) : Prop :=
+  ∃ ρ : Euclidean 2 → ℝ, ContDiff ℝ (⊤ : ℕ∞) ρ ∧ Ω = {x | ρ x &lt; 0} ∧
+    ∀ x ∈ frontier Ω, fderiv ℝ ρ x ≠ 0
+
+/-- Ω_h: union of the closed triangles (convex hulls of vertex triples). -/
+def meshDomain (T : Finset (Finset (Euclidean 2))) : Set (Euclidean 2) :=
+  ⋃ K ∈ T, convexHull ℝ (K : Set (Euclidean 2))
+
+/-- Triangulation T_h of Ω with mesh size h (Sects. 5.2, 5.3, 10.1): conforming triangles,
+angles bounded below by θ₀, triangles in Ω̄, boundary vertices of Ω_h on Γ, and
+Ω \ Ω_h of width at most cw·h². -/
+structure AdmissibleTriangulation (Ω : Set (Euclidean 2)) (θ₀ cw h : ℝ)
+    (T : Finset (Finset (Euclidean 2))) : Prop where
+  nonempty : T.Nonempty
+  tri : ∀ K ∈ T, K.card = 3 ∧ AffineIndependent ℝ ((↑) : K → Euclidean 2)
+  conforming : ∀ K ∈ T, ∀ K&#x27; ∈ T, K ≠ K&#x27; →
+    convexHull ℝ (K : Set (Euclidean 2)) ∩ convexHull ℝ (K&#x27; : Set (Euclidean 2)) =
+      convexHull ℝ ((K ∩ K&#x27; : Finset (Euclidean 2)) : Set (Euclidean 2))
+  angle : ∀ K ∈ T, ∀ a ∈ K, ∀ b ∈ K, ∀ c ∈ K, a ≠ b → a ≠ c → b ≠ c →
+    θ₀ ≤ EuclideanGeometry.angle b a c
+  mesh_le : ∀ K ∈ T, Metric.diam (K : Set (Euclidean 2)) ≤ h
+  mesh_eq : ∃ K ∈ T, Metric.diam (K : Set (Euclidean 2)) = h
+  inside : ∀ K ∈ T, convexHull ℝ (K : Set (Euclidean 2)) ⊆ closure Ω
+  bdry_nodes : ∀ K ∈ T, ∀ p ∈ K, p ∈ frontier (meshDomain T) → p ∈ frontier Ω
+  width : ∀ x ∈ Ω, Metric.infDist x (meshDomain T) ≤ cw * h ^ 2
+
+/-- S_h: continuous piecewise linear functions on T_h, vanishing outside Ω_h (hence on ∂Ω_h). -/
+def InSh (T : Finset (Finset (Euclidean 2))) (χ : Euclidean 2 → ℝ) : Prop :=
+  Continuous χ ∧ (∀ x ∉ meshDomain T, χ x = 0) ∧
+    ∀ K ∈ T, ∃ A : Euclidean 2 →ᵃ[ℝ] ℝ, Set.EqOn χ A (convexHull ℝ (K : Set (Euclidean 2)))
+
+/-- (v,w) = ∫_Ω v w dx. -/
+def l2Pair (Ω : Set (Euclidean 2)) (w z : Euclidean 2 → ℝ) : ℝ := ∫ x in Ω, w x * z x
+
+/-- a(v,w) = ∫_Ω ∇v·∇w dx. -/
+def aForm (Ω : Set (Euclidean 2)) (w z : Euclidean 2 → ℝ) : ℝ :=
+  ∫ x in Ω, ∑ i, partialDeriv w i x * partialDeriv z i x
+
+/-- ‖v‖_2 = (Σ_{|α|≤2} ‖D^α v‖²)^{1/2} with weak derivatives; ⊤ if v ∉ H². Mixed α=(1,1) counted once. -/
+def h2NormE (Ω : Set (Euclidean 2)) (w : Euclidean 2 → ℝ) : ℝ≥0∞ :=
+  ⨅ (G : Fin 2 → Euclidean 2 → ℝ) (H : Fin 2 → Fin 2 → Euclidean 2 → ℝ)
+    (_ : HasH1Gradient Ω w G ∧ ∀ i, HasH1Gradient Ω (G i) (H i)),
+    (eLpNorm w 2 (domainMeasure Ω) ^ 2 + ∑ i, eLpNorm (G i) 2 (domainMeasure Ω) ^ 2 +
+      ∑ i, ∑ j, (if i ≤ j then eLpNorm (H i j) 2 (domainMeasure Ω) ^ 2 else 0)) ^ (1 / 2 : ℝ)
+
+/-- u_t (pointwise time derivative); used only where IsHeatSolution guarantees it exists (t&gt;0, x∈Ω). -/
+def timeDeriv (u : ℝ → Euclidean 2 → ℝ) : ℝ → Euclidean 2 → ℝ :=
+  fun t x =&gt; deriv (fun s =&gt; u s x) t
+
+/-- ∫_0^T ‖u_tt‖ ds as an extended value: infimum over genuine witnesses W with
+W(s,x) = ∂_t u_t(s,x) for every s∈(0,T), x∈Ω. With no such witness the infimum is empty and
+the value is ⊤, so no junk derivative value is ever used. Witnesses agree on (0,T)×Ω, so when
+one exists this is exactly ∫_0^T ‖u_tt(s)‖ ds. -/
+def uttIntegralE (Ω : Set (Euclidean 2)) (u : ℝ → Euclidean 2 → ℝ) (T : ℝ) : ℝ≥0∞ :=
+  ⨅ (W : ℝ → Euclidean 2 → ℝ)
+    (_ : ∀ s ∈ Set.Ioo 0 T, ∀ x ∈ Ω, HasDerivAt (fun r =&gt; timeDeriv u r x) (W s x) s),
+    ∫⁻ s in Set.Ioo 0 T, eLpNorm (W s) 2 (domainMeasure Ω)
+
+/-- Δ = ∂²/∂x₁² + ∂²/∂x₂². -/
+def laplacian2 (w : Euclidean 2 → ℝ) (x : Euclidean 2) : ℝ :=
+  ∑ i, partialDeriv (fun y =&gt; partialDeriv w i y) i x
+
+/-- u solves (10.1) classically: u_t - Δu = f in Ω×R₊, u = 0 on Γ×R₊, u(·,0) = v in Ω. -/
+def IsHeatSolution (Ω : Set (Euclidean 2)) (f u : ℝ → Euclidean 2 → ℝ) (v : Euclidean 2 → ℝ) : Prop :=
+  ContinuousOn (fun p : ℝ × Euclidean 2 =&gt; u p.1 p.2) (Set.Ioi 0 ×ˢ closure Ω) ∧
+  ContinuousOn (fun p : ℝ × Euclidean 2 =&gt; u p.1 p.2) (Set.Ici 0 ×ˢ Ω) ∧
+  (∀ t &gt; (0 : ℝ), ∀ x ∈ Ω, ContDiffAt ℝ 2 (u t) x ∧ DifferentiableAt ℝ (fun s =&gt; u s x) t ∧
+      timeDeriv u t x - laplacian2 (u t) x = f t x) ∧
+  (∀ t &gt; (0 : ℝ), ∀ x ∈ frontier Ω, u t x = 0) ∧
+  ∀ x ∈ Ω, u 0 x = v x
+
+/-- Backward Euler–Galerkin scheme (10.20), t_n = n k. -/
+def IsBackwardEulerGalerkin (Ω : Set (Euclidean 2)) (T : Finset (Finset (Euclidean 2))) (k : ℝ)
+    (f : ℝ → Euclidean 2 → ℝ) (vh : Euclidean 2 → ℝ) (U : ℕ → Euclidean 2 → ℝ) : Prop :=
+  (∀ n, InSh T (U n)) ∧ U 0 = vh ∧
+  ∀ n : ℕ, 1 ≤ n → InL2 Ω (f ((n : ℝ) * k)) ∧
+    ∀ χ, InSh T χ →
+      l2Pair Ω (fun x =&gt; (U n x - U (n - 1) x) / k) χ + aForm Ω (U n) χ =
+        l2Pair Ω (f ((n : ℝ) * k)) χ
+
+/-- Theorem 10.5 (Larsson–Thomée). C depends on Ω, the angle bound θ₀, the width constant cw and
+the constant C₀ of (10.10), but not on h, k, n, f, u, v. Norms of u_t, u_tt are extended-valued
+(⊤ when the object does not exist), so the bound is trivial in that case as in the source.
+No source warnings were listed. -/
+theorem thm_10_5 (Ω : Set (Euclidean 2)) (hopen : IsOpen Ω) (hconv : Convex ℝ Ω)
+    (hbdd : Bornology.IsBounded Ω) (hne : Ω.Nonempty) (hsmooth : HasSmoothBoundary Ω)
+    (θ₀ cw C₀ : ℝ) (hθ : 0 &lt; θ₀) :
+    ∃ C : ℝ, ∀ (T : Finset (Finset (Euclidean 2))) (h : ℝ), 0 &lt; h → h &lt; 1 →
+      AdmissibleTriangulation Ω θ₀ cw h T →
+      ∀ k : ℝ, 0 &lt; k →
+      ∀ (f u : ℝ → Euclidean 2 → ℝ) (v vh : Euclidean 2 → ℝ) (U : ℕ → Euclidean 2 → ℝ),
+        IsHeatSolution Ω f u v →
+        InSh T vh →
+        eLpNorm (fun x =&gt; vh x - v x) 2 (domainMeasure Ω) ≤
+          ENNReal.ofReal (C₀ * h ^ 2) * h2NormE Ω v →
+        IsBackwardEulerGalerkin Ω T k f vh U →
+        ∀ n : ℕ,
+          eLpNorm (fun x =&gt; U n x - u ((n : ℝ) * k) x) 2 (domainMeasure Ω) ≤
+            ENNReal.ofReal (C * h ^ 2) *
+                (h2NormE Ω v + ∫⁻ s in Set.Ioc 0 ((n : ℝ) * k), h2NormE Ω (timeDeriv u s)) +
+              ENNReal.ofReal (C * k) * uttIntegralE Ω u ((n : ℝ) * k) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm10_5
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The temporal contribution integrates the L2 norm of the second time derivative; the spatial contribution uses H2 norms.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-9-6/">Implicit Dirichlet heat error on an interval →</a><a href="../larsson-thomee--thm-13-2/">Second-order time discretization of the wave equation →</a><a href="../larsson-thomee--thm-13-4/">Backward Euler finite elements for interval transport →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-10-4/"><span class="small-caps">Previous statement</span>Higher-order semidiscrete heat approximation →</a><a href="../larsson-thomee--thm-10-6/"><span class="small-caps">Next statement</span>Crank–Nicolson finite-element heat error →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

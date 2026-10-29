@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expectation and tail bounds for matrix sampling · FARMS</title><meta name="description" content="Averages of bounded independent matrix samples approximate their mean in spectral norm.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Expectation and tail bounds for matrix sampling · FARMS"><meta property="og:description" content="Averages of bounded independent matrix samples approximate their mean in spectral norm."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Expectation and tail bounds for matrix sampling</h1><p class="lead">Averages of bounded independent matrix samples approximate their mean in spectral norm.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: thm:mtx-sampling</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-mtx-sampling.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Averages of bounded independent matrix samples approximate their mean in spectral norm.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi mathvariant="double-struck">E</mi><mi mathvariant="normal">∥</mi><msub><mover accent="true"><mi>X</mi><mo stretchy="true">‾</mo></mover><mi>k</mi></msub><mo>−</mo><mi>B</mi><mi mathvariant="normal">∥</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><msqrt><mfrac><mrow><mn>2</mn><mi>v</mi><mi>log</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mi>k</mi></mfrac></msqrt><mo>+</mo><mfrac><mrow><mn>2</mn><mi>R</mi><mi>log</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mrow><mn>3</mn><mi>k</mi></mrow></mfrac><mo separator="true">,</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi>Pr</mi><mo>⁡</mo><mo stretchy="false">{</mo><mi mathvariant="normal">∥</mi><msub><mover accent="true"><mi>X</mi><mo stretchy="true">‾</mo></mover><mi>k</mi></msub><mo>−</mo><mi>B</mi><mi mathvariant="normal">∥</mi><mo>≥</mo><mi>t</mi><mo stretchy="false">}</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><mo stretchy="false">(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo stretchy="false">)</mo><mi>exp</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mfrac><mrow><mo>−</mo><mi>k</mi><msup><mi>t</mi><mn>2</mn></msup><mi mathvariant="normal">/</mi><mn>2</mn></mrow><mrow><mi>v</mi><mo>+</mo><mn>2</mn><mi>R</mi><mi>t</mi><mi mathvariant="normal">/</mi><mn>3</mn></mrow></mfrac><mo fence="true">)</mo></mrow><mo separator="true">,</mo><mspace width="1em"/><mi>t</mi><mo>≥</mo><mn>0.</mn></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}\mathbb E\|\overline X_k-B\|&amp;\le\sqrt{\frac{2v\log(m+n)}k}+\frac{2R\log(m+n)}{3k},\\ \Pr\{\|\overline X_k-B\|\ge t\}&amp;\le(m+n)\exp\left(\frac{-kt^2/2}{v+2Rt/3}\right),\quad t\ge0.\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:5.1811em;vertical-align:-2.3406em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.8406em;"><span style="top:-4.8406em;"><span class="pstrut" style="height:3.7044em;"></span><span class="mord"><span class="mord mathbb">E</span><span class="mord">∥</span><span class="mord"><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord">∥</span></span></span><span style="top:-2.3138em;"><span class="pstrut" style="height:3.7044em;"></span><span class="mord"><span class="mop">Pr</span><span class="mopen">{</span><span class="mord">∥</span><span class="mord"><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal">t</span><span class="mclose">}</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.3406em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.8406em;"><span style="top:-4.8406em;"><span class="pstrut" style="height:3.7044em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.7044em;"><span class="svg-align" style="top:-4.4em;"><span class="pstrut" style="height:4.4em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.6644em;"><span class="pstrut" style="height:4.4em;"></span><span class="hide-tail" style="min-width:1.02em;height:2.48em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="2.48em" viewBox="0 0 400000 2592" preserveAspectRatio="xMinYMin slice"><path d="M424,2478
+c-1.3,-0.7,-38.5,-172,-111.5,-514c-73,-342,-109.8,-513.3,-110.5,-514
+c0,-2,-10.7,14.3,-32,49c-4.7,7.3,-9.8,15.7,-15.5,25c-5.7,9.3,-9.8,16,-12.5,20
+s-5,7,-5,7c-4,-3.3,-8.3,-7.7,-13,-13s-13,-13,-13,-13s76,-122,76,-122s77,-121,77,-121
+s209,968,209,968c0,-2,84.7,-361.7,254,-1079c169.3,-717.3,254.7,-1077.7,256,-1081
+l0 -0c4,-6.7,10,-10,18,-10 H400000
+v40H1014.6
+s-87.3,378.7,-272.6,1166c-185.3,787.3,-279.3,1182.3,-282,1185
+c-2,6,-10,9,-24,9
+c-8,0,-12,-0.7,-12,-2z M1001 80
+h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7356em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span></span></span><span style="top:-2.3138em;"><span class="pstrut" style="height:3.7044em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">exp</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mord mathnormal">t</span><span class="mord">/3</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">/2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0.</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.3406em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The samples are iid copies of X with E X = B and ‖X‖ ≤ R almost surely; k &gt; 0 and m+n &gt; 0. Let v be the maximum of the two second-moment operator norms.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: thm:mtx-sampling</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem matrix_sampling_bound
+    {Ω 𝕜 : Type*} [MeasurableSpace Ω] [RCLike 𝕜] [MeasurableSpace 𝕜] [BorelSpace 𝕜]
+    (P : Measure Ω) [IsProbabilityMeasure P]
+    {m n : ℕ} (hdim : 0 &lt; m + n) (B : Matrix (Fin m) (Fin n) 𝕜) (R : ℝ)
+    (X : Ω → Matrix (Fin m) (Fin n) 𝕜) (hXmeas : Measurable X)
+    (hmean : matrixExpectation P X = B)
+    (hbound : ∀ᵐ ω ∂P, ‖X ω‖ ≤ R)
+    (k : ℕ) (hk : 0 &lt; k)
+    (Xs : Fin k → Ω → Matrix (Fin m) (Fin n) 𝕜)
+    (hindep : ProbabilityTheory.iIndepFun Xs P)
+    (hident : ∀ i, ProbabilityTheory.IdentDistrib (Xs i) X P P) :
+    (∫ ω, ‖matrixSamplingEstimator k Xs ω - B‖ ∂P ≤
+        Real.sqrt (2 * perSampleSecondMoment P X * Real.log ((m : ℝ) + n) / k)
+          + 2 * R * Real.log ((m : ℝ) + n) / (3 * k)) ∧
+    (∀ t : ℝ, 0 ≤ t →
+      P {ω | t ≤ ‖matrixSamplingEstimator k Xs ω - B‖} ≤
+        ENNReal.ofReal (((m : ℝ) + n) *
+          Real.exp ((-((k : ℝ) * t ^ 2 / 2)) /
+            (perSampleSecondMoment P X + 2 * R * t / 3)))) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MtxSampling
+
+/-- Measurable-space structure on finite matrices over a measurable scalar type,
+inherited from their representation as finitely indexed functions. -/
+noncomputable instance instMeasurableSpaceMatrixFinScalar {α : Type*} [MeasurableSpace α]
+    (p q : ℕ) : MeasurableSpace (Matrix (Fin p) (Fin q) α) := by
+  unfold Matrix
+  infer_instance
+
+/-- Expectation `𝔼 M` of a matrix-valued random variable, taken entrywise as a
+Bochner integral against the sample measure. -/
+noncomputable def matrixExpectation {Ω 𝕜 : Type*} [MeasurableSpace Ω] [RCLike 𝕜]
+    {p q : ℕ} (P : Measure Ω) (M : Ω → Matrix (Fin p) (Fin q) 𝕜) :
+    Matrix (Fin p) (Fin q) 𝕜 :=
+  Matrix.of fun i j =&gt; ∫ ω, M ω i j ∂P
+
+/-- The per-sample second moment
+`v(X) := max { ‖𝔼[X X^*]‖, ‖𝔼[X^* X]‖ }` (spectral norms). -/
+noncomputable def perSampleSecondMoment {Ω 𝕜 : Type*} [MeasurableSpace Ω] [RCLike 𝕜]
+    {m n : ℕ} (P : Measure Ω) (X : Ω → Matrix (Fin m) (Fin n) 𝕜) : ℝ :=
+  max ‖matrixExpectation P (fun ω =&gt; X ω * (X ω)ᴴ)‖
+    ‖matrixExpectation P (fun ω =&gt; (X ω)ᴴ * X ω)‖
+
+/-- The matrix sampling estimator `X̄_k = (1/k) ∑_{i=1}^k X_i`. -/
+noncomputable def matrixSamplingEstimator {Ω 𝕜 : Type*} [RCLike 𝕜] {m n : ℕ} (k : ℕ)
+    (Xs : Fin k → Ω → Matrix (Fin m) (Fin n) 𝕜) : Ω → Matrix (Fin m) (Fin n) 𝕜 :=
+  fun ω =&gt; ((k : 𝕜)⁻¹) • ∑ i, Xs i ω
+
+/-- Matrix sampling (matrix Bernstein) bound, mt2020::thm:mtx-sampling.
+The field `𝔽` is ℝ or ℂ (`RCLike 𝕜`); `‖·‖` is the spectral norm (scoped L2
+operator norm). `X` is a random matrix with `𝔼 X = B` and `‖X‖ ≤ R` (almost surely);
+`X_1, …, X_k` are iid copies of `X`.
+
+Domain: the source&#x27;s bounds involve `log(m+n)` and the factor `(m+n)`, which
+presuppose `m + n ≥ 1`. The degenerate case `m = n = 0` is not meaningfully covered
+by the source (`log 0` is undefined), so the statement is restricted to
+`0 &lt; m + n` (hypothesis `hdim`). No other dimension restriction is imposed. -/
+theorem matrix_sampling_bound
+    {Ω 𝕜 : Type*} [MeasurableSpace Ω] [RCLike 𝕜] [MeasurableSpace 𝕜] [BorelSpace 𝕜]
+    (P : Measure Ω) [IsProbabilityMeasure P]
+    {m n : ℕ} (hdim : 0 &lt; m + n) (B : Matrix (Fin m) (Fin n) 𝕜) (R : ℝ)
+    (X : Ω → Matrix (Fin m) (Fin n) 𝕜) (hXmeas : Measurable X)
+    (hmean : matrixExpectation P X = B)
+    (hbound : ∀ᵐ ω ∂P, ‖X ω‖ ≤ R)
+    (k : ℕ) (hk : 0 &lt; k)
+    (Xs : Fin k → Ω → Matrix (Fin m) (Fin n) 𝕜)
+    (hindep : ProbabilityTheory.iIndepFun Xs P)
+    (hident : ∀ i, ProbabilityTheory.IdentDistrib (Xs i) X P P) :
+    (∫ ω, ‖matrixSamplingEstimator k Xs ω - B‖ ∂P ≤
+        Real.sqrt (2 * perSampleSecondMoment P X * Real.log ((m : ℝ) + n) / k)
+          + 2 * R * Real.log ((m : ℝ) + n) / (3 * k)) ∧
+    (∀ t : ℝ, 0 ≤ t →
+      P {ω | t ≤ ‖matrixSamplingEstimator k Xs ω - B‖} ≤
+        ENNReal.ofReal (((m : ℝ) + n) *
+          Real.exp ((-((k : ℝ) * t ^ 2 / 2)) /
+            (perSampleSecondMoment P X + 2 * R * t / 3)))) := by
+  sorry
+
+end RNLAPhaseB.MtxSampling
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The rectangular dimensions enter through log(m+n). The expected error and the tail probability are distinct conclusions.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-oliveira/">Concentration of a sampled second-moment matrix →</a><a href="../dm2017--thm-theorem7correct/">Spectral accuracy of leverage-based row sampling →</a><a href="../hmt2011--prop-gauss-inv-tails/">Two tail bounds for a Gaussian pseudoinverse →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--cor-laplacian-solver/"><span class="small-caps">Previous statement</span>Preconditioned conjugate gradients for a graph Laplacian →</a><a href="../mt2020--lem-powering/"><span class="small-caps">Next statement</span>Residual inequality for Hermitian powers →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

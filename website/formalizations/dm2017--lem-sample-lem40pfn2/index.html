@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tail error from pseudoinverse perturbation · FARMS</title><meta name="description" content="The pseudoinverse correction contributes a controlled Frobenius error in the discarded singular subspace.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Tail error from pseudoinverse perturbation · FARMS"><meta property="og:description" content="The pseudoinverse correction contributes a controlled Frobenius error in the discarded singular subspace."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Lemma · Statement with omitted proof</span></div>
+<h1>Tail error from pseudoinverse perturbation</h1><p class="lead">The pseudoinverse correction contributes a controlled Frobenius error in the discarded singular subspace.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/1712.08880">Drineas &amp; Mahoney ↗</a><br>Source label: lem:sample_lem40pfn2</p>
+<div class="actions"><a class="button" href="../../artifacts/dm2017--lem-sample-lem40pfn2.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The pseudoinverse correction contributes a controlled Frobenius error in the discarded singular subspace.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><mi mathvariant="normal">∥</mi><msub><mi>A</mi><mrow><mi>k</mi><mo separator="true">,</mo><mo>⊥</mo></mrow></msub><mi>D</mi><mi>H</mi><mi>S</mi><mo stretchy="false">(</mo><mo stretchy="false">(</mo><msubsup><mi>V</mi><mi>k</mi><mi mathvariant="normal">⊤</mi></msubsup><mi>D</mi><mi>H</mi><mi>S</mi><msup><mo stretchy="false">)</mo><mo>†</mo></msup><mo>−</mo><mo stretchy="false">(</mo><msubsup><mi>V</mi><mi>k</mi><mi mathvariant="normal">⊤</mi></msubsup><mi>D</mi><mi>H</mi><mi>S</mi><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><mo stretchy="false">)</mo><msubsup><mi mathvariant="normal">∥</mi><mi>F</mi><mn>2</mn></msubsup><mo>≤</mo><mn>80</mn><msup><mi>ϵ</mi><mn>2</mn></msup><mi mathvariant="normal">∥</mi><msub><mi>A</mi><mrow><mi>k</mi><mo separator="true">,</mo><mo>⊥</mo></mrow></msub><msubsup><mi mathvariant="normal">∥</mi><mi>F</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">2\|A_{k,\perp}DHS((V_k^\top DHS)^\dagger-(V_k^\top DHS)^\top)\|_F^2\le80\epsilon^2\|A_{k,\perp}\|_F^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1852em;vertical-align:-0.2861em;"></span><span class="mord">2∥</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mrel mtight">⊥</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mopen">((</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-2.453em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1491em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-2.453em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">F</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1502em;vertical-align:-0.2861em;"></span><span class="mord">80</span><span class="mord"><span class="mord mathnormal">ϵ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mrel mtight">⊥</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">F</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The row-energy event and the source sampling threshold hold; the SVD, sign law, sampling law and their independence are specified.</li></ul>
+<h3>Source</h3><p class="small">Drineas &amp; Mahoney. Lectures on randomized numerical linear algebra.</p><p class="small">Source label: lem:sample_lem40pfn2</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem sample_lem40pfn2
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (m q k c : ℕ) (hkm : k ≤ m) (hkn : k ≤ 2 ^ q)
+    (A : Matrix (Fin m) (Fin (2 ^ q)) ℝ) (U : Matrix (Fin m) (Fin m) ℝ)
+    (Sig : Matrix (Fin m) (Fin (2 ^ q)) ℝ) (V : Matrix (Fin (2 ^ q)) (Fin (2 ^ q)) ℝ)
+    (hSVD : IsSVD A U Sig V)
+    (ε : ℝ) (hε0 : 0 &lt; ε) (hε1 : ε ≤ 1 / 2)
+    (d : Ω → Fin (2 ^ q) → ℝ) (hd : RademacherDiagonalLaw P d)
+    (idx : Ω → Fin c → Fin (2 ^ q)) (hidx : UniformWithReplacementLaw P idx)
+    (hindep : ProbabilityTheory.IndepFun d idx P)
+    (Xp : Ω → Matrix (Fin c) (Fin k) ℝ)
+    (hXp : ∀ ω, IsMoorePenroseInverse
+      ((V.submatrix id (Fin.castLE hkn))ᵀ * Matrix.diagonal (d ω) * normalizedHadamard q *
+        samplingMatrix (idx ω)) (Xp ω))
+    (hc : Ppdd2 k (2 ^ q) c ε) :
+    let H := normalizedHadamard q
+    let Vk := V.submatrix id (Fin.castLE hkn)
+    let Aperp := A - truncatedSVD U Sig V hkm hkn
+    let X := fun ω =&gt; Vkᵀ * Matrix.diagonal (d ω) * H * samplingMatrix (idx ω)
+    let F := {ω | HUEqn2New H (Matrix.diagonal (d ω)) Vk}
+    let E := {ω | 2 * frobSq (Aperp * Matrix.diagonal (d ω) * H * samplingMatrix (idx ω) *
+        (Xp ω - (X ω)ᵀ)) ≤ 80 * ε ^ 2 * frobSq Aperp}
+    (9 / 10 : ℝ≥0∞) * P F ≤ P (F ∩ E) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.DM2017.SampleLem40pfn2
+
+/-- Number of common one-bits of `i` and `j` among the `q` binary digits. -/
+def hadamardBitInner (q : ℕ) (i j : Fin (2 ^ q)) : ℕ :=
+  ((Finset.range q).filter
+    (fun b =&gt; i.val.testBit b = true ∧ j.val.testBit b = true)).card
+
+/-- Normalized (Sylvester) Hadamard matrix of size `n = 2^q`:
+`H i j = n^{-1/2} (-1)^{⟨bits i, bits j⟩}`. -/
+noncomputable def normalizedHadamard (q : ℕ) : Matrix (Fin (2 ^ q)) (Fin (2 ^ q)) ℝ :=
+  fun i j =&gt; (Real.sqrt ((2 : ℝ) ^ q))⁻¹ * (-1 : ℝ) ^ (hadamardBitInner q i j)
+
+/-- Sampling-and-rescaling matrix `S ∈ ℝ^{n×c}`: column `t` is `√(n/c) e_{idx t}`. -/
+noncomputable def samplingMatrix {n c : ℕ} (idx : Fin c → Fin n) :
+    Matrix (Fin n) (Fin c) ℝ :=
+  fun i t =&gt; if idx t = i then Real.sqrt ((n : ℝ) / (c : ℝ)) else 0
+
+/-- Squared Frobenius norm. -/
+def frobSq {a b : ℕ} (M : Matrix (Fin a) (Fin b) ℝ) : ℝ :=
+  ∑ i, ∑ j, (M i j) ^ 2
+
+/-- `Y` is the Moore–Penrose pseudoinverse of `X`. -/
+def IsMoorePenroseInverse {k c : ℕ} (X : Matrix (Fin k) (Fin c) ℝ)
+    (Y : Matrix (Fin c) (Fin k) ℝ) : Prop :=
+  X * Y * X = X ∧ Y * X * Y = Y ∧ (X * Y)ᵀ = X * Y ∧ (Y * X)ᵀ = Y * X
+
+/-- Full SVD `A = U Σ Vᵀ`, `U`,`V` orthogonal, `Σ` rectangular diagonal with
+nonnegative nonincreasing diagonal. -/
+structure IsSVD {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (U : Matrix (Fin m) (Fin m) ℝ)
+    (Sig : Matrix (Fin m) (Fin n) ℝ) (V : Matrix (Fin n) (Fin n) ℝ) : Prop where
+  U_orth : Uᵀ * U = 1
+  V_orth : Vᵀ * V = 1
+  diag : ∀ i j, i.val ≠ j.val → Sig i j = 0
+  nonneg : ∀ i j, i.val = j.val → 0 ≤ Sig i j
+  antitone : ∀ i j i&#x27; j&#x27;, i.val = j.val → i&#x27;.val = j&#x27;.val → i.val ≤ i&#x27;.val →
+    Sig i&#x27; j&#x27; ≤ Sig i j
+  factor : A = U * Sig * Vᵀ
+
+/-- `A_k = U_k Σ_k V_kᵀ` (eqn:svdnotation). -/
+noncomputable def truncatedSVD {m n k : ℕ} (U : Matrix (Fin m) (Fin m) ℝ)
+    (Sig : Matrix (Fin m) (Fin n) ℝ) (V : Matrix (Fin n) (Fin n) ℝ)
+    (hkm : k ≤ m) (hkn : k ≤ n) : Matrix (Fin m) (Fin n) ℝ :=
+  U.submatrix id (Fin.castLE hkm) * Sig.submatrix (Fin.castLE hkm) (Fin.castLE hkn) *
+    (V.submatrix id (Fin.castLE hkn))ᵀ
+
+/-- Law of the diagonal of `D`: i.i.d. entries equal to `±1` with probability `1/2` each. -/
+structure RademacherDiagonalLaw {Ω : Type*} [MeasurableSpace Ω] {n : ℕ}
+    (P : Measure Ω) (d : Ω → Fin n → ℝ) : Prop where
+  meas : ∀ i, Measurable (fun ω =&gt; d ω i)
+  values : ∀ ω i, d ω i = 1 ∨ d ω i = -1
+  plus : ∀ i, P {ω | d ω i = 1} = 1 / 2
+  minus : ∀ i, P {ω | d ω i = -1} = 1 / 2
+  indep : ProbabilityTheory.iIndepFun (fun i ω =&gt; d ω i) P
+
+/-- Law of the sampled indices: `c` i.i.d. uniform draws from `{1,…,n}`, with replacement. -/
+structure UniformWithReplacementLaw {Ω : Type*} [MeasurableSpace Ω] {n c : ℕ}
+    (P : Measure Ω) (idx : Ω → Fin c → Fin n) : Prop where
+  meas : ∀ t, Measurable (fun ω =&gt; idx ω t)
+  uniform : ∀ t j, P {ω | idx ω t = j} = ((n : ℝ≥0∞))⁻¹
+  indep : ProbabilityTheory.iIndepFun (fun t ω =&gt; idx ω t) P
+
+/-- Eqn. (eqn:lem:HU_eqn2new): `‖(H D V_k)_{i*}‖₂² ≤ 2k ln(40nk)/n` for all `i`. -/
+def HUEqn2New {n k : ℕ} (H D : Matrix (Fin n) (Fin n) ℝ) (Vk : Matrix (Fin n) (Fin k) ℝ) :
+    Prop :=
+  ∀ i, l2Norm (fun j =&gt; (H * D * Vk) i j) ^ 2 ≤
+    2 * (k : ℝ) * Real.log (40 * (n : ℝ) * (k : ℝ)) / (n : ℝ)
+
+/-- Eqn. (eqn:ppdd2). -/
+def Ppdd2 (k n c : ℕ) (ε : ℝ) : Prop :=
+  (c : ℝ) ≥ 192 * (k : ℝ) * Real.log (40 * (n : ℝ) * (k : ℝ)) / ε ^ 2 *
+    Real.log (192 * Real.sqrt 20 * (k : ℝ) * Real.log (40 * (n : ℝ) * (k : ℝ)) / ε ^ 2)
+
+/-- dm2017 Lemma lem:sample_lem40pfn2. `A = UΣVᵀ`, `V_k` = first `k` columns of `V`,
+`A_{k,⊥} = A − U_kΣ_kV_kᵀ`, `n = 2^q`, `H` normalized Hadamard, `D = diag(d)`,
+`S = samplingMatrix idx` as in RandLowRank; `Xp ω = (V_kᵀ D H S)^†`. The lemma is
+conditioned on Eqn. (eqn:lem:HU_eqn2new) (event `F`); the conditional probability
+`P(E | F) ≥ .9` is written as `0.9 · P F ≤ P (F ∩ E)`. `ε ∈ (0,1/2]` is inherited from
+thm:relerrLowRank, whose proof this lemma belongs to. -/
+theorem sample_lem40pfn2
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (m q k c : ℕ) (hkm : k ≤ m) (hkn : k ≤ 2 ^ q)
+    (A : Matrix (Fin m) (Fin (2 ^ q)) ℝ) (U : Matrix (Fin m) (Fin m) ℝ)
+    (Sig : Matrix (Fin m) (Fin (2 ^ q)) ℝ) (V : Matrix (Fin (2 ^ q)) (Fin (2 ^ q)) ℝ)
+    (hSVD : IsSVD A U Sig V)
+    (ε : ℝ) (hε0 : 0 &lt; ε) (hε1 : ε ≤ 1 / 2)
+    (d : Ω → Fin (2 ^ q) → ℝ) (hd : RademacherDiagonalLaw P d)
+    (idx : Ω → Fin c → Fin (2 ^ q)) (hidx : UniformWithReplacementLaw P idx)
+    (hindep : ProbabilityTheory.IndepFun d idx P)
+    (Xp : Ω → Matrix (Fin c) (Fin k) ℝ)
+    (hXp : ∀ ω, IsMoorePenroseInverse
+      ((V.submatrix id (Fin.castLE hkn))ᵀ * Matrix.diagonal (d ω) * normalizedHadamard q *
+        samplingMatrix (idx ω)) (Xp ω))
+    (hc : Ppdd2 k (2 ^ q) c ε) :
+    let H := normalizedHadamard q
+    let Vk := V.submatrix id (Fin.castLE hkn)
+    let Aperp := A - truncatedSVD U Sig V hkm hkn
+    let X := fun ω =&gt; Vkᵀ * Matrix.diagonal (d ω) * H * samplingMatrix (idx ω)
+    let F := {ω | HUEqn2New H (Matrix.diagonal (d ω)) Vk}
+    let E := {ω | 2 * frobSq (Aperp * Matrix.diagonal (d ω) * H * samplingMatrix (idx ω) *
+        (Xp ω - (X ω)ᵀ)) ≤ 80 * ε ^ 2 * frobSq Aperp}
+    (9 / 10 : ℝ≥0∞) * P F ≤ P (F ∩ E) := by
+  sorry
+
+end RNLAPhaseB.DM2017.SampleLem40pfn2
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The conditional success assertion is expressed by an intersection probability. Aₖ,⊥ denotes A minus its SVD truncation.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-sample-lem40pfn3/">Tail interaction with the sampled leading subspace →</a><a href="../hmt2011--prop-gauss-inv-tails/">Two tail bounds for a Gaussian pseudoinverse →</a><a href="../hmt2011--thm-inv-gauss-frob-tail/">Tail of the squared Frobenius norm of a Gaussian pseudoinverse →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../dm2017--lem-sample-lem40pfn1/"><span class="small-caps">Previous statement</span>Pseudoinverse stability of the sampled leading subspace →</a><a href="../dm2017--lem-sample-lem40pfn3/"><span class="small-caps">Next statement</span>Tail interaction with the sampled leading subspace →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preconditioned conjugate gradients for a graph Laplacian · FARMS</title><meta name="description" content="A sparse approximate Cholesky factor gives an iteration and arithmetic-cost bound for consistent Laplacian systems.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Preconditioned conjugate gradients for a graph Laplacian · FARMS"><meta property="og:description" content="A sparse approximate Cholesky factor gives an iteration and arithmetic-cost bound for consistent Laplacian systems."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Corollary · Statement with omitted proof</span></div>
+<h1>Preconditioned conjugate gradients for a graph Laplacian</h1><p class="lead">A sparse approximate Cholesky factor gives an iteration and arithmetic-cost bound for consistent Laplacian systems.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: cor:laplacian-solver</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--cor-laplacian-solver.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>A sparse approximate Cholesky factor gives an iteration and arithmetic-cost bound for consistent Laplacian systems.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>T</mi><mo>≤</mo><mn>1</mn><mo>+</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>3</mn></msub><mo stretchy="false">(</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>ϵ</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"/><mi mathvariant="normal">∥</mi><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi>T</mi></msub><msub><mi mathvariant="normal">∥</mi><mi>L</mi></msub><mo>≤</mo><mi>ϵ</mi><mi mathvariant="normal">∥</mi><mi>x</mi><msub><mi mathvariant="normal">∥</mi><mi>L</mi></msub><mo separator="true">,</mo><mspace width="2em"/><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">p</mi></mrow><mo>=</mo><mi>O</mi><mo stretchy="false">(</mo><mi>m</mi><msup><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T\le1+\log_3(1/\epsilon),\qquad \|x-x_T\|_L\le\epsilon\|x\|_L,\qquad {\rm cost/step}=O(m\log^2n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord">1/</span><span class="mord mathnormal">ϵ</span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">ϵ</span><span class="mord">∥</span><span class="mord mathnormal">x</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">cost/step</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1484em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8984em;"><span style="top:-3.1473em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The graph is weighted, undirected and loop-free; CCᵀ lies between L/2 and 3L/2, and C has the stated triangular structure and sparsity. The right-hand side is consistent and 0 &lt; ε &lt; 1.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: cor:laplacian-solver</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem laplacian_pcg_solver :
+    ∀ c₀ : ℝ, ∀ N₀ : ℕ, ∃ K : ℝ, 0 &lt; K ∧ ∃ N : ℕ,
+      ∀ (n : ℕ) (w : Fin n → Fin n → ℝ) (C : Matrix (Fin n) (Fin n) ℝ),
+        IsWeightedLoopFreeUndirectedGraph w →
+        MorallyLowerTriangular C →
+        PsdLE ((1 / 2 : ℝ) • graphLaplacian w) (C * Cᵀ) →
+        PsdLE (C * Cᵀ) ((3 / 2 : ℝ) • graphLaplacian w) →
+        (N₀ ≤ n → (matrixNnz C : ℝ) ≤ c₀ * ((graphSparsity w : ℝ) * Real.log n ^ 2)) →
+        ∀ X : Matrix (Fin n) (Fin n) ℝ, IsMoorePenroseInverse (C * Cᵀ) X →
+        ∃ prog : Arithmetic.Program (n + n + n + n),
+          ∀ f : Fin n → ℝ, (∃ x, graphLaplacian w *ᵥ x = f) →
+          ∀ ε : ℝ, 0 &lt; ε → ε &lt; 1 →
+            ∃ T : ℕ, (T : ℝ) ≤ 1 + Real.logb 3 (1 / ε) ∧
+              (∀ x, graphLaplacian w *ᵥ x = f →
+                lSeminorm (graphLaplacian w) (x - (pcgIterate (graphLaplacian w) X f T).x)
+                  ≤ ε * lSeminorm (graphLaplacian w) x) ∧
+              (N ≤ n → ∀ k, k &lt; T →
+                StepComputedWithin prog (graphLaplacian w) X
+                  (pcgIterate (graphLaplacian w) X f k)
+                  (K * ((graphSparsity w : ℝ) * Real.log n ^ 2))) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020.LaplacianSolver
+
+open RNLAPhaseB.Complexity
+
+/-- Weighted, loop-free, undirected graph on `V = {1,…,n}` given by a nonnegative weight
+function `w : V × V → ℝ₊` with `w i i = 0` and `w i j = w j i` (book.md:1185). -/
+def IsWeightedLoopFreeUndirectedGraph {n : ℕ} (w : Fin n → Fin n → ℝ) : Prop :=
+  (∀ i j, 0 ≤ w i j) ∧ (∀ i, w i i = 0) ∧ (∀ i j, w i j = w j i)
+
+/-- Elementary Laplacian `Δ_uv = (δ_u - δ_v)(δ_u - δ_v)^*` (book.md:3327-3329). -/
+noncomputable def elementaryLaplacian {n : ℕ} (u v : Fin n) : Matrix (Fin n) (Fin n) ℝ :=
+  Matrix.vecMulVec (Pi.single u (1 : ℝ) - Pi.single v 1) (Pi.single u (1 : ℝ) - Pi.single v 1)
+
+/-- Graph Laplacian `L = ∑_{e = uv} w(e) Δ_e`, each unordered edge counted once. -/
+noncomputable def graphLaplacian {n : ℕ} (w : Fin n → Fin n → ℝ) : Matrix (Fin n) (Fin n) ℝ :=
+  ∑ u : Fin n, ∑ v : Fin n, if u &lt; v then w u v • elementaryLaplacian u v else 0
+
+/-- The sparsity `m`: number of strictly positive weights `w_ij` with `i ≤ j`. -/
+noncomputable def graphSparsity {n : ℕ} (w : Fin n → Fin n → ℝ) : ℕ := by
+  classical
+  exact (Finset.univ.filter (fun p : Fin n × Fin n =&gt; p.1 ≤ p.2 ∧ 0 &lt; w p.1 p.2)).card
+
+/-- Semidefinite order `A ≼ B`. -/
+def PsdLE {n : ℕ} (A B : Matrix (Fin n) (Fin n) ℝ) : Prop := (B - A).PosSemidef
+
+/-- Morally lower-triangular: a (known) permutation of the rows brings `C` into
+lower-triangular form. -/
+def MorallyLowerTriangular {n : ℕ} (C : Matrix (Fin n) (Fin n) ℝ) : Prop :=
+  ∃ σ : Equiv.Perm (Fin n), ∀ i j : Fin n, i &lt; j → C (σ i) j = 0
+
+/-- Moore–Penrose relations: `X` is the pseudoinverse of `M`. -/
+def IsMoorePenroseInverse {n : ℕ} (M X : Matrix (Fin n) (Fin n) ℝ) : Prop :=
+  M * X * M = M ∧ X * M * X = X ∧ (M * X)ᵀ = M * X ∧ (X * M)ᵀ = X * M
+
+/-- The seminorm `‖v‖_L = (v^* L v)^{1/2}`. -/
+noncomputable def lSeminorm {n : ℕ} (L : Matrix (Fin n) (Fin n) ℝ) (v : Fin n → ℝ) : ℝ :=
+  Real.sqrt (v ⬝ᵥ (L *ᵥ v))
+
+/-- State of preconditioned conjugate gradient: iterate, residual, preconditioned
+residual, search direction. -/
+structure PCGState (n : ℕ) where
+  x : Fin n → ℝ
+  r : Fin n → ℝ
+  z : Fin n → ℝ
+  p : Fin n → ℝ
+
+/-- PCG initialization with zero initial guess; `X` applies the (pseudo)inverse of the
+preconditioner `CC^*`. -/
+noncomputable def pcgInit {n : ℕ} (X : Matrix (Fin n) (Fin n) ℝ) (f : Fin n → ℝ) : PCGState n :=
+  ⟨0, f, X *ᵥ f, X *ᵥ f⟩
+
+/-- One standard (exact-arithmetic) PCG iteration for `L x = f` with preconditioner
+inverse `X`. -/
+noncomputable def pcgStep {n : ℕ} (L X : Matrix (Fin n) (Fin n) ℝ) (s : PCGState n) :
+    PCGState n :=
+  let α := (s.r ⬝ᵥ s.z) / (s.p ⬝ᵥ (L *ᵥ s.p))
+  let x&#x27; := s.x + α • s.p
+  let r&#x27; := s.r - α • (L *ᵥ s.p)
+  let z&#x27; := X *ᵥ r&#x27;
+  let β := (r&#x27; ⬝ᵥ z&#x27;) / (s.r ⬝ᵥ s.z)
+  ⟨x&#x27;, r&#x27;, z&#x27;, z&#x27; + β • s.p⟩
+
+/-- The state after `k` PCG iterations. -/
+noncomputable def pcgIterate {n : ℕ} (L X : Matrix (Fin n) (Fin n) ℝ) (f : Fin n → ℝ)
+    (k : ℕ) : PCGState n :=
+  (pcgStep L X)^[k] (pcgInit X f)
+
+/-- Encoding of a PCG state as the input vector of an arithmetic program. -/
+def PCGState.toInput {n : ℕ} (s : PCGState n) : Fin (n + n + n + n) → ℝ :=
+  Fin.append (Fin.append (Fin.append s.x s.r) s.z) s.p
+
+/-- Encoding of a PCG state as an output list. -/
+def PCGState.toList {n : ℕ} (s : PCGState n) : List ℝ :=
+  List.ofFn s.x ++ List.ofFn s.r ++ List.ofFn s.z ++ List.ofFn s.p
+
+/-- The arithmetic program performs the PCG iteration from state `s` exactly, using at
+most `bound` arithmetic operations (+, -, *, / each cost one) in one successful run. -/
+def StepComputedWithin {n : ℕ} (prog : Arithmetic.Program (n + n + n + n))
+    (L X : Matrix (Fin n) (Fin n) ℝ) (s : PCGState n) (bound : ℝ) : Prop :=
+  ∃ output cost, prog.run s.toInput = some (output, cost) ∧
+    output = (pcgStep L X s).toList ∧ (cost : ℝ) ≤ bound
+
+/-- mt2020 cor:laplacian-solver. If `C` satisfies eqn:approx-cholesky
+(`0.5 L ≼ CC^* ≼ 1.5 L`, `C` morally lower-triangular, `nnz(C) = O(m log² n)`), then
+every consistent system `L x = f` is solved to relative error `ε` in `‖·‖_L` by at most
+`1 + log₃(1/ε)` PCG iterations (preconditioner `CC^*`, applied via its pseudoinverse,
+zero initial guess), each costing `O(m log² n)` arithmetic operations. The Big-O
+hypothesis on `nnz(C)` is a family hypothesis with constant `c₀` and threshold `N₀`;
+the per-iteration Big-O constant `K` and threshold `N` may depend on them only. -/
+theorem laplacian_pcg_solver :
+    ∀ c₀ : ℝ, ∀ N₀ : ℕ, ∃ K : ℝ, 0 &lt; K ∧ ∃ N : ℕ,
+      ∀ (n : ℕ) (w : Fin n → Fin n → ℝ) (C : Matrix (Fin n) (Fin n) ℝ),
+        IsWeightedLoopFreeUndirectedGraph w →
+        MorallyLowerTriangular C →
+        PsdLE ((1 / 2 : ℝ) • graphLaplacian w) (C * Cᵀ) →
+        PsdLE (C * Cᵀ) ((3 / 2 : ℝ) • graphLaplacian w) →
+        (N₀ ≤ n → (matrixNnz C : ℝ) ≤ c₀ * ((graphSparsity w : ℝ) * Real.log n ^ 2)) →
+        ∀ X : Matrix (Fin n) (Fin n) ℝ, IsMoorePenroseInverse (C * Cᵀ) X →
+        ∃ prog : Arithmetic.Program (n + n + n + n),
+          ∀ f : Fin n → ℝ, (∃ x, graphLaplacian w *ᵥ x = f) →
+          ∀ ε : ℝ, 0 &lt; ε → ε &lt; 1 →
+            ∃ T : ℕ, (T : ℝ) ≤ 1 + Real.logb 3 (1 / ε) ∧
+              (∀ x, graphLaplacian w *ᵥ x = f →
+                lSeminorm (graphLaplacian w) (x - (pcgIterate (graphLaplacian w) X f T).x)
+                  ≤ ε * lSeminorm (graphLaplacian w) x) ∧
+              (N ≤ n → ∀ k, k &lt; T →
+                StepComputedWithin prog (graphLaplacian w) X
+                  (pcgIterate (graphLaplacian w) X f k)
+                  (K * ((graphSparsity w : ℝ) * Real.log n ^ 2))) := by
+  sorry
+
+end RNLAPhaseB.MT2020.LaplacianSolver
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The Lean statement separates existence of a suitable arithmetic program, the iteration bound, and its asymptotic per-step cost. Error is measured in the L-seminorm.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../mt2020--thm-rand-krylov/">Expected eigenvalue error of randomized Krylov iteration →</a><a href="../mt2020--thm-rand-power/">Expected eigenvalue error of randomized power iteration →</a><a href="../mt2020--thm-rrf-srtt/">Spectral error of an SRTT rangefinder →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../hmt2011--thm-truncation/"><span class="small-caps">Previous statement</span>Error after truncating a projected approximation →</a><a href="../mt2020--thm-mtx-sampling/"><span class="small-caps">Next statement</span>Expectation and tail bounds for matrix sampling →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Error after truncating a projected approximation · FARMS</title><meta name="description" content="A best rank-k truncation of a projected matrix adds at most the next singular value to the projection error.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Error after truncating a projected approximation · FARMS"><meta property="og:description" content="A best rank-k truncation of a projected matrix adds at most the next singular value to the projection error."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Error after truncating a projected approximation</h1><p class="lead">A best rank-k truncation of a projected matrix adds at most the next singular value to the projection error.</p>
+<p class="source-line"><a href="https://doi.org/10.1137/090771806">Halko, Martinsson &amp; Tropp ↗</a><br>Source label: thm:truncation</p>
+<div class="actions"><a class="button" href="../../artifacts/hmt2011--thm-truncation.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>A best rank-k truncation of a projected matrix adds at most the next singular value to the projection error.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><msub><mover accent="true"><mi>A</mi><mo stretchy="true">^</mo></mover><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msub><mi mathvariant="normal">∥</mi><mo>≤</mo><msub><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mi mathvariant="normal">∥</mi><mo stretchy="false">(</mo><mi>I</mi><mo>−</mo><msub><mi>P</mi><mi>Z</mi></msub><mo stretchy="false">)</mo><mi>A</mi><mi mathvariant="normal">∥</mi></mrow><annotation encoding="application/x-tex">\|A-\widehat A_{(k)}\|\le\sigma_{k+1}+\|(I-P_Z)A\|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2785em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9233em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">A</span></span><span class="svg-align" style="width:calc(100% - 0.2778em);margin-left:0.2778em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.24em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.24em" viewBox="0 0 1062 239" preserveAspectRatio="none"><path d="M529 0h5l519 115c5 1 9 5 9 10 0 1-1 2-1 3l-4 22
+c-1 5-5 9-11 9h-2L532 67 19 159h-2c-5 0-9-4-11-9l-5-22c-1-6 2-12 8-13z"/></svg></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7917em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">Z</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord mathnormal">A</span><span class="mord">∥</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>Z has ℓ ≥ k columns and Â₍ₖ₎ is a best rank-at-most-k approximation to P_ZA in spectral norm.</li></ul>
+<h3>Source</h3><p class="small">Halko, Martinsson &amp; Tropp. Finding structure with randomness.</p><p class="small">Source label: thm:truncation</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem truncation_error_bound {m n ℓ : ℕ} (k : ℕ) (hk : k ≤ ℓ)
+    (A : Matrix (Fin m) (Fin n) ℝ) (Z : Matrix (Fin m) (Fin ℓ) ℝ)
+    (Ahat : Matrix (Fin m) (Fin n) ℝ)
+    (hAhat : IsBestRankApproxSpectral k (orthogonalProjector Z * A) Ahat) :
+    ‖A - Ahat‖ ≤ singularValue A (k + 1) + ‖(1 - orthogonalProjector Z) * A‖ := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.HMT2011Truncation
+
+/-- The `j`-th largest entry, counted with multiplicity, of a finite real family `lam`.
+It is the supremum of the thresholds `t` for which at least `j` indices satisfy `t ≤ lam i`.
+For `1 ≤ j ≤ n` this is the `j`-th largest value. For `j &gt; n` the set is empty, so the
+value is `0` (the usual zero padding). -/
+noncomputable def kthLargest {n : ℕ} (lam : Fin n → ℝ) (j : ℕ) : ℝ := by
+  classical
+  exact sSup {t : ℝ | j ≤ (Finset.univ.filter (fun i =&gt; t ≤ lam i)).card}
+
+/-- The `j`-th singular value `σ_j` of a real matrix `A` (1-based index). It is the square
+root of the `j`-th largest eigenvalue of the positive semidefinite matrix `Aᴴ A`, and it is
+zero-padded beyond the number of columns. It is derived from `A`; it is not a free sequence. -/
+noncomputable def singularValue {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (j : ℕ) : ℝ :=
+  Real.sqrt (kthLargest (Matrix.isHermitian_conjTranspose_mul_self A).eigenvalues j)
+
+/-- `Ahat` is a best rank-`k` approximation of `M` with respect to the spectral norm:
+`rank Ahat ≤ k`, and `Ahat` minimizes `‖M - B‖` (the spectral/ℓ₂-operator norm) over all
+`B` with `rank B ≤ k`. -/
+def IsBestRankApproxSpectral {m n : ℕ} (k : ℕ) (M Ahat : Matrix (Fin m) (Fin n) ℝ) : Prop :=
+  Ahat.rank ≤ k ∧ ∀ B : Matrix (Fin m) (Fin n) ℝ, B.rank ≤ k → ‖M - Ahat‖ ≤ ‖M - B‖
+
+/-- HMT 2011, Theorem (thm:truncation). Let `A` be an `m × n` matrix with singular values
+`σ_1 ≥ σ_2 ≥ …`, and let `Z` be an `m × ℓ` matrix with `ℓ ≥ k`. Suppose `Ahat` is a best
+rank-`k` approximation of `P_Z A` with respect to the spectral norm. Then
+`‖A - Ahat‖ ≤ σ_{k+1} + ‖(I - P_Z) A‖`. -/
+theorem truncation_error_bound {m n ℓ : ℕ} (k : ℕ) (hk : k ≤ ℓ)
+    (A : Matrix (Fin m) (Fin n) ℝ) (Z : Matrix (Fin m) (Fin ℓ) ℝ)
+    (Ahat : Matrix (Fin m) (Fin n) ℝ)
+    (hAhat : IsBestRankApproxSpectral k (orthogonalProjector Z * A) Ahat) :
+    ‖A - Ahat‖ ≤ singularValue A (k + 1) + ‖(1 - orthogonalProjector Z) * A‖ := by
+  sorry
+
+end RNLAPhaseB.HMT2011Truncation
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Optimality of the truncation is a premise defined over all admissible comparison matrices.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-restate/">Best rank-k approximation within a sampled column space →</a><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a><a href="../hmt2011--thm-avg-spec-error-gauss/">Expected spectral error of Gaussian rangefinding →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../hmt2011--thm-tail-spec-error-gauss/"><span class="small-caps">Previous statement</span>Spectral tail bound for Gaussian rangefinding →</a><a href="../mt2020--cor-laplacian-solver/"><span class="small-caps">Next statement</span>Preconditioned conjugate gradients for a graph Laplacian →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

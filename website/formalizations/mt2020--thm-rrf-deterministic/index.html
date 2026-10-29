@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deterministic spectral error of a rangefinder · FARMS</title><meta name="description" content="The next singular value and a trailing-subspace interaction bound the rangefinder residual.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Deterministic spectral error of a rangefinder · FARMS"><meta property="og:description" content="The next singular value and a trailing-subspace interaction bound the rangefinder residual."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Deterministic spectral error of a rangefinder</h1><p class="lead">The next singular value and a trailing-subspace interaction bound the rangefinder residual.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: thm:rrf-deterministic</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-rrf-deterministic.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The next singular value and a trailing-subspace interaction bound the rangefinder residual.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mo stretchy="false">(</mo><mi>I</mi><mo>−</mo><msub><mi>P</mi><mrow><mi>B</mi><mi>X</mi></mrow></msub><mo stretchy="false">)</mo><mi>B</mi><mi mathvariant="normal">∥</mi><mo>≤</mo><msub><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mi mathvariant="normal">∥</mi><msub><mi mathvariant="normal">Σ</mi><mn>2</mn></msub><msub><mi>X</mi><mn>2</mn></msub><msubsup><mi>X</mi><mn>1</mn><mo>†</mo></msubsup><mi mathvariant="normal">∥</mi></mrow><annotation encoding="application/x-tex">\|(I-P_{BX})B\|\le\sigma_{k+1}+\|\Sigma_2X_2X_1^\dagger\|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mord mathnormal mtight" style="margin-right:0.0785em;">X</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7917em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2333em;vertical-align:-0.2663em;"></span><span class="mord">∥</span><span class="mord"><span class="mord">Σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.967em;"><span style="top:-2.4337em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span><span style="top:-3.1809em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2663em;"><span></span></span></span></span></span></span><span class="mord">∥</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The saved representation uses a square matrix with a specified SVD, k ≤ ℓ, and a full-row-rank leading test block X₁.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: thm:rrf-deterministic</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem rrf_deterministic {𝕜 : Type*} [RCLike 𝕜] {n ℓ : ℕ}
+    (B : Matrix (Fin n) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin ℓ) 𝕜)
+    (U V : Matrix (Fin n) (Fin n) 𝕜) (σ : Fin n → ℝ)
+    (hU : Uᴴ * U = 1 ∧ U * Uᴴ = 1) (hV : Vᴴ * V = 1 ∧ V * Vᴴ = 1)
+    (hσ_nonneg : ∀ i, 0 ≤ σ i) (hσ_anti : Antitone σ)
+    (hSVD : B = U * Matrix.diagonal (fun i =&gt; ((σ i : ℝ) : 𝕜)) * Vᴴ)
+    (k : ℕ) (hkℓ : k ≤ ℓ) (hkn : k ≤ n)
+    (hX1 : FullRowRank ((V.submatrix id (leadingIdx hkn))ᴴ * X))
+    (X1pinv : Matrix (Fin ℓ) (Fin k) 𝕜)
+    (hpinv : IsMoorePenroseInverse ((V.submatrix id (leadingIdx hkn))ᴴ * X) X1pinv) :
+    ‖(1 - orthogonalProjector (B * X)) * B‖ ≤
+      singularValueNext σ k +
+        ‖Matrix.diagonal (fun j =&gt; ((σ (trailingIdx hkn j) : ℝ) : 𝕜)) *
+            ((V.submatrix id (trailingIdx hkn))ᴴ * X) * X1pinv‖ := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020RRFDeterministic
+
+/-- Leading index embedding `Fin k → Fin n` (first `k` columns). -/
+def leadingIdx {k n : ℕ} (hk : k ≤ n) : Fin k → Fin n := Fin.castLE hk
+
+/-- Trailing index embedding `Fin (n - k) → Fin n` (remaining `n - k` columns). -/
+def trailingIdx {k n : ℕ} (hk : k ≤ n) : Fin (n - k) → Fin n :=
+  fun j =&gt; ⟨k + j.val, by have := j.isLt; omega⟩
+
+/-- A matrix has full row rank when its coordinate linear map is surjective
+(its rows are linearly independent / its rank equals its number of rows). -/
+def FullRowRank {𝕜 : Type*} [CommSemiring 𝕜] {m p : Type*} [Fintype p] [DecidableEq p]
+    (M : Matrix m p 𝕜) : Prop :=
+  Function.Surjective (Matrix.toLin&#x27; M)
+
+/-- `A&#x27;` is the Moore–Penrose pseudoinverse `A^†` of `A`. -/
+def IsMoorePenroseInverse {𝕜 : Type*} [RCLike 𝕜] {m p : Type*} [Fintype m] [Fintype p]
+    (A : Matrix m p 𝕜) (A&#x27; : Matrix p m 𝕜) : Prop :=
+  A * A&#x27; * A = A ∧ A&#x27; * A * A&#x27; = A&#x27; ∧ (A * A&#x27;)ᴴ = A * A&#x27; ∧ (A&#x27; * A)ᴴ = A&#x27; * A
+
+/-- The singular value `σ_{k+1}` (1-based) read from the diagonal `σ` of the SVD,
+zero-padded when `k + 1 &gt; n` (then `Σ₂` is empty). -/
+def singularValueNext {n : ℕ} (σ : Fin n → ℝ) (k : ℕ) : ℝ :=
+  if h : k &lt; n then σ ⟨k, h⟩ else 0
+
+/-- mt2020 thm:rrf-deterministic (master error bound, spectral norm).
+Setting (m = n after zero extension): `B = U diag(σ) Vᴴ` with `U, V` square unitary,
+`σ` nonnegative and weakly decreasing. For `k ≤ ℓ`, `V₁` = first `k` columns of `V`,
+`V₂` = remaining `n - k` columns, `Σ₂ = diag(σ_{k+1}, …, σ_n)`, `X₁ = V₁ᴴ X`,
+`X₂ = V₂ᴴ X`, and `X₁` is assumed to have full row rank. With `Y = B X`,
+`‖(I - P_Y) B‖ ≤ σ_{k+1} + ‖Σ₂ X₂ X₁^†‖` in the spectral norm. -/
+theorem rrf_deterministic {𝕜 : Type*} [RCLike 𝕜] {n ℓ : ℕ}
+    (B : Matrix (Fin n) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin ℓ) 𝕜)
+    (U V : Matrix (Fin n) (Fin n) 𝕜) (σ : Fin n → ℝ)
+    (hU : Uᴴ * U = 1 ∧ U * Uᴴ = 1) (hV : Vᴴ * V = 1 ∧ V * Vᴴ = 1)
+    (hσ_nonneg : ∀ i, 0 ≤ σ i) (hσ_anti : Antitone σ)
+    (hSVD : B = U * Matrix.diagonal (fun i =&gt; ((σ i : ℝ) : 𝕜)) * Vᴴ)
+    (k : ℕ) (hkℓ : k ≤ ℓ) (hkn : k ≤ n)
+    (hX1 : FullRowRank ((V.submatrix id (leadingIdx hkn))ᴴ * X))
+    (X1pinv : Matrix (Fin ℓ) (Fin k) 𝕜)
+    (hpinv : IsMoorePenroseInverse ((V.submatrix id (leadingIdx hkn))ᴴ * X) X1pinv) :
+    ‖(1 - orthogonalProjector (B * X)) * B‖ ≤
+      singularValueNext σ k +
+        ‖Matrix.diagonal (fun j =&gt; ((σ (trailingIdx hkn j) : ℝ) : 𝕜)) *
+            ((V.submatrix id (trailingIdx hkn))ᴴ * X) * X1pinv‖ := by
+  sorry
+
+end RNLAPhaseB.MT2020RRFDeterministic
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The displayed formalization covers the spectral-norm bound. The source also mentions related bounds for quadratic unitarily invariant norms.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a><a href="../hmt2011--thm-avg-spec-error-gauss/">Expected spectral error of Gaussian rangefinding →</a><a href="../mt2020--cor-rrf-power-gauss/">Gaussian power-rangefinder moment bound →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--thm-randhbs/"><span class="small-caps">Previous statement</span>Cost of randomized HBS construction →</a><a href="../mt2020--thm-rrf-gauss/"><span class="small-caps">Next statement</span>Expected error of a Gaussian rangefinder →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

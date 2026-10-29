@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coercivity and consistency of finite-element quadrature · FARMS</title><meta name="description" content="The two specified quadrature rules preserve coercivity and admit second-order bounds for bilinear-form and load errors.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Coercivity and consistency of finite-element quadrature · FARMS"><meta property="og:description" content="The two specified quadrature rules preserve coercivity and admit second-order bounds for bilinear-form and load errors."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Lemma · Statement with omitted proof</span></div>
+<h1>Coercivity and consistency of finite-element quadrature</h1><p class="lead">The two specified quadrature rules preserve coercivity and admit second-order bounds for bilinear-form and load errors.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Lemma 5.1 · printed p. 69</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--lem-5-1.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The two specified quadrature rules preserve coercivity and admit second-order bounds for bilinear-form and load errors.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msub><mi>a</mi><mn>0</mn></msub><mi mathvariant="normal">∣</mi><mi>χ</mi><msubsup><mi mathvariant="normal">∣</mi><mn>1</mn><mn>2</mn></msubsup></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><msub><mi>a</mi><mi>h</mi></msub><mo stretchy="false">(</mo><mi>χ</mi><mo separator="true">,</mo><mi>χ</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>C</mi><mi mathvariant="normal">∣</mi><mi>χ</mi><msubsup><mi mathvariant="normal">∣</mi><mn>1</mn><mn>2</mn></msubsup><mo separator="true">,</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi mathvariant="normal">∣</mi><msub><mi>a</mi><mi>h</mi></msub><mo stretchy="false">(</mo><mi>ψ</mi><mo separator="true">,</mo><mi>χ</mi><mo stretchy="false">)</mo><mo>−</mo><mi>a</mi><mo stretchy="false">(</mo><mi>ψ</mi><mo separator="true">,</mo><mi>χ</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><mi>C</mi><msup><mi>h</mi><mn>2</mn></msup><mi mathvariant="normal">∥</mi><mi>a</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>C</mi><mn>2</mn></msup></msub><mi mathvariant="normal">∣</mi><mi>ψ</mi><msub><mi mathvariant="normal">∣</mi><mn>1</mn></msub><mi mathvariant="normal">∣</mi><mi>χ</mi><msub><mi mathvariant="normal">∣</mi><mn>1</mn></msub><mi mathvariant="normal">.</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}a_0|\chi|_1^2&amp;\le a_h(\chi,\chi)\le C|\chi|_1^2,\\ |a_h(\psi,\chi)-a(\psi,\chi)|&amp;\le Ch^2\|a\|_{C^2}|\psi|_1|\chi|_1.\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.7482em;vertical-align:-1.1241em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6241em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∣</span><span class="mord mathnormal">χ</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.2359em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∣</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">ψ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">χ</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">ψ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">χ</span><span class="mclose">)</span><span class="mord">∣</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.1241em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6241em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">χ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">χ</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord">∣</span><span class="mord mathnormal">χ</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mpunct">,</span></span></span><span style="top:-2.2359em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">∥</span><span class="mord mathnormal">a</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.0359em;">ψ</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∣</span><span class="mord mathnormal">χ</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.1241em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A polygonal domain, triangulations with a fixed minimum-angle bound, positive diffusion with two continuous derivatives, and sufficiently regular forcing.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Lemma 5.1 · printed p. 69</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem lem_5_1 (Ω : Set (Euclidean 2)) (hΩ : IsPolygonalDomain Ω)
+    (𝒯 : ℝ → Triangulation Ω) (h𝒯 : ∀ h : ℝ, 0 &lt; h → h &lt; 1 → meshSize (𝒯 h) = h)
+    (hangle : MinAngleBounded 𝒯) (rule : QuadRule) :
+    (∀ (a : Euclidean 2 → ℝ), ContDiff ℝ (⊤ : ℕ∞) a → ∀ a₀ : ℝ, 0 &lt; a₀ →
+      (∀ x ∈ closure Ω, a₀ ≤ a x) →
+      ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (χ : Euclidean 2 → ℝ) (Gχ : Fin 2 → Euclidean 2 → ℝ),
+        InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+          a₀ * H1Semi Ω Gχ ^ 2 ≤ ah rule (𝒯 h) a χ χ ∧
+          ah rule (𝒯 h) a χ χ ≤ C * H1Semi Ω Gχ ^ 2) ∧
+    (∃ C : ℝ, ∀ (a : Euclidean 2 → ℝ), ContDiff ℝ (⊤ : ℕ∞) a → ∀ a₀ : ℝ, 0 &lt; a₀ →
+      (∀ x ∈ closure Ω, a₀ ≤ a x) →
+      ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (ψ χ : Euclidean 2 → ℝ) (Gψ Gχ : Fin 2 → Euclidean 2 → ℝ),
+        InSh (𝒯 h) ψ → HasH1Gradient Ω ψ Gψ → InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+          |ah rule (𝒯 h) a ψ χ - aForm Ω a Gψ Gχ| ≤
+            C * h ^ 2 * C2Norm Ω a * H1Semi Ω Gψ * H1Semi Ω Gχ) ∧
+    (∃ C : ℝ, ∀ (f : Euclidean 2 → ℝ) (G : Fin 2 → Euclidean 2 → ℝ)
+        (H : Fin 2 → Fin 2 → Euclidean 2 → ℝ),
+        ContinuousOn f (closure Ω) → HasH2Derivs Ω f G H →
+        ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (χ : Euclidean 2 → ℝ) (Gχ : Fin 2 → Euclidean 2 → ℝ),
+          InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+            |lh rule (𝒯 h) f χ - l2Form Ω f χ| ≤ C * h ^ 2 * H2Norm Ω f G H * H1Semi Ω Gχ) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Lem51
+
+/-- Closed triangle with vertices v 0, v 1, v 2. -/
+def triangle (v : Fin 3 → Euclidean 2) : Set (Euclidean 2) :=
+  convexHull ℝ (Set.range v)
+
+/-- Polygonal domain: a bounded connected open set whose boundary Γ is a finite union of segments. -/
+def IsPolygonalDomain (Ω : Set (Euclidean 2)) : Prop :=
+  IsOpen Ω ∧ IsConnected Ω ∧ Bornology.IsBounded Ω ∧
+    ∃ (m : ℕ) (A B : Fin m → Euclidean 2), frontier Ω = ⋃ k, segment ℝ (A k) (B k)
+
+/-- Triangulation (Sect. 5.2): closed triangles covering the closure of Ω. Distinct triangles meet
+in the empty set, a common node or a common edge. No node lies in the interior of an edge. -/
+structure Triangulation (Ω : Set (Euclidean 2)) where
+  n : ℕ
+  vert : Fin n → Fin 3 → Euclidean 2
+  indep : ∀ K, AffineIndependent ℝ (vert K)
+  cover : closure Ω = ⋃ K, triangle (vert K)
+  conforming : ∀ K L, K ≠ L →
+    (triangle (vert K) ∩ triangle (vert L) = ∅ ∨
+     (∃ p q, vert K p = vert L q ∧ triangle (vert K) ∩ triangle (vert L) = {vert K p}) ∨
+     (∃ p p&#x27; q q&#x27;, p ≠ p&#x27; ∧ vert K p = vert L q ∧ vert K p&#x27; = vert L q&#x27; ∧
+        triangle (vert K) ∩ triangle (vert L) = segment ℝ (vert K p) (vert K p&#x27;)))
+  noHangingNode : ∀ K L (p p&#x27; q : Fin 3), p ≠ p&#x27; →
+    vert L q ∉ openSegment ℝ (vert K p) (vert K p&#x27;)
+
+/-- h = max_K h_K, h_K = diam K. -/
+def meshSize {Ω : Set (Euclidean 2)} (T : Triangulation Ω) : ℝ :=
+  ⨆ K : Fin T.n, Metric.diam (triangle (T.vert K))
+
+/-- Angles of all triangles of all members of the family are bounded below independently of h. -/
+def MinAngleBounded {Ω : Set (Euclidean 2)} (𝒯 : ℝ → Triangulation Ω) : Prop :=
+  ∃ θ₀ : ℝ, 0 &lt; θ₀ ∧ ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ K : Fin (𝒯 h).n, ∀ p q r : Fin 3,
+    q ≠ p → r ≠ p → q ≠ r →
+      θ₀ ≤ EuclideanGeometry.angle ((𝒯 h).vert K q) ((𝒯 h).vert K p) ((𝒯 h).vert K r)
+
+/-- S_h: continuous on the closure of Ω, linear on each K, vanishing on Γ. -/
+def InSh {Ω : Set (Euclidean 2)} (T : Triangulation Ω) (v : Euclidean 2 → ℝ) : Prop :=
+  ContinuousOn v (closure Ω) ∧
+  (∀ K, ∃ c : ℝ, ∃ ℓ : Euclidean 2 →L[ℝ] ℝ, ∀ x ∈ triangle (T.vert K), v x = c + ℓ x) ∧
+  ∀ x ∈ frontier Ω, v x = 0
+
+/-- |K| = area(K). -/
+def area (v : Fin 3 → Euclidean 2) : ℝ := (volume (triangle v)).toReal
+
+/-- Barycenter P_K. -/
+def barycenter (v : Fin 3 → Euclidean 2) : Euclidean 2 := (1 / 3 : ℝ) • ∑ l, v l
+
+inductive QuadRule
+  | barycentric
+  | nodal
+
+/-- q_K from (5.60) (barycentric) and (5.64) (nodal). -/
+def quadK : QuadRule → (Fin 3 → Euclidean 2) → (Euclidean 2 → ℝ) → ℝ
+  | .barycentric, v, φ =&gt; area v * φ (barycenter v)
+  | .nodal, v, φ =&gt; (1 / 3 : ℝ) * area v * ∑ l, φ (v l)
+
+/-- i-th component of the gradient of v restricted to K. This gradient is constant on K and
+is taken at the interior point P_K. -/
+def elemGrad {Ω : Set (Euclidean 2)} (T : Triangulation Ω) (K : Fin T.n)
+    (v : Euclidean 2 → ℝ) (i : Fin 2) : ℝ :=
+  partialDeriv v i (barycenter (T.vert K))
+
+/-- a_h(v,w) = Σ_K q_K(a ∇v·∇w), (5.59). -/
+def ah {Ω : Set (Euclidean 2)} (rule : QuadRule) (T : Triangulation Ω)
+    (a v w : Euclidean 2 → ℝ) : ℝ :=
+  ∑ K, quadK rule (T.vert K) (fun x =&gt; a x * ∑ i, elemGrad T K v i * elemGrad T K w i)
+
+/-- (f,w)_h = Σ_K q_K(f w), (5.59). -/
+def lh {Ω : Set (Euclidean 2)} (rule : QuadRule) (T : Triangulation Ω)
+    (f w : Euclidean 2 → ℝ) : ℝ :=
+  ∑ K, quadK rule (T.vert K) (fun x =&gt; f x * w x)
+
+/-- a(v,w) = ∫_Ω a ∇v·∇w, with weak gradients Gv and Gw. -/
+def aForm (Ω : Set (Euclidean 2)) (a : Euclidean 2 → ℝ) (Gv Gw : Fin 2 → Euclidean 2 → ℝ) : ℝ :=
+  ∫ x in Ω, a x * ∑ i, Gv i x * Gw i x
+
+/-- (f,w) = ∫_Ω f w. -/
+def l2Form (Ω : Set (Euclidean 2)) (f w : Euclidean 2 → ℝ) : ℝ := ∫ x in Ω, f x * w x
+
+/-- |v|_1 from the weak gradient G. -/
+def H1Semi (Ω : Set (Euclidean 2)) (G : Fin 2 → Euclidean 2 → ℝ) : ℝ :=
+  Real.sqrt (∑ i, ∫ x in Ω, (G i x) ^ 2)
+
+/-- Weak first derivatives G i = D_i f and second derivatives H i j = D_j D_i f. -/
+def HasH2Derivs (Ω : Set (Euclidean 2)) (f : Euclidean 2 → ℝ)
+    (G : Fin 2 → Euclidean 2 → ℝ) (H : Fin 2 → Fin 2 → Euclidean 2 → ℝ) : Prop :=
+  HasH1Gradient Ω f G ∧ ∀ i, HasH1Gradient Ω (G i) (H i)
+
+/-- ‖f‖_2 = (Σ_{|α|≤2} ‖D^α f‖²)^{1/2}. The multi-indices of order 2 are the pairs i ≤ j. -/
+def H2Norm (Ω : Set (Euclidean 2)) (f : Euclidean 2 → ℝ)
+    (G : Fin 2 → Euclidean 2 → ℝ) (H : Fin 2 → Fin 2 → Euclidean 2 → ℝ) : ℝ :=
+  Real.sqrt ((∫ x in Ω, (f x) ^ 2) + (∑ i, ∫ x in Ω, (G i x) ^ 2) +
+    ∑ i, ∑ j, if i ≤ j then ∫ x in Ω, (H i j x) ^ 2 else 0)
+
+/-- ‖a‖_{C²}: sup over the closure of Ω of |D^α a| for |α| ≤ 2. -/
+def C2Norm (Ω : Set (Euclidean 2)) (a : Euclidean 2 → ℝ) : ℝ :=
+  ⨆ x : closure Ω, max |a x| (max (⨆ i : Fin 2, |partialDeriv a i x|)
+    (⨆ i : Fin 2, ⨆ j : Fin 2, |partialDeriv (fun y =&gt; partialDeriv a j y) i x|))
+
+/-- Lemma 5.1 (Larsson–Thomée). The quadrature in (5.59) is (5.60) or (5.64), selected by
+`rule`. The coefficient a is smooth with a ≥ a₀ &gt; 0 on the closure of Ω (Sect. 5.2 convention).
+All constants are independent of h in the family {𝒯_h}_{0&lt;h&lt;1}, whose angles are bounded below.
+* (5.65): the upper constant may depend on a, because the source proof uses a(x) ≤ C.
+* (5.66): a single constant serves every admissible coefficient a. The bound shows its
+  dependence on a only through the explicit factor ‖a‖_{C²}.
+* (5.67): a single constant serves every f. -/
+theorem lem_5_1 (Ω : Set (Euclidean 2)) (hΩ : IsPolygonalDomain Ω)
+    (𝒯 : ℝ → Triangulation Ω) (h𝒯 : ∀ h : ℝ, 0 &lt; h → h &lt; 1 → meshSize (𝒯 h) = h)
+    (hangle : MinAngleBounded 𝒯) (rule : QuadRule) :
+    (∀ (a : Euclidean 2 → ℝ), ContDiff ℝ (⊤ : ℕ∞) a → ∀ a₀ : ℝ, 0 &lt; a₀ →
+      (∀ x ∈ closure Ω, a₀ ≤ a x) →
+      ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (χ : Euclidean 2 → ℝ) (Gχ : Fin 2 → Euclidean 2 → ℝ),
+        InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+          a₀ * H1Semi Ω Gχ ^ 2 ≤ ah rule (𝒯 h) a χ χ ∧
+          ah rule (𝒯 h) a χ χ ≤ C * H1Semi Ω Gχ ^ 2) ∧
+    (∃ C : ℝ, ∀ (a : Euclidean 2 → ℝ), ContDiff ℝ (⊤ : ℕ∞) a → ∀ a₀ : ℝ, 0 &lt; a₀ →
+      (∀ x ∈ closure Ω, a₀ ≤ a x) →
+      ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (ψ χ : Euclidean 2 → ℝ) (Gψ Gχ : Fin 2 → Euclidean 2 → ℝ),
+        InSh (𝒯 h) ψ → HasH1Gradient Ω ψ Gψ → InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+          |ah rule (𝒯 h) a ψ χ - aForm Ω a Gψ Gχ| ≤
+            C * h ^ 2 * C2Norm Ω a * H1Semi Ω Gψ * H1Semi Ω Gχ) ∧
+    (∃ C : ℝ, ∀ (f : Euclidean 2 → ℝ) (G : Fin 2 → Euclidean 2 → ℝ)
+        (H : Fin 2 → Fin 2 → Euclidean 2 → ℝ),
+        ContinuousOn f (closure Ω) → HasH2Derivs Ω f G H →
+        ∀ h : ℝ, 0 &lt; h → h &lt; 1 → ∀ (χ : Euclidean 2 → ℝ) (Gχ : Fin 2 → Euclidean 2 → ℝ),
+          InSh (𝒯 h) χ → HasH1Gradient Ω χ Gχ →
+            |lh rule (𝒯 h) f χ - l2Form Ω f χ| ≤ C * h ^ 2 * H2Norm Ω f G H * H1Semi Ω Gχ) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Lem51
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Both quadrature rules are represented explicitly. The load estimate uses the second-order Sobolev norm of the forcing.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-5-7/">Finite-element error with numerical quadrature →</a><a href="../larsson-thomee--thm-6-7/">Finite-element eigenvalue bounds →</a><a href="../larsson-thomee--thm-10-3/">Heat finite-element error for nonsmooth initial data →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--lem-4-5/"><span class="small-caps">Previous statement</span>Stability for a boundary-adapted difference scheme →</a><a href="../larsson-thomee--thm-5-1/"><span class="small-caps">Next statement</span>Energy approximation by linear elements on an interval →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

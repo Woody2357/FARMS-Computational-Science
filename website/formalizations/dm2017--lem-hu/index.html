@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadamard mixing of an orthonormal basis · FARMS</title><meta name="description" content="Random sign mixing followed by a Hadamard transform spreads the row energy of an orthonormal basis.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Hadamard mixing of an orthonormal basis · FARMS"><meta property="og:description" content="Random sign mixing followed by a Hadamard transform spreads the row energy of an orthonormal basis."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Lemma · Statement with omitted proof</span></div>
+<h1>Hadamard mixing of an orthonormal basis</h1><p class="lead">Random sign mixing followed by a Hadamard transform spreads the row energy of an orthonormal basis.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/1712.08880">Drineas &amp; Mahoney ↗</a><br>Source label: lem:HU</p>
+<div class="actions"><a class="button" href="../../artifacts/dm2017--lem-hu.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Random sign mixing followed by a Hadamard transform spreads the row energy of an orthonormal basis.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Pr</mi><mo>⁡</mo><mrow><mo fence="true">{</mo><mi mathvariant="normal">∀</mi><mi>i</mi><mo separator="true">,</mo><mtext> </mtext><mi mathvariant="normal">∥</mi><mo stretchy="false">(</mo><mi>H</mi><mi>D</mi><mi>U</mi><msub><mo stretchy="false">)</mo><mrow><mi>i</mi><mo separator="true">,</mo><mo>:</mo></mrow></msub><msubsup><mi mathvariant="normal">∥</mi><mn>2</mn><mn>2</mn></msubsup><mo>≤</mo><mfrac><mrow><mn>2</mn><mi>d</mi><mi>log</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>40</mn><mi>n</mi><mi>d</mi><mo stretchy="false">)</mo></mrow><mi>n</mi></mfrac><mo fence="true">}</mo></mrow><mo>≥</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">\Pr\left\{\forall i,\ \|(HDU)_{i,:}\|_2^2\le\frac{2d\log(40nd)}n\right\}\ge0.95</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mop">Pr</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">{</span></span><span class="mord">∀</span><span class="mord mathnormal">i</span><span class="mpunct">,</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mpunct mtight">,</span><span class="mrel mtight">:</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mopen">(</span><span class="mord">40</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">}</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.95</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>U has d orthonormal columns; n is a power of two, H is normalized, and D has independent uniform signs.</li></ul>
+<h3>Source</h3><p class="small">Drineas &amp; Mahoney. Lectures on randomized numerical linear algebra.</p><p class="small">Source label: lem:HU</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem lem_HU {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (k d : ℕ) (U : Matrix (Fin (2 ^ k)) (Fin d) ℝ) (hU : Uᵀ * U = 1)
+    (s : Ω → Fin (2 ^ k) → ℝ) (hs : RademacherDiagonalSigns P s) :
+    (95 / 100 : ℝ≥0∞) ≤ P {ω | ∀ i : Fin (2 ^ k),
+      (l2Norm (fun j =&gt; (normalizedHadamard k * Matrix.diagonal (s ω) * U) i j)) ^ 2 ≤
+        2 * (d : ℝ) * Real.log (40 * ((2 : ℝ) ^ k) * (d : ℝ)) / ((2 : ℝ) ^ k)} := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.DM2017LemHU
+
+/-- The unnormalized (Sylvester) Hadamard matrix `H̃_n` of order `n = 2^k`, given by
+the closed form of the recursion `H̃_1 = [1]`, `H̃_{2n} = [[H̃_n, H̃_n], [H̃_n, -H̃_n]]`:
+with 0-based indices, the `(i, j)` entry is `(-1)^{⟨bits(i), bits(j)⟩}`. -/
+noncomputable def unnormalizedHadamard (k : ℕ) : Matrix (Fin (2 ^ k)) (Fin (2 ^ k)) ℝ :=
+  fun i j =&gt; (-1 : ℝ) ^
+    ((Finset.range k).filter
+      (fun b =&gt; i.val.testBit b = true ∧ j.val.testBit b = true)).card
+
+/-- The normalized Hadamard transform `H_n = (1/√n) H̃_n`, with `n = 2^k`. -/
+noncomputable def normalizedHadamard (k : ℕ) : Matrix (Fin (2 ^ k)) (Fin (2 ^ k)) ℝ :=
+  (1 / Real.sqrt ((2 : ℝ) ^ k)) • unnormalizedHadamard k
+
+/-- The random diagonal of the Randomized Hadamard Transform: each diagonal entry
+`D_ii` is `+1` with probability `1/2` and `-1` with probability `1/2`, the entries
+being independent. -/
+structure RademacherDiagonalSigns {Ω : Type*} [MeasurableSpace Ω] {n : ℕ}
+    (P : Measure Ω) (s : Ω → Fin n → ℝ) : Prop where
+  measurable : ∀ i, Measurable (fun ω =&gt; s ω i)
+  prob_plus : ∀ i, P {ω | s ω i = 1} = 1 / 2
+  prob_minus : ∀ i, P {ω | s ω i = -1} = 1 / 2
+  indep : ProbabilityTheory.iIndepFun (fun i ω =&gt; s ω i) P
+
+/-- Lemma (dm2017, lem:HU). Let `U` be an `n × d` orthogonal matrix (orthonormal
+columns) and `HD` the `n × n` Randomized Hadamard Transform (`n = 2^k`). Then with
+probability at least `.95`, `‖(HDU)_{i*}‖_2^2 ≤ 2 d ln(40 n d) / n` for all `i`. -/
+theorem lem_HU {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (k d : ℕ) (U : Matrix (Fin (2 ^ k)) (Fin d) ℝ) (hU : Uᵀ * U = 1)
+    (s : Ω → Fin (2 ^ k) → ℝ) (hs : RademacherDiagonalSigns P s) :
+    (95 / 100 : ℝ≥0∞) ≤ P {ω | ∀ i : Fin (2 ^ k),
+      (l2Norm (fun j =&gt; (normalizedHadamard k * Matrix.diagonal (s ω) * U) i j)) ^ 2 ≤
+        2 * (d : ℝ) * Real.log (40 * ((2 : ℝ) ^ k) * (d : ℝ)) / ((2 : ℝ) ^ k)} := by
+  sorry
+
+end RNLAPhaseB.DM2017LemHU
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The guarantee holds simultaneously for every row. The transform size is expressed as 2^k in Lean.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-hunew/">Hadamard mixing of the leading right singular subspace →</a><a href="../dm2017--lem-sample-lem20pf/">Singular-value preservation under Hadamard row sampling →</a><a href="../dm2017--thm-theorem7correct/">Spectral accuracy of leverage-based row sampling →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../dm2017--lem-hoef/"><span class="small-caps">Previous statement</span>Hoeffding inequality for bounded independent variables →</a><a href="../dm2017--lem-hunew/"><span class="small-caps">Next statement</span>Hadamard mixing of the leading right singular subspace →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

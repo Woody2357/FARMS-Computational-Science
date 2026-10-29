@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bidiagonal representation of a Gaussian matrix · FARMS</title><meta name="description" content="A rectangular Gaussian matrix admits an orthogonally equivalent bidiagonal representation.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Bidiagonal representation of a Gaussian matrix · FARMS"><meta property="og:description" content="A rectangular Gaussian matrix admits an orthogonally equivalent bidiagonal representation."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Proposition · Statement with omitted proof</span></div>
+<h1>Bidiagonal representation of a Gaussian matrix</h1><p class="lead">A rectangular Gaussian matrix admits an orthogonally equivalent bidiagonal representation.</p>
+<p class="source-line"><a href="https://doi.org/10.1137/090771806">Halko, Martinsson &amp; Tropp ↗</a><br>Source label: prop:bidiag</p>
+<div class="actions"><a class="button" href="../../artifacts/hmt2011--prop-bidiag.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>A rectangular Gaussian matrix admits an orthogonally equivalent bidiagonal representation.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>G</mi><mo>=</mo><mi>U</mi><mi>L</mi><msup><mi>V</mi><mi mathvariant="normal">⊤</mi></msup><mo separator="true">,</mo><mspace width="2em"/><msubsup><mi>X</mi><mi>i</mi><mn>2</mn></msubsup><mo>∼</mo><msubsup><mi>χ</mi><mrow><mi>n</mi><mo>−</mo><mi>i</mi></mrow><mn>2</mn></msubsup><mo separator="true">,</mo><mspace width="1em"/><msubsup><mi>Y</mi><mi>j</mi><mn>2</mn></msubsup><mo>∼</mo><msubsup><mi>χ</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn><mo>−</mo><mi>j</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">G=ULV^\top,\qquad X_i^2\sim\chi^2_{n-i},\quad Y_j^2\sim\chi^2_{m-1-j}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1461em;vertical-align:-0.247em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mord mathnormal">L</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∼</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2472em;vertical-align:-0.3831em;"></span><span class="mord"><span class="mord mathnormal">χ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">−</span><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3053em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∼</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2472em;vertical-align:-0.3831em;"></span><span class="mord"><span class="mord mathnormal">χ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">m</span><span class="mbin mtight">−</span><span class="mord mtight">1</span><span class="mbin mtight">−</span><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>G is standard real Gaussian of size m × n with m ≤ n.</li></ul>
+<h3>Source</h3><p class="small">Halko, Martinsson &amp; Tropp. Finding structure with randomness.</p><p class="small">Source label: prop:bidiag</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem prop_bidiag {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    (m n : ℕ) (hmn : m ≤ n)
+    (G : Ω → Matrix (Fin m) (Fin n) ℝ)
+    (hG : RNLAPhaseB.StandardGaussianTestMatrix P G) :
+    ∃ (U : Ω → Matrix (Fin m) (Fin m) ℝ) (V : Ω → Matrix (Fin n) (Fin n) ℝ)
+      (X : Fin m → Ω → ℝ) (Y : Fin (m - 1) → Ω → ℝ),
+      (∀ ω, (U ω)ᵀ * U ω = 1 ∧ (V ω)ᵀ * V ω = 1 ∧
+        G ω = U ω * bidiagonalL m n (fun i =&gt; X i ω) (fun k =&gt; Y k ω) * (V ω)ᵀ) ∧
+      (∀ i : Fin m, ProbabilityTheory.HasLaw (fun ω =&gt; (X i ω) ^ 2)
+        (ProbabilityTheory.gammaMeasure (((n - (i : ℕ) : ℕ) : ℝ) / 2) (1 / 2)) P) ∧
+      (∀ k : Fin (m - 1), ProbabilityTheory.HasLaw (fun ω =&gt; (Y k ω) ^ 2)
+        (ProbabilityTheory.gammaMeasure (((m - 1 - (k : ℕ) : ℕ) : ℝ) / 2) (1 / 2)) P) ∧
+      ProbabilityTheory.iIndepFun (Sum.elim X Y) P := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.HMT2011.PropBidiag
+
+/-- The source&#x27;s `m × n` lower-bidiagonal matrix `L` (0-based indices).
+Row `0` holds `X_n` at column `0`. For `1 ≤ i ≤ m-1`, row `i` holds `Y_{m-i}` at
+column `i-1` and `X_{n-i}` at column `i`. Every other entry is zero.
+Here `x i` is the diagonal entry of row `i`, which is the source&#x27;s `X_{n-i}`.
+`y k` is the subdiagonal entry at `(k+1, k)`, which is the source&#x27;s `Y_{m-1-k}`. -/
+def bidiagonalL (m n : ℕ) (x : Fin m → ℝ) (y : Fin (m - 1) → ℝ) :
+    Matrix (Fin m) (Fin n) ℝ :=
+  fun i j =&gt;
+    if (j : ℕ) = (i : ℕ) then x i
+    else if h : (j : ℕ) + 1 = (i : ℕ) then
+      y ⟨(j : ℕ), by have := i.isLt; omega⟩
+    else 0
+
+/-- HMT 2011, Proposition (prop:bidiag).
+Let `n ≥ m` and let `G` be an `m × n` standard Gaussian matrix.
+Then `G` is orthogonally equivalent to the random bidiagonal matrix `L`, that is,
+`G = U L Vᵀ` with `U` and `V` orthogonal.
+For each `j`, `X_j^2` and `Y_j^2` are `χ²` with `j` degrees of freedom.
+The `χ²_j` law is written as `Gamma(j/2, rate 1/2)`.
+In the Lean indexing, `x i` is `X_{n-i}` with `n - i` degrees of freedom.
+`y k` is `Y_{m-1-k}` with `m - 1 - k` degrees of freedom.
+All the variates `X`, `Y` are mutually independent. -/
+theorem prop_bidiag {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    (m n : ℕ) (hmn : m ≤ n)
+    (G : Ω → Matrix (Fin m) (Fin n) ℝ)
+    (hG : RNLAPhaseB.StandardGaussianTestMatrix P G) :
+    ∃ (U : Ω → Matrix (Fin m) (Fin m) ℝ) (V : Ω → Matrix (Fin n) (Fin n) ℝ)
+      (X : Fin m → Ω → ℝ) (Y : Fin (m - 1) → Ω → ℝ),
+      (∀ ω, (U ω)ᵀ * U ω = 1 ∧ (V ω)ᵀ * V ω = 1 ∧
+        G ω = U ω * bidiagonalL m n (fun i =&gt; X i ω) (fun k =&gt; Y k ω) * (V ω)ᵀ) ∧
+      (∀ i : Fin m, ProbabilityTheory.HasLaw (fun ω =&gt; (X i ω) ^ 2)
+        (ProbabilityTheory.gammaMeasure (((n - (i : ℕ) : ℕ) : ℝ) / 2) (1 / 2)) P) ∧
+      (∀ k : Fin (m - 1), ProbabilityTheory.HasLaw (fun ω =&gt; (Y k ω) ^ 2)
+        (ProbabilityTheory.gammaMeasure (((m - 1 - (k : ℕ) : ℕ) : ℝ) / 2) (1 / 2)) P) ∧
+      ProbabilityTheory.iIndepFun (Sum.elim X Y) P := by
+  sorry
+
+end RNLAPhaseB.HMT2011.PropBidiag
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The diagonal squares have degrees n,n−1,…,n−m+1; the subdiagonal squares have degrees m−1,…,1. Their mutual independence is part of the conclusion.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--thm-aposteriori/">Gaussian a posteriori spectral-norm estimate →</a><a href="../hmt2011--prop-gauss-frob-expect/">Frobenius second moment of a Gaussian matrix product →</a><a href="../hmt2011--prop-gauss-spec-expect/">Expected spectral norm of a Gaussian matrix product →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../hmt2011--thm-avg-spec-error-gauss/"><span class="small-caps">Previous statement</span>Expected spectral error of Gaussian rangefinding →</a><a href="../hmt2011--lem-chisq-moment/"><span class="small-caps">Next statement</span>Moment bound for a chi-square variable →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

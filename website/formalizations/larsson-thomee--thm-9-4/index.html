@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consistency and L2 convergence of heat difference schemes · FARMS</title><meta name="description" content="An L2-stable heat scheme with order-r consistency has an order-r spatial error estimate.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Consistency and L2 convergence of heat difference schemes · FARMS"><meta property="og:description" content="An L2-stable heat scheme with order-r consistency has an order-r spatial error estimate."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Consistency and L2 convergence of heat difference schemes</h1><p class="lead">An L2-stable heat scheme with order-r consistency has an order-r spatial error estimate.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 9.4 · printed p. 135</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-9-4.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>An L2-stable heat scheme with order-r consistency has an order-r spatial error estimate.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msup><mi>U</mi><mi>n</mi></msup><mo>−</mo><mi>u</mi><mo stretchy="false">(</mo><msub><mi>t</mi><mi>n</mi></msub><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup></msub><mo>≤</mo><mi>C</mi><msub><mi>t</mi><mi>n</mi></msub><msup><mi>h</mi><mi>r</mi></msup><mi mathvariant="normal">∣</mi><mi>v</mi><msub><mi mathvariant="normal">∣</mi><mrow><mi>r</mi><mo>+</mo><mn>2</mn></mrow></msub><mo separator="true">,</mo><mspace width="2em"/><msub><mi>t</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi><mi>λ</mi><msup><mi>h</mi><mn>2</mn></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|U^n-u(t_n)\|_{L^2}\le Ct_nh^r|v|_{r+2},\qquad t_n=n\lambda h^2.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">r</span></span></span></span></span></span></span></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">r</span><span class="mbin mtight">+</span><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8641em;"></span><span class="mord mathnormal">nλ</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A fixed positive diffusive time-step ratio, finite-stencil coefficients, the accuracy and stability predicates, and smooth bounded square-integrable initial data.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 9.4 · printed p. 135</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_9_4 (lam : ℝ) (hlam : 0 &lt; lam) (a : ℤ →₀ ℝ) (r : ℕ)
+    (hacc : AccurateOfOrder lam a r) (hstab : StableL2 a) :
+    ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → ∀ n : ℕ, ∀ v : ℝ → ℂ,
+      ContDiff ℝ (⊤ : ℕ∞) v → (∃ M : ℝ, ∀ x, ‖v x‖ ≤ M) → MemLp v 2 volume →
+      eLpNorm (fun x =&gt; (schemeOp a h)^[n] v x
+          - heatSolution v ((n : ℝ) * (lam * h ^ 2)) x) 2 volume
+        ≤ ENNReal.ofReal (C * ((n : ℝ) * (lam * h ^ 2)) * h ^ r)
+          * sobolevSeminorm (r + 2) v := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+namespace PDETextbook.LarssonThomee.Thm94
+
+open Asymptotics
+
+noncomputable section
+
+/-- The explicit operator (9.13) on functions of `x ∈ ℝ`:
+`(E_k U)(x) = ∑_p a_p U(x - x_p)` with `x_p = p h`. The coefficients
+`a_p = a_p(λ)` form a finitely supported family indexed by `p ∈ ℤ`. For fixed
+`λ = k/h²` they do not depend on `h`. -/
+def schemeOp (a : ℤ →₀ ℝ) (h : ℝ) (U : ℝ → ℂ) : ℝ → ℂ :=
+  fun x =&gt; a.sum (fun p c =&gt; (c : ℂ) * U (x - (p : ℝ) * h))
+
+/-- Symbol `Ẽ(ξ) = ∑_p a_p e^{-ipξ}`. With the Fourier transform (9.14) this gives
+`(E_k v)^(ξ) = Ẽ(hξ) v̂(ξ)`, as used in the proof of Theorem 9.4. -/
+def symbol (a : ℤ →₀ ℝ) (ξ : ℝ) : ℂ :=
+  a.sum (fun p c =&gt; (c : ℂ) * Complex.exp (-(Complex.I * (((p : ℝ) * ξ : ℝ) : ℂ))))
+
+/-- (9.15): `E_k` is accurate of order `r` if
+`Ẽ(ξ) = e^{-λξ²} + O(|ξ|^{r+2})` as `ξ → 0`. -/
+def AccurateOfOrder (lam : ℝ) (a : ℤ →₀ ℝ) (r : ℕ) : Prop :=
+  (fun ξ : ℝ =&gt; symbol a ξ - ((Real.exp (-lam * ξ ^ 2) : ℝ) : ℂ))
+    =O[nhds (0 : ℝ)] (fun ξ : ℝ =&gt; |ξ| ^ (r + 2))
+
+/-- Stability in `L₂ = L₂(ℝ)`: `‖E_k^n V‖ ≤ C ‖V‖` for all `n ≥ 0`, all `V ∈ L₂`
+and all mesh widths `h &gt; 0`. Here `λ` is held fixed. -/
+def StableL2 (a : ℤ →₀ ℝ) : Prop :=
+  ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → ∀ n : ℕ, ∀ V : ℝ → ℂ, MemLp V 2 volume →
+    eLpNorm ((schemeOp a h)^[n] V) 2 volume ≤ ENNReal.ofReal C * eLpNorm V 2 volume
+
+/-- Exact solution `u(x,t) = (E(t)v)(x)` of the pure initial value problem (9.1),
+given by the heat-kernel representation for `t &gt; 0`, with `u(·,0) = v`. -/
+def heatSolution (v : ℝ → ℂ) (t : ℝ) (x : ℝ) : ℂ :=
+  if t = 0 then v x else
+    ∫ y : ℝ, (((Real.sqrt (4 * Real.pi * t))⁻¹ *
+      Real.exp (-(x - y) ^ 2 / (4 * t)) : ℝ) : ℂ) * v y
+
+/-- Seminorm `|v|_s = (∑_{|α| = s} ‖D^α v‖²)^{1/2}` on `ℝ`. In one dimension it
+equals `‖v^{(s)}‖_{L₂(ℝ)}`. It is kept in `ℝ≥0∞` and may be infinite. -/
+def sobolevSeminorm (s : ℕ) (v : ℝ → ℂ) : ℝ≥0∞ :=
+  eLpNorm (iteratedDeriv s v) 2 volume
+
+/-- Theorem 9.4. Assume `E_k` is defined by (9.13) with `λ = k/h²` constant.
+Assume it is accurate of order `r` and stable in `L₂`. Then
+`‖U^n - u^n‖ ≤ C t_n h^r |v|_{r+2}` for `t_n ≥ 0`.
+Here `U^n = E_k^n v`, `u^n = u(·, t_n)`, `t_n = n k` and `k = λ h²`. -/
+theorem thm_9_4 (lam : ℝ) (hlam : 0 &lt; lam) (a : ℤ →₀ ℝ) (r : ℕ)
+    (hacc : AccurateOfOrder lam a r) (hstab : StableL2 a) :
+    ∃ C : ℝ, ∀ h : ℝ, 0 &lt; h → ∀ n : ℕ, ∀ v : ℝ → ℂ,
+      ContDiff ℝ (⊤ : ℕ∞) v → (∃ M : ℝ, ∀ x, ‖v x‖ ≤ M) → MemLp v 2 volume →
+      eLpNorm (fun x =&gt; (schemeOp a h)^[n] v x
+          - heatSolution v ((n : ℝ) * (lam * h ^ 2)) x) 2 volume
+        ≤ ENNReal.ofReal (C * ((n : ℝ) * (lam * h ^ 2)) * h ^ r)
+          * sobolevSeminorm (r + 2) v := by
+  sorry
+
+end
+
+end PDETextbook.LarssonThomee.Thm94
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The regularity factor is the Sobolev seminorm of order r plus two; stability and consistency are separate hypotheses.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-12-2/">L2 convergence of stable transport schemes →</a><a href="../larsson-thomee--thm-9-1/">Maximum-norm error of explicit heat differences →</a><a href="../larsson-thomee--thm-4-2/">Second-order convergence of the five-point Poisson scheme →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-9-3/"><span class="small-caps">Previous statement</span>Von Neumann criterion for discrete L2 stability →</a><a href="../larsson-thomee--thm-9-5/"><span class="small-caps">Next statement</span>Explicit Dirichlet heat error on an interval →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

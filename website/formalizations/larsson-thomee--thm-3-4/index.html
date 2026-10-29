@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A fundamental-solution convolution construction · FARMS</title><meta name="description" content="The source formulates a solution construction by convolving a fundamental solution with compactly supported forcing.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="A fundamental-solution convolution construction · FARMS"><meta property="og:description" content="The source formulates a solution construction by convolving a fundamental solution with compactly supported forcing."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>A fundamental-solution convolution construction</h1><p class="lead">The source formulates a solution construction by convolving a fundamental solution with compactly supported forcing.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 3.4 · printed p. 30</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-3-4.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The source formulates a solution construction by convolving a fundamental solution with compactly supported forcing.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mo>∫</mo><msup><mi mathvariant="double-struck">R</mi><mi>d</mi></msup></msub><mi>U</mi><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy="false">)</mo><mi>f</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mtext> </mtext><mi>d</mi><mi>y</mi><mo separator="true">,</mo><mspace width="2em"/><mi>A</mi><mi>u</mi><mo>=</mo><mi>f</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">u(x)=\int_{\mathbb R^d}U(x-y)f(y)\,dy,\qquad Au=f.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.2719em;vertical-align:-0.9119em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:-0.3645em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathbb mtight">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.782em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A fundamental solution for the stated elliptic operator, globally smooth coefficients with positive diffusion and nonnegative reaction, and compactly supported continuously differentiable forcing.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 3.4 · printed p. 30</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_3_4 {d : ℕ} (a c : Euclidean d → ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hc : ContDiff ℝ (⊤ : ℕ∞) c)
+    (ha0 : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ x, a₀ ≤ a x) (hc0 : ∀ x, 0 ≤ c x)
+    (U f : Euclidean d → ℝ)
+    (hU : IsFundamentalSolution a c U)
+    (hf : CompactC1 (Set.univ : Set (Euclidean d)) f) :
+    IsSolution a c (fun x =&gt; ∫ y, U (x - y) * f y) f := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm34
+
+/-- The operator `𝒜` of (3.1) with `b = 0`, applied to a smooth function `φ` on `ℝ^d`:
+`𝒜φ = -∇·(a∇φ) + cφ`. -/
+def opA {d : ℕ} (a c : Euclidean d → ℝ) (φ : Euclidean d → ℝ) (x : Euclidean d) : ℝ :=
+  -(∑ i : Fin d, partialDeriv (fun y =&gt; a y * partialDeriv φ i y) i x) + c x * φ x
+
+/-- `φ ∈ 𝒞₀^∞(ℝ^d)`: smooth with compact support. -/
+def IsTestFunction {d : ℕ} (φ : Euclidean d → ℝ) : Prop :=
+  ContDiff ℝ (⊤ : ℕ∞) φ ∧ HasCompactSupport φ
+
+/-- Fundamental solution of (3.12), as defined around (3.14)-(3.15): `U` is smooth for `x ≠ 0`,
+`U ∈ L₁(B)` with `B` the open unit ball, `|D^α U(x)| ≤ C_α |x|^{2-d-|α|}` for `|α| ≠ 0`,
+and `(U, 𝒜φ) = φ(0)` for all `φ ∈ 𝒞₀^∞(ℝ^d)`. The derivative `D^α` of order `k = |α|`
+is written as the `k`-th iterated derivative along coordinate directions `ι : Fin k → Fin d`. -/
+def IsFundamentalSolution {d : ℕ} (a c : Euclidean d → ℝ) (U : Euclidean d → ℝ) : Prop :=
+  ContDiffOn ℝ (⊤ : ℕ∞) U {x | x ≠ 0} ∧
+  IntegrableOn U (Metric.ball (0 : Euclidean d) 1) ∧
+  (∀ k : ℕ, 1 ≤ k → ∀ ι : Fin k → Fin d, ∃ C : ℝ, ∀ x : Euclidean d, x ≠ 0 →
+      |iteratedFDeriv ℝ k U x (fun j =&gt; EuclideanSpace.single (ι j) (1 : ℝ))|
+        ≤ C * ‖x‖ ^ ((2 : ℤ) - (d : ℤ) - (k : ℤ))) ∧
+  (∀ φ : Euclidean d → ℝ, IsTestFunction φ →
+      ∫ x, U x * opA a c φ x = φ 0)
+
+/-- `u` is a solution of (3.12) `𝒜u = f` in `ℝ^d` in the sense of (3.13):
+`(u, 𝒜φ) = (f, φ)` for all `φ ∈ 𝒞₀^∞(ℝ^d)` (the integral `(u, 𝒜φ)` being defined). -/
+def IsSolution {d : ℕ} (a c : Euclidean d → ℝ) (u f : Euclidean d → ℝ) : Prop :=
+  ∀ φ : Euclidean d → ℝ, IsTestFunction φ →
+    Integrable (fun x =&gt; u x * opA a c φ x) ∧
+    ∫ x, u x * opA a c φ x = ∫ x, f x * φ x
+
+/-- Theorem 3.4: if `U` is a fundamental solution of (3.12) and `f ∈ 𝒞₀¹(ℝ^d)`, then
+`u = U * f`, `u(x) = ∫ U(x-y) f(y) dy`, is a solution of (3.12). The coefficients `a, c`
+are smooth with `a ≥ a₀ &gt; 0`, `c ≥ 0` as in (3.1)-(3.2), and `b = 0`. -/
+theorem thm_3_4 {d : ℕ} (a c : Euclidean d → ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hc : ContDiff ℝ (⊤ : ℕ∞) c)
+    (ha0 : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ x, a₀ ≤ a x) (hc0 : ∀ x, 0 ≤ c x)
+    (U f : Euclidean d → ℝ)
+    (hU : IsFundamentalSolution a c U)
+    (hf : CompactC1 (Set.univ : Set (Euclidean d)) f) :
+    IsSolution a c (fun x =&gt; ∫ y, U (x - y) * f y) f := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm34
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The exact fundamental-solution and operator predicates matter here; the full file exposes them alongside the convolution construction.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-2-4/">Existence and stability of a one-dimensional weak solution →</a><a href="../larsson-thomee--thm-8-1/">Heat-kernel solution for bounded continuous data →</a><a href="../larsson-thomee--thm-2-2/">Supremum-norm stability in one dimension →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-3-3/"><span class="small-caps">Previous statement</span>Poisson integral for a disc →</a><a href="../larsson-thomee--thm-3-5/"><span class="small-caps">Next statement</span>Fundamental solutions of the Laplacian →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

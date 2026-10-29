@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rangefinder error as a Schur complement · FARMS</title><meta name="description" content="The Gram matrix of a projection residual equals a generalized Schur complement.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Rangefinder error as a Schur complement · FARMS"><meta property="og:description" content="The Gram matrix of a projection residual equals a generalized Schur complement."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Proposition · Statement with omitted proof</span></div>
+<h1>Rangefinder error as a Schur complement</h1><p class="lead">The Gram matrix of a projection residual equals a generalized Schur complement.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: prop:rrf-schur</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--prop-rrf-schur.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The Gram matrix of a projection residual equals a generalized Schur complement.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>E</mi><mo>=</mo><mo stretchy="false">(</mo><mi>I</mi><mo>−</mo><msub><mi>P</mi><mrow><mi>B</mi><mi>X</mi></mrow></msub><mo stretchy="false">)</mo><mi>B</mi><mo separator="true">,</mo><mspace width="2em"/><msup><mi>E</mi><mo>∗</mo></msup><mi>E</mi><mo>=</mo><mo stretchy="false">(</mo><msup><mi>B</mi><mo>∗</mo></msup><mi>B</mi><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>X</mi><mo>⪰</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E=(I-P_{BX})B,\qquad E^*E=(B^*B)/X\succeq0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mord mathnormal mtight" style="margin-right:0.0785em;">X</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7387em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7387em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mclose">)</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⪰</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>Y = BX for any compatible test matrix X, and the inverse in the complement is the Moore–Penrose inverse of X*B*BX.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: prop:rrf-schur</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem prop_rrf_schur {𝕜 : Type*} [RCLike 𝕜] {m n ℓ : ℕ}
+    (B : Matrix (Fin m) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin ℓ) 𝕜)
+    (W : Matrix (Fin ℓ) (Fin ℓ) 𝕜)
+    (hW : IsMoorePenroseInverse (Xᴴ * (Bᴴ * B) * X) W) :
+    (approxError B X)ᴴ * approxError B X = schurComplement (Bᴴ * B) X W ∧
+      ((approxError B X)ᴴ * approxError B X).PosSemidef := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+open scoped ComplexOrder
+
+namespace RNLAPhaseB.MT2020.PropRrfSchur
+
+/-- `W` is the Moore–Penrose pseudoinverse `M^†` of the matrix `M`: the four
+Penrose conditions. The pseudoinverse is unique, so a binder constrained by
+these equations denotes the source&#x27;s `M^†`. -/
+structure IsMoorePenroseInverse {𝕜 : Type*} [RCLike 𝕜] {p q : Type*}
+    [Fintype p] [Fintype q] (M : Matrix p q 𝕜) (W : Matrix q p 𝕜) : Prop where
+  mul_mul_self : M * W * M = M
+  self_mul_mul : W * M * W = W
+  mul_selfAdjoint : (M * W)ᴴ = M * W
+  selfAdjoint_mul : (W * M)ᴴ = W * M
+
+/-- The Nyström approximation (eqn:nys-def)
+`A⟨X⟩ := (A X) (X^* A X)^† (A X)^*`, where `W` is the pseudoinverse
+`(X^* A X)^†` (constrained separately by `IsMoorePenroseInverse`). -/
+def nystromApprox {𝕜 : Type*} [RCLike 𝕜] {n k : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin k) 𝕜)
+    (W : Matrix (Fin k) (Fin k) 𝕜) : Matrix (Fin n) (Fin n) 𝕜 :=
+  (A * X) * W * (A * X)ᴴ
+
+/-- The Schur complement (eqn:schur-complement) `A / X := A - A⟨X⟩`, with `W`
+standing for `(X^* A X)^†`. -/
+def schurComplement {𝕜 : Type*} [RCLike 𝕜] {n k : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin k) 𝕜)
+    (W : Matrix (Fin k) (Fin k) 𝕜) : Matrix (Fin n) (Fin n) 𝕜 :=
+  A - nystromApprox A X W
+
+/-- The approximation error `E(B, X) := (I - P_Y) B` with `Y = B X` and `P_Y`
+the orthogonal projector onto the range of `Y`. -/
+noncomputable def approxError {𝕜 : Type*} [RCLike 𝕜] {m n ℓ : ℕ}
+    (B : Matrix (Fin m) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin ℓ) 𝕜) :
+    Matrix (Fin m) (Fin n) 𝕜 :=
+  (1 - orthogonalProjector (B * X)) * B
+
+/-- mt2020 Proposition (prop:rrf-schur). For an arbitrary test matrix
+`X ∈ F^{n×ℓ}` (F = ℝ or ℂ, realized as `RCLike 𝕜`), with `Y = B X` and
+`E = (I - P_Y) B`, the squared error `|E|^2 := E^* E` equals the Schur
+complement `(B^* B) / X`, i.e. `B^*B - (B^*B X)(X^* B^*B X)^† (B^*B X)^*`;
+and `|E|^2` is a psd matrix. The pseudoinverse is represented by any matrix
+satisfying the Penrose conditions (it is unique). -/
+theorem prop_rrf_schur {𝕜 : Type*} [RCLike 𝕜] {m n ℓ : ℕ}
+    (B : Matrix (Fin m) (Fin n) 𝕜) (X : Matrix (Fin n) (Fin ℓ) 𝕜)
+    (W : Matrix (Fin ℓ) (Fin ℓ) 𝕜)
+    (hW : IsMoorePenroseInverse (Xᴴ * (Bᴴ * B) * X) W) :
+    (approxError B X)ᴴ * approxError B X = schurComplement (Bᴴ * B) X W ∧
+      ((approxError B X)ᴴ * approxError B X).PosSemidef := by
+  sorry
+
+end RNLAPhaseB.MT2020.PropRrfSchur
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The conclusion explicitly states that E*E is positive semidefinite. The slash notation denotes the generalized Schur complement.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../mt2020--lem-powering/">Residual inequality for Hermitian powers →</a><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a><a href="../mt2020--cor-rrf-monotone/">Monotonicity of rangefinder error in semidefinite order →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--cor-rrf-power-gauss/"><span class="small-caps">Previous statement</span>Gaussian power-rangefinder moment bound →</a><a href="../mt2020--thm-rrf-srtt/"><span class="small-caps">Next statement</span>Spectral error of an SRTT rangefinder →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

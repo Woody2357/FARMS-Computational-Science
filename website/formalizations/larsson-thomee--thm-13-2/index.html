@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second-order time discretization of the wave equation · FARMS</title><meta name="description" content="The fully discrete wave scheme has second-order midpoint L2 accuracy in displacement and velocity, with first-order spatial gradient accuracy.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Second-order time discretization of the wave equation · FARMS"><meta property="og:description" content="The fully discrete wave scheme has second-order midpoint L2 accuracy in displacement and velocity, with first-order spatial gradient accuracy."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Second-order time discretization of the wave equation</h1><p class="lead">The fully discrete wave scheme has second-order midpoint L2 accuracy in displacement and velocity, with first-order spatial gradient accuracy.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 13.2 · printed p. 205</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-13-2.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The fully discrete wave scheme has second-order midpoint L2 accuracy in displacement and velocity, with first-order spatial gradient accuracy.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi mathvariant="normal">∥</mi><msup><mi>U</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup><mo>−</mo><mi>u</mi><mo stretchy="false">(</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mo stretchy="false">)</mo><mi mathvariant="normal">∥</mi><mo>+</mo><mi mathvariant="normal">∥</mi><msub><mi mathvariant="normal">∂</mi><mi>t</mi></msub><msup><mi>U</mi><mi>n</mi></msup><mo>−</mo><msub><mi>u</mi><mi>t</mi></msub><mo stretchy="false">(</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mo stretchy="false">)</mo><mi mathvariant="normal">∥</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><mi>C</mi><mo stretchy="false">(</mo><mi>u</mi><mo separator="true">,</mo><msub><mi>t</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo separator="true">,</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi mathvariant="normal">∣</mi><msup><mi>U</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup><mo>−</mo><mi>u</mi><mo stretchy="false">(</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∣</mi><mn>1</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><mi>C</mi><mo stretchy="false">(</mo><mi>u</mi><mo separator="true">,</mo><msub><mi>t</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>h</mi><mo>+</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}\|U^{n+1/2}-u(t_{n+1/2})\|+\|\partial_tU^n-u_t(t_{n+1/2})\|&amp;\le C(u,t_n)(h^2+k^2),\\ |U^{n+1/2}-u(t_{n+1/2})|_1&amp;\le C(u,t_n)(h+k^2).\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.896em;vertical-align:-1.198em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.698em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∥</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1/2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1/2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">∥</span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0556em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1/2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">∥</span></span></span><span style="top:-2.162em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∣</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1/2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1/2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.198em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.698em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span></span></span><span style="top:-2.162em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal">h</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">.</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.198em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A smooth wave solution on a convex polygonal domain, a minimum-angle mesh condition, a positive time step, and the prescribed accuracy of the first two discrete states relative to Ritz projections.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 13.2 · printed p. 205</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_13_2 (Ω : Set (Euclidean 2)) (hΩ : IsConvexPolygonalDomain Ω)
+    (α : ℝ) (hα : 0 &lt; α)
+    (f : ℝ → Euclidean 2 → ℝ) (v w : Euclidean 2 → ℝ) (u : ℝ → Euclidean 2 → ℝ)
+    (hsmooth : ∀ m : ℕ, ContDiff ℝ m (fun p : ℝ × Euclidean 2 =&gt; u p.1 p.2))
+    (hu : IsWaveSolution Ω f v w u) (C₀ : ℝ) :
+    ∃ Cu : ℝ → ℝ, Monotone Cu ∧
+      ∀ T : Triangulation Ω, MinAngleBound T α → meshSize T &lt; 1 →
+      ∀ k : ℝ, 0 &lt; k →
+      ∀ U : ℕ → Euclidean 2 → ℝ, SolvesScheme Ω T k f U →
+      ∀ R₀ R₁ : Euclidean 2 → ℝ,
+        IsRitzProjection Ω T (u (tn k 0)) R₀ → IsRitzProjection Ω T (u (tn k 1)) R₁ →
+        l2norm Ω (fun x =&gt; ((U 1 x - R₁ x) - (U 0 x - R₀ x)) / k)
+          + seminorm1 Ω (fun x =&gt; U 0 x - R₀ x) + seminorm1 Ω (fun x =&gt; U 1 x - R₁ x)
+          ≤ C₀ * (meshSize T ^ 2 + k ^ 2) →
+        ∀ n : ℕ,
+          (l2norm Ω (fun x =&gt; (U n x + U (n + 1) x) / 2 - u (tn k n + (1 / 2 : ℝ) * k) x)
+            + l2norm Ω (fun x =&gt; (U (n + 1) x - U n x) / k
+                - timeDeriv u (tn k n + (1 / 2 : ℝ) * k) x)
+            ≤ Cu (tn k n) * (meshSize T ^ 2 + k ^ 2)) ∧
+          seminorm1 Ω (fun x =&gt; (U n x + U (n + 1) x) / 2 - u (tn k n + (1 / 2 : ℝ) * k) x)
+            ≤ Cu (tn k n) * (meshSize T + k ^ 2) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm13_2
+
+/-- A triangle given by its three vertices in R^2. -/
+abbrev Tri := Fin 3 → Euclidean 2
+
+/-- The closed triangle K (convex hull of its vertices). -/
+def triSet (K : Tri) : Set (Euclidean 2) := convexHull ℝ (Set.range K)
+
+/-- Omega subset R^2 is a bounded convex domain whose boundary is a polygon
+(the closure is the convex hull of finitely many points). -/
+def IsConvexPolygonalDomain (Ω : Set (Euclidean 2)) : Prop :=
+  IsOpen Ω ∧ Ω.Nonempty ∧ Bornology.IsBounded Ω ∧ Convex ℝ Ω ∧
+  ∃ P : Finset (Euclidean 2), closure Ω = convexHull ℝ (P : Set (Euclidean 2))
+
+/-- A triangulation of Omega (Sect. 5.2): closed nondegenerate triangles covering the
+closure of Omega; two distinct triangles meet in the empty set, a common node or a common
+edge; no node lies in the interior of an edge. -/
+structure Triangulation (Ω : Set (Euclidean 2)) where
+  tris : Finset Tri
+  nondeg : ∀ K ∈ tris, AffineIndependent ℝ K
+  cover : closure Ω = ⋃ K ∈ tris, triSet K
+  conforming : ∀ K ∈ tris, ∀ K&#x27; ∈ tris, triSet K ≠ triSet K&#x27; →
+    triSet K ∩ triSet K&#x27; = ∅ ∨
+    (∃ i j, K i = K&#x27; j ∧ triSet K ∩ triSet K&#x27; = {K i}) ∨
+    (∃ i i&#x27; j j&#x27;, i ≠ i&#x27; ∧ K i = K&#x27; j ∧ K i&#x27; = K&#x27; j&#x27; ∧
+      triSet K ∩ triSet K&#x27; = segment ℝ (K i) (K i&#x27;))
+  noHangingNode : ∀ K ∈ tris, ∀ K&#x27; ∈ tris, ∀ (i a b : Fin 3), a ≠ b →
+    K i ∉ openSegment ℝ (K&#x27; a) (K&#x27; b)
+
+/-- h = max_K diam(K). -/
+def meshSize {Ω : Set (Euclidean 2)} (T : Triangulation Ω) : ℝ :=
+  ⨆ K ∈ T.tris, Metric.diam (triSet K)
+
+/-- All angles of all triangles are bounded below by alpha (uniform in h). -/
+def MinAngleBound {Ω : Set (Euclidean 2)} (T : Triangulation Ω) (α : ℝ) : Prop :=
+  ∀ K ∈ T.tris, ∀ i j l : Fin 3, i ≠ j → j ≠ l → i ≠ l →
+    α ≤ EuclideanGeometry.angle (K i) (K j) (K l)
+
+/-- S_h subset H_0^1: continuous piecewise linear functions on T_h vanishing on Gamma. -/
+def Sh (Ω : Set (Euclidean 2)) (T : Triangulation Ω) : Set (Euclidean 2 → ℝ) :=
+  { χ | ContinuousOn χ (closure Ω) ∧
+        (∀ K ∈ T.tris, ∃ g : Euclidean 2 →ᵃ[ℝ] ℝ, ∀ x ∈ triSet K, χ x = g x) ∧
+        (∀ x ∈ frontier Ω, χ x = 0) ∧ InH10Closure Ω χ }
+
+open Classical in
+/-- A weak gradient (unique a.e. on the open set Omega); zero if v is not in H^1. -/
+def weakGrad (Ω : Set (Euclidean 2)) (v : Euclidean 2 → ℝ) : Fin 2 → Euclidean 2 → ℝ :=
+  if h : InH1 Ω v then h.choose else 0
+
+/-- Energy form a(v,w) = ∫_Ω ∇v·∇w. -/
+def energyForm (Ω : Set (Euclidean 2)) (v w : Euclidean 2 → ℝ) : ℝ :=
+  ∫ x in Ω, ∑ i, weakGrad Ω v i x * weakGrad Ω w i x
+
+/-- L2 scalar product (v,w) = ∫_Ω v w (real-valued). -/
+def ip (Ω : Set (Euclidean 2)) (v w : Euclidean 2 → ℝ) : ℝ := ∫ x in Ω, v x * w x
+
+/-- L2(Omega) norm. -/
+def l2norm (Ω : Set (Euclidean 2)) (v : Euclidean 2 → ℝ) : ℝ :=
+  (eLpNorm v 2 (domainMeasure Ω)).toReal
+
+/-- H^1 seminorm |v|_1 = (Σ_i ‖∂_i v‖^2)^{1/2}. -/
+def seminorm1 (Ω : Set (Euclidean 2)) (v : Euclidean 2 → ℝ) : ℝ :=
+  Real.sqrt (∑ i, (eLpNorm (weakGrad Ω v i) 2 (domainMeasure Ω)).toReal ^ 2)
+
+/-- Ritz projection (5.49): R ∈ S_h and a(R - v, χ) = 0 for all χ ∈ S_h. -/
+def IsRitzProjection (Ω : Set (Euclidean 2)) (T : Triangulation Ω)
+    (v R : Euclidean 2 → ℝ) : Prop :=
+  R ∈ Sh Ω T ∧ ∀ χ ∈ Sh Ω T, energyForm Ω (fun x =&gt; R x - v x) χ = 0
+
+/-- Time levels t_n = n k. -/
+def tn (k : ℝ) (n : ℕ) : ℝ := (n : ℝ) * k
+
+/-- Scheme (13.5) with t_n = n k, for n ≥ 1, U^n ∈ S_h. -/
+def SolvesScheme (Ω : Set (Euclidean 2)) (T : Triangulation Ω) (k : ℝ)
+    (f : ℝ → Euclidean 2 → ℝ) (U : ℕ → Euclidean 2 → ℝ) : Prop :=
+  (∀ n, U n ∈ Sh Ω T) ∧
+  ∀ n : ℕ, 1 ≤ n → ∀ χ ∈ Sh Ω T,
+    ip Ω (fun x =&gt; (U (n + 1) x - 2 * U n x + U (n - 1) x) / k ^ 2) χ
+      + energyForm Ω (fun x =&gt; (1 / 4 : ℝ) * (U (n + 1) x + 2 * U n x + U (n - 1) x)) χ
+      = ip Ω (f (tn k n)) χ
+
+def timeDeriv (u : ℝ → Euclidean 2 → ℝ) (t : ℝ) (x : Euclidean 2) : ℝ :=
+  deriv (fun s =&gt; u s x) t
+
+def spaceLaplacian (u : ℝ → Euclidean 2 → ℝ) (t : ℝ) (x : Euclidean 2) : ℝ :=
+  ∑ i, partialDeriv (fun y =&gt; partialDeriv (u t) i y) i x
+
+/-- u solves (13.1): u_tt - Δu = f in Ω×R_+, u = 0 on Γ×R_+, u(0)=v, u_t(0)=w. -/
+def IsWaveSolution (Ω : Set (Euclidean 2)) (f : ℝ → Euclidean 2 → ℝ)
+    (v w : Euclidean 2 → ℝ) (u : ℝ → Euclidean 2 → ℝ) : Prop :=
+  (∀ t : ℝ, 0 &lt; t → ∀ x ∈ Ω,
+      timeDeriv (timeDeriv u) t x - spaceLaplacian u t x = f t x) ∧
+  (∀ t : ℝ, 0 &lt; t → ∀ x ∈ frontier Ω, u t x = 0) ∧
+  (∀ x ∈ Ω, u 0 x = v x ∧ timeDeriv u 0 x = w x)
+
+/-- Theorem 13.2. &quot;Appropriate regularity conditions for u&quot; is realized as u smooth
+(C^m for every m) jointly in (t,x). θ^n = U^n - R_h u(t_n), ∂_t θ^0 = (θ^1-θ^0)/k,
+U^{n+1/2} = (U^n+U^{n+1})/2, ∂_t U^n = (U^{n+1}-U^n)/k, and errors are measured at the
+time t_n + (1/2) k. -/
+theorem thm_13_2 (Ω : Set (Euclidean 2)) (hΩ : IsConvexPolygonalDomain Ω)
+    (α : ℝ) (hα : 0 &lt; α)
+    (f : ℝ → Euclidean 2 → ℝ) (v w : Euclidean 2 → ℝ) (u : ℝ → Euclidean 2 → ℝ)
+    (hsmooth : ∀ m : ℕ, ContDiff ℝ m (fun p : ℝ × Euclidean 2 =&gt; u p.1 p.2))
+    (hu : IsWaveSolution Ω f v w u) (C₀ : ℝ) :
+    ∃ Cu : ℝ → ℝ, Monotone Cu ∧
+      ∀ T : Triangulation Ω, MinAngleBound T α → meshSize T &lt; 1 →
+      ∀ k : ℝ, 0 &lt; k →
+      ∀ U : ℕ → Euclidean 2 → ℝ, SolvesScheme Ω T k f U →
+      ∀ R₀ R₁ : Euclidean 2 → ℝ,
+        IsRitzProjection Ω T (u (tn k 0)) R₀ → IsRitzProjection Ω T (u (tn k 1)) R₁ →
+        l2norm Ω (fun x =&gt; ((U 1 x - R₁ x) - (U 0 x - R₀ x)) / k)
+          + seminorm1 Ω (fun x =&gt; U 0 x - R₀ x) + seminorm1 Ω (fun x =&gt; U 1 x - R₁ x)
+          ≤ C₀ * (meshSize T ^ 2 + k ^ 2) →
+        ∀ n : ℕ,
+          (l2norm Ω (fun x =&gt; (U n x + U (n + 1) x) / 2 - u (tn k n + (1 / 2 : ℝ) * k) x)
+            + l2norm Ω (fun x =&gt; (U (n + 1) x - U n x) / k
+                - timeDeriv u (tn k n + (1 / 2 : ℝ) * k) x)
+            ≤ Cu (tn k n) * (meshSize T ^ 2 + k ^ 2)) ∧
+          seminorm1 Ω (fun x =&gt; (U n x + U (n + 1) x) / 2 - u (tn k n + (1 / 2 : ℝ) * k) x)
+            ≤ Cu (tn k n) * (meshSize T + k ^ 2) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm13_2
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The comparison occurs at half time steps. The time-dependent error constant is explicitly nondecreasing.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-9-1/">Maximum-norm error of explicit heat differences →</a><a href="../larsson-thomee--thm-10-5/">Backward Euler–Galerkin heat error →</a><a href="../larsson-thomee--thm-9-4/">Consistency and L2 convergence of heat difference schemes →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--lem-13-2/"><span class="small-caps">Previous statement</span>Discrete wave-energy conservation at half steps →</a><a href="../larsson-thomee--thm-13-3/"><span class="small-caps">Next statement</span>Semidiscrete finite elements for interval transport →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

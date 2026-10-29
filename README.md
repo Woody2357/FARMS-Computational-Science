@@ -60,14 +60,23 @@ The wave-response library decreases from **24 to 8.375 MiB** under the stated mo
 
 ## Formalizations
 
-Explore accepted statements alongside their mathematical meaning, assumptions and computational use.
+Browse **all 157 accepted formalizations** with mathematical summaries, assumptions, source locators, exact Lean declarations, and complete downloadable files. The [Formalization Explorer](https://woody2357.github.io/FARMS-Computational-Science/formalizations/) supports text search and filters by domain, source, and statement type.
+
+| Mathematical source | Accepted statements |
+| --- | ---: |
+| [Drineas–Mahoney](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=dm2017) | 28 |
+| [Halko–Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=hmt2011) | 32 |
+| [Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=mt2020) | 16 |
+| [Larsson–Thomée](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=larsson_thomee2009) | 81 |
+
+Two statements connect directly to the illustrated applications:
 
 | Statement | Mathematical source | Lean |
 | --- | --- | --- |
 | [Restricted singular values of Gaussian matrices](https://woody2357.github.io/FARMS-Computational-Science/formalizations/mt2020--thm-rsv-gauss/) | Martinsson–Tropp | [Statement](website/artifacts/mt2020--thm-rsv-gauss.lean) |
 | [Energy conservation for the wave equation](https://woody2357.github.io/FARMS-Computational-Science/formalizations/larsson-thomee--thm-11-2/) | Larsson–Thomée, Theorem 11.2 | [Statement](website/artifacts/larsson-thomee--thm-11-2.lean) |
 
-The displayed theorem declarations contain omitted proofs (`sorry`).
+The collection distinguishes definitions from theorem statements with omitted proofs (`sorry`). Three accepted results have source warnings, explained on their respective pages. Mathematical formulas and Lean files remain readable without JavaScript.
 
 ## Why faithfulness matters
 

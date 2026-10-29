@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supremum-norm estimate for a forced heat problem · FARMS</title><meta name="description" content="Initial data, boundary data, and forcing control the solution throughout the space–time cylinder.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Supremum-norm estimate for a forced heat problem · FARMS"><meta property="og:description" content="Initial data, boundary data, and forcing control the solution throughout the space–time cylinder."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Supremum-norm estimate for a forced heat problem</h1><p class="lead">Initial data, boundary data, and forcing control the solution throughout the space–time cylinder.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 8.7 · printed p. 123</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-8-7.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Initial data, boundary data, and forcing control the solution throughout the space–time cylinder.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>u</mi><msub><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∞</mi></msub><mo>≤</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">{</mo><mi mathvariant="normal">∥</mi><mi>g</mi><msub><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∞</mi></msub><mo separator="true">,</mo><mi mathvariant="normal">∥</mi><mi>v</mi><msub><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∞</mi></msub><mo stretchy="false">}</mo><mo>+</mo><mfrac><msup><mi>r</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>d</mi></mrow></mfrac><mi mathvariant="normal">∥</mi><mi>f</mi><msub><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∞</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u\|_\infty\le\max\{\|g\|_\infty,\|v\|_\infty\}+\frac{r^2}{2d}\|f\|_\infty.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">∞</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">{</span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">∞</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">∞</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">}</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal">d</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">∞</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A solution of the stated heat initial-boundary problem on a bounded connected domain contained in a ball of positive radius.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 8.7 · printed p. 123</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_8_7 {d : ℕ} (Ω : Set (Euclidean d)) (hΩopen : IsOpen Ω)
+    (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (T : ℝ) (hT : 0 &lt; T)
+    (f g : Euclidean d → ℝ → ℝ) (v : Euclidean d → ℝ) (u : Euclidean d → ℝ → ℝ)
+    (hu : IsSolution834 Ω T f g v u)
+    (x₀ : Euclidean d) (r : ℝ) (hr : 0 &lt; r) (hball : Ω ⊆ Metric.ball x₀ r) :
+    supNormOn (closure Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; u p.1 p.2) ≤
+      max (supNormOn (frontier Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; g p.1 p.2))
+          (supNormOn (closure Ω) v) +
+        ENNReal.ofReal (r ^ 2) / (2 * (d : ℝ≥0∞)) *
+          supNormOn (closure Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; f p.1 p.2) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm87
+
+/-- Classical spatial Laplacian `Δw(x) = ∑ᵢ ∂²w/∂xᵢ²`, via the second iterated Fréchet derivative. -/
+def spatialLaplacian {d : ℕ} (w : Euclidean d → ℝ) (x : Euclidean d) : ℝ :=
+  ∑ i : Fin d, iteratedFDeriv ℝ 2 w x (fun _ =&gt; EuclideanSpace.single i (1 : ℝ))
+
+/-- Maximum norm `‖φ‖_{C(S)} = sup_{p ∈ S} |φ p|`, valued in `ℝ≥0∞`. For continuous data on a
+compact set this equals the usual (finite) maximum norm. -/
+def supNormOn {α : Type*} (S : Set α) (φ : α → ℝ) : ℝ≥0∞ :=
+  ⨆ p ∈ S, ENNReal.ofReal |φ p|
+
+/-- `u` is a (classical) solution of (8.34) on `Ω̄ × Ī`, with `I = (0,T)` and `Γ = ∂Ω`:
+`u_t - Δu = f` in `Ω × I`, `u = g` on `Γ × I`, `u(·,0) = v` in `Ω`. -/
+def IsSolution834 {d : ℕ} (Ω : Set (Euclidean d)) (T : ℝ)
+    (f g : Euclidean d → ℝ → ℝ) (v : Euclidean d → ℝ)
+    (u : Euclidean d → ℝ → ℝ) : Prop :=
+  ContinuousOn (fun p : Euclidean d × ℝ =&gt; u p.1 p.2) (closure Ω ×ˢ Set.Icc 0 T) ∧
+  (∀ t ∈ Set.Ioo 0 T, ContDiffOn ℝ 2 (fun y =&gt; u y t) Ω) ∧
+  (∀ x ∈ Ω, ∀ t ∈ Set.Ioo 0 T, DifferentiableAt ℝ (fun s =&gt; u x s) t) ∧
+  (∀ x ∈ Ω, ∀ t ∈ Set.Ioo 0 T,
+      deriv (fun s =&gt; u x s) t - spatialLaplacian (fun y =&gt; u y t) x = f x t) ∧
+  (∀ x ∈ frontier Ω, ∀ t ∈ Set.Ioo 0 T, u x t = g x t) ∧
+  (∀ x ∈ Ω, u x 0 = v x)
+
+/-- Theorem 8.7 (Larsson–Thomée): the solution of (8.34) satisfies
+`‖u‖_{C(Ω̄×Ī)} ≤ max{‖g‖_{C(Γ×Ī)}, ‖v‖_{C(Ω̄)}} + r²/(2d) ‖f‖_{C(Ω̄×Ī)}`,
+where `r` is the radius of a ball containing `Ω`. Norms are maximum norms in `ℝ≥0∞`. -/
+theorem thm_8_7 {d : ℕ} (Ω : Set (Euclidean d)) (hΩopen : IsOpen Ω)
+    (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (T : ℝ) (hT : 0 &lt; T)
+    (f g : Euclidean d → ℝ → ℝ) (v : Euclidean d → ℝ) (u : Euclidean d → ℝ → ℝ)
+    (hu : IsSolution834 Ω T f g v u)
+    (x₀ : Euclidean d) (r : ℝ) (hr : 0 &lt; r) (hball : Ω ⊆ Metric.ball x₀ r) :
+    supNormOn (closure Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; u p.1 p.2) ≤
+      max (supNormOn (frontier Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; g p.1 p.2))
+          (supNormOn (closure Ω) v) +
+        ENNReal.ofReal (r ^ 2) / (2 * (d : ℝ≥0∞)) *
+          supNormOn (closure Ω ×ˢ Set.Icc 0 T) (fun p : Euclidean d × ℝ =&gt; f p.1 p.2) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm87
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The bound keeps the geometric radius and dimension explicit. The exact saved expression uses extended nonnegative norms, including its dimension-zero convention.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-8-6/">Parabolic maximum principle →</a><a href="../larsson-thomee--thm-8-3/">Dirichlet heat expansion and smoothing →</a><a href="../larsson-thomee--thm-3-2/">Supremum-norm stability on a bounded domain →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-8-6/"><span class="small-caps">Previous statement</span>Parabolic maximum principle →</a><a href="../larsson-thomee--thm-8-8/"><span class="small-caps">Next statement</span>Uniqueness of bounded whole-space heat solutions →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

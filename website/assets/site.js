@@ -41,20 +41,21 @@ document.querySelectorAll("[data-case]").forEach((button) => {
 const filters = document.querySelector("#filters");
 if (filters) {
   const search = document.querySelector("#search");
-  const domain = document.querySelector("#domain");
+  const selects = ["domain", "source", "kind"].map((id) => document.getElementById(id));
+  const normalize = (value) => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
   const rows = [...document.querySelectorAll("[data-statement]")];
   const validValue = (select, value) => [...select.options].some((o) => o.value === value) ? value : "all";
   const restore = () => {
     const params = new URLSearchParams(location.search);
     search.value = params.get("q") || "";
-    domain.value = validValue(domain, params.get("domain"));
+    selects.forEach((select) => { select.value = validValue(select, params.get(select.id)); });
   };
   const apply = (updateURL = true) => {
-    const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const words = normalize(search.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     rows.forEach((row) => {
       const match = words.every((word) => row.dataset.search.includes(word)) &&
-        (domain.value === "all" || domain.value === row.dataset.domain);
+        selects.every((select) => select.value === "all" || select.value === row.dataset[select.id]);
       row.hidden = !match;
       if (match) count += 1;
     });
@@ -62,19 +63,21 @@ if (filters) {
     document.querySelector("#no-results").hidden = count !== 0;
     if (updateURL) {
       const url = new URL(location.href);
-      ["q", "domain", "outcome"].forEach((key) => url.searchParams.delete(key));
+      ["q", "domain", "source", "kind", "outcome"].forEach((key) => url.searchParams.delete(key));
       if (search.value.trim()) url.searchParams.set("q", search.value.trim());
-      if (domain.value !== "all") url.searchParams.set("domain", domain.value);
+      selects.forEach((select) => { if (select.value !== "all") url.searchParams.set(select.id, select.value); });
       history.replaceState(null, "", url);
     }
   };
   restore();
   apply();
   search.addEventListener("input", () => apply());
-  domain.addEventListener("change", () => apply());
+  selects.forEach((select) => select.addEventListener("change", () => apply()));
   filters.addEventListener("submit", (event) => { event.preventDefault(); apply(); });
-  filters.addEventListener("reset", () => {
-    search.value = ""; domain.value = "all";
+  filters.addEventListener("reset", (event) => {
+    event.preventDefault();
+    search.value = "";
+    selects.forEach((select) => { select.value = "all"; });
     apply();
   });
   document.querySelector("#clear-filters").addEventListener("click", () => { filters.reset(); search.focus(); });

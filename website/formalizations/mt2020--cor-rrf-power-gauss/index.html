@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaussian power-rangefinder moment bound · FARMS</title><meta name="description" content="A power rangefinder controls expected spectral error through a higher error moment.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Gaussian power-rangefinder moment bound · FARMS"><meta property="og:description" content="A power rangefinder controls expected spectral error through a higher error moment."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Corollary · Statement with omitted proof</span></div>
+<h1>Gaussian power-rangefinder moment bound</h1><p class="lead">A power rangefinder controls expected spectral error through a higher error moment.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: cor:rrf-power-gauss</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--cor-rrf-power-gauss.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>A power rangefinder controls expected spectral error through a higher error moment.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="double-struck">E</mi><mi>e</mi><mo>≤</mo><mo stretchy="false">(</mo><mi mathvariant="double-struck">E</mi><msup><mi>e</mi><mrow><mn>2</mn><mi>q</mi></mrow></msup><msup><mo stretchy="false">)</mo><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo stretchy="false">)</mo></mrow></msup><mo>≤</mo><msup><mrow><mo fence="true">[</mo><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><msqrt><mfrac><mi>k</mi><mrow><mi mathvariant="normal">ℓ</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></msqrt><mo fence="true">)</mo></mrow><msubsup><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>q</mi></mrow></msubsup><mo>+</mo><mo stretchy="false">(</mo><mi mathvariant="double-struck">E</mi><mi>Z</mi><mo stretchy="false">)</mo><msup><mrow><mo fence="true">(</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>&gt;</mo><mi>k</mi></mrow></munder><msubsup><mi>σ</mi><mi>j</mi><mrow><mn>4</mn><mi>q</mi></mrow></msubsup><mo fence="true">)</mo></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup><mo fence="true">]</mo></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo stretchy="false">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbb E e\le(\mathbb E e^{2q})^{1/(2q)}\le\left[\left(1+\sqrt{\frac{k}{\ell-k-1}}\right)\sigma_{k+1}^{2q}+(\mathbb EZ)\left(\sum_{j&gt;k}\sigma_j^{4q}\right)^{1/2}\right]^{1/(2q)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8249em;vertical-align:-0.136em;"></span><span class="mord mathbb">E</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.188em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathbb">E</span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span></span></span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/</span><span class="mopen mtight">(</span><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:4.4779em;vertical-align:-1.85em;"></span><span class="minner"><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.35em;"><span class="pstrut" style="height:6.2em;"></span><span style="width:0.667em;height:4.2em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.667em" height="4.2em" viewBox="0 0 667 4200"><path d="M403 1759 V84 H666 V0 H319 V1759 v600 v1759 v84 h347 v-84
+H403z M403 1759 V0 H319 V1759 v600 v1759 v84 h84z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size4">(</span></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6349em;"><span class="svg-align" style="top:-4.4em;"><span class="pstrut" style="height:4.4em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">ℓ</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.5949em;"><span class="pstrut" style="height:4.4em;"></span><span class="hide-tail" style="min-width:1.02em;height:2.48em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="2.48em" viewBox="0 0 400000 2592" preserveAspectRatio="xMinYMin slice"><path d="M424,2478
+c-1.3,-0.7,-38.5,-172,-111.5,-514c-73,-342,-109.8,-513.3,-110.5,-514
+c0,-2,-10.7,14.3,-32,49c-4.7,7.3,-9.8,15.7,-15.5,25c-5.7,9.3,-9.8,16,-12.5,20
+s-5,7,-5,7c-4,-3.3,-8.3,-7.7,-13,-13s-13,-13,-13,-13s76,-122,76,-122s77,-121,77,-121
+s209,968,209,968c0,-2,84.7,-361.7,254,-1079c169.3,-717.3,254.7,-1077.7,256,-1081
+l0 -0c4,-6.7,10,-10,18,-10 H400000
+v40H1014.6
+s-87.3,378.7,-272.6,1166c-185.3,787.3,-279.3,1182.3,-282,1185
+c-2,6,-10,9,-24,9
+c-8,0,-12,-0.7,-12,-2z M1001 80
+h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8051em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size4">)</span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.932em;"><span style="top:-2.3987em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.1809em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3596em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord mathbb">E</span><span class="mord mathnormal" style="margin-right:0.0715em;">Z</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M863,9c0,-2,-2,-5,-6,-9c0,0,-17,0,-17,0c-12.7,0,-19.3,0.3,-20,1
+c-5.3,5.3,-10.3,11,-15,17c-242.7,294.7,-395.3,682,-458,1162c-21.3,163.3,-33.3,349,
+-36,557 l0,84c0.2,6,0,26,0,60c2,159.3,10,310.7,24,454c53.3,528,210,
+949.7,470,1265c4.7,6,9.7,11.7,15,17c0.7,0.7,7,1,19,1c0,0,18,0,18,0c4,-4,6,-7,6,-9
+c0,-2.7,-3.3,-8.7,-10,-18c-135.3,-192.7,-235.5,-414.3,-300.5,-665c-65,-250.7,-102.5,
+-544.7,-112.5,-882c-2,-104,-3,-167,-3,-189
+l0,-92c0,-162.7,5.7,-314,17,-454c20.7,-272,63.7,-513,129,-723c65.3,
+-210,155.3,-396.3,270,-559c6.7,-9.3,10,-15.3,10,-18z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span><span class="mrel mtight">&gt;</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4382em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.932em;"><span style="top:-2.4231em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.1809em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.413em;"><span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M76,0c-16.7,0,-25,3,-25,9c0,2,2,6.3,6,13c21.3,28.7,42.3,60.3,
+63,95c96.7,156.7,172.8,332.5,228.5,527.5c55.7,195,92.8,416.5,111.5,664.5
+c11.3,139.3,17,290.7,17,454c0,28,1.7,43,3.3,45l0,9
+c-3,4,-3.3,16.7,-3.3,38c0,162,-5.7,313.7,-17,455c-18.7,248,-55.8,469.3,-111.5,664
+c-55.7,194.7,-131.8,370.3,-228.5,527c-20.7,34.7,-41.7,66.3,-63,95c-2,3.3,-4,7,-6,11
+c0,7.3,5.7,11,17,11c0,0,11,0,11,0c9.3,0,14.3,-0.3,15,-1c5.3,-5.3,10.3,-11,15,-17
+c242.7,-294.7,395.3,-681.7,458,-1161c21.3,-164.7,33.3,-350.7,36,-558
+l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
+-470,-1265c-4.7,-6,-9.7,-11.7,-15,-17c-0.7,-0.7,-6.7,-1,-18,-1z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:2.3279em;"><span style="top:-4.5029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/2</span></span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.35em;"><span class="pstrut" style="height:6.2em;"></span><span style="width:0.667em;height:4.2em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.667em" height="4.2em" viewBox="0 0 667 4200"><path d="M347 1759 V0 H0 V84 H263 V1759 v600 v1759 H0 v84 H347z
+M347 1759 V0 H263 V1759 v600 v1759 h84z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:2.6279em;"><span style="top:-4.8029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/</span><span class="mopen mtight">(</span><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>B is real, q ≥ 1, k &lt; ℓ−1, Y = (BBᵀ)^qΩ, and Ω is a standard Gaussian m × ℓ matrix. Z is the spectral norm of a k × ℓ Gaussian pseudoinverse.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: cor:rrf-power-gauss</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem cor_rrf_power_gauss
+    {Ω Θ : Type*} [MeasurableSpace Ω] [MeasurableSpace Θ]
+    (P : Measure Ω) (Q : Measure Θ)
+    (m n l k q : ℕ) (B : Matrix (Fin m) (Fin n) ℝ)
+    (Om : Ω → Matrix (Fin m) (Fin l) ℝ) (hOm : StandardGaussianTestMatrix P Om)
+    (hk : k &lt; l - 1) (hq : 1 ≤ q)
+    (Γ : Θ → Matrix (Fin k) (Fin l) ℝ) (hΓ : StandardGaussianTestMatrix Q Γ)
+    (Γpinv : Θ → Matrix (Fin l) (Fin k) ℝ)
+    (hpinv : ∀ θ, IsMoorePenroseInverse (Γ θ) (Γpinv θ)) :
+    let Y : Ω → Matrix (Fin m) (Fin l) ℝ := fun ω =&gt; (B * Bᵀ) ^ q * Om ω
+    let err : Ω → ℝ := fun ω =&gt; ‖(1 - orthogonalProjector (Y ω)) * B‖
+    let EZ : ℝ := ∫ θ, ‖Γpinv θ‖ ∂Q
+    let σ : ℕ → ℝ := singularValue B
+    (∫ ω, err ω ∂P) ≤ (∫ ω, err ω ^ (2 * q) ∂P) ^ (1 / (2 * (q : ℝ))) ∧
+    (∫ ω, err ω ^ (2 * q) ∂P) ^ (1 / (2 * (q : ℝ))) ≤
+      ((1 + Real.sqrt ((k : ℝ) / ((l : ℝ) - k - 1))) * σ (k + 1) ^ (2 * q)
+        + EZ * Real.sqrt (∑ j ∈ Finset.Ioc k n, σ j ^ (4 * q))) ^ (1 / (2 * (q : ℝ))) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020CorRRFPowerGauss
+
+open RNLAPhaseB
+
+/-- Moore–Penrose conditions: `X = A^†` (unique solution). -/
+def IsMoorePenroseInverse {k l : ℕ} (A : Matrix (Fin k) (Fin l) ℝ)
+    (X : Matrix (Fin l) (Fin k) ℝ) : Prop :=
+  A * X * A = A ∧ X * A * X = X ∧ (A * X)ᵀ = A * X ∧ (X * A)ᵀ = X * A
+
+/-- Singular values of `B` in weakly decreasing order: square roots of the eigenvalues
+of `Bᵀ B`, which has `n` of them. -/
+noncomputable def singularValues {m n : ℕ} (B : Matrix (Fin m) (Fin n) ℝ) : List ℝ :=
+  (List.ofFn fun i : Fin n =&gt;
+      Real.sqrt ((Matrix.isHermitian_conjTranspose_mul_self B).eigenvalues i)).mergeSort
+    (fun a b =&gt; decide (b ≤ a))
+
+/-- 1-based `σ_j(B)`, zero-padded; used only for `j ≥ 1`. -/
+noncomputable def singularValue {m n : ℕ} (B : Matrix (Fin m) (Fin n) ℝ) (j : ℕ) : ℝ :=
+  (singularValues B).getD (j - 1) 0
+
+/-- MT2020 cor:rrf-power-gauss, under the conditions of thm:rrf-gauss.
+
+* `B ∈ ℝ^{m×n}` and `k &lt; ℓ - 1`.
+* `Z = ‖Γ^†‖`, where `Γ ∈ ℝ^{k×ℓ}` is standard normal.
+* The test matrix `Ω` is standard normal and `m×ℓ`, as in alg:power-rangefinder.
+* `Y = (BB^*)^q Ω`.
+
+The norm is the spectral norm. The exponent `1/(2q)` is read with `q ≥ 1`. -/
+theorem cor_rrf_power_gauss
+    {Ω Θ : Type*} [MeasurableSpace Ω] [MeasurableSpace Θ]
+    (P : Measure Ω) (Q : Measure Θ)
+    (m n l k q : ℕ) (B : Matrix (Fin m) (Fin n) ℝ)
+    (Om : Ω → Matrix (Fin m) (Fin l) ℝ) (hOm : StandardGaussianTestMatrix P Om)
+    (hk : k &lt; l - 1) (hq : 1 ≤ q)
+    (Γ : Θ → Matrix (Fin k) (Fin l) ℝ) (hΓ : StandardGaussianTestMatrix Q Γ)
+    (Γpinv : Θ → Matrix (Fin l) (Fin k) ℝ)
+    (hpinv : ∀ θ, IsMoorePenroseInverse (Γ θ) (Γpinv θ)) :
+    let Y : Ω → Matrix (Fin m) (Fin l) ℝ := fun ω =&gt; (B * Bᵀ) ^ q * Om ω
+    let err : Ω → ℝ := fun ω =&gt; ‖(1 - orthogonalProjector (Y ω)) * B‖
+    let EZ : ℝ := ∫ θ, ‖Γpinv θ‖ ∂Q
+    let σ : ℕ → ℝ := singularValue B
+    (∫ ω, err ω ∂P) ≤ (∫ ω, err ω ^ (2 * q) ∂P) ^ (1 / (2 * (q : ℝ))) ∧
+    (∫ ω, err ω ^ (2 * q) ∂P) ^ (1 / (2 * (q : ℝ))) ≤
+      ((1 + Real.sqrt ((k : ℝ) / ((l : ℝ) - k - 1))) * σ (k + 1) ^ (2 * q)
+        + EZ * Real.sqrt (∑ j ∈ Finset.Ioc k n, σ j ^ (4 * q))) ^ (1 / (2 * (q : ℝ))) := by
+  sorry
+
+end RNLAPhaseB.MT2020CorRRFPowerGauss
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The test matrix is in the row dimension m in this version. The power and moment exponent are 2q, unlike the 2q+1 form used in HMT.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a><a href="../hmt2011--prop-gauss-inv-expect/">Expected norms of a Gaussian pseudoinverse →</a><a href="../hmt2011--cor-power-method-spec-gauss/">Expected spectral error after power iteration →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--cor-rrf-monotone/"><span class="small-caps">Previous statement</span>Monotonicity of rangefinder error in semidefinite order →</a><a href="../mt2020--prop-rrf-schur/"><span class="small-caps">Next statement</span>Rangefinder error as a Schur complement →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

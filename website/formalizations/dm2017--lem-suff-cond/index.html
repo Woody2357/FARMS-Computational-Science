@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sufficient sketch conditions for least squares · FARMS</title><meta name="description" content="Two geometric sketch conditions control both residual error and solution error.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Sufficient sketch conditions for least squares · FARMS"><meta property="og:description" content="Two geometric sketch conditions control both residual error and solution error."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Lemma · Statement with omitted proof</span></div>
+<h1>Sufficient sketch conditions for least squares</h1><p class="lead">Two geometric sketch conditions control both residual error and solution error.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/1712.08880">Drineas &amp; Mahoney ↗</a><br>Source label: lem:suff_cond</p>
+<div class="actions"><a class="button" href="../../artifacts/dm2017--lem-suff-cond.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Two geometric sketch conditions control both residual error and solution error.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>A</mi><mover accent="true"><mi>x</mi><mo stretchy="true">~</mo></mover><mo>−</mo><mi>b</mi><msub><mi mathvariant="normal">∥</mi><mn>2</mn></msub><mo>≤</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mi mathvariant="script">Z</mi><mo separator="true">,</mo><mspace width="2em"/><mi mathvariant="normal">∥</mi><msub><mi>x</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>−</mo><mover accent="true"><mi>x</mi><mo stretchy="true">~</mo></mover><msub><mi mathvariant="normal">∥</mi><mn>2</mn></msub><mo>≤</mo><mfrac><mrow><msqrt><mi>ϵ</mi></msqrt><mtext> </mtext><mi mathvariant="script">Z</mi></mrow><mrow><msub><mi>σ</mi><mi>min</mi><mo>⁡</mo></msub><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\|A\widetilde x-b\|_2\le(1+\epsilon)\mathcal Z,\qquad \|x_{\rm opt}-\widetilde x\|_2\le\frac{\sqrt\epsilon\,\mathcal Z}{\sigma_{\min}(A)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6906em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span class="svg-align" style="width:calc(100% - 0.0556em);margin-left:0.0556em;top:-3.4306em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.26em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.26em" viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M200 55.538c-77 0-168 73.953-177 73.953-3 0-7
+-2.175-9-5.437L2 97c-1-2-2-4-2-6 0-4 2-7 5-9l20-12C116 12 171 0 207 0c86 0
+ 114 68 191 68 78 0 168-68 177-68 4 0 7 2 9 5l12 19c1 2.175 2 4.35 2 6.525 0
+ 4.35-2 7.613-5 9.788l-19 13.05c-92 63.077-116.937 75.308-183 76.128
+-68.267.847-113-73.952-191-73.952z"/></svg></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord mathnormal">ϵ</span><span class="mclose">)</span><span class="mord mathcal" style="margin-right:0.0794em;">Z</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">opt</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6906em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span class="svg-align" style="width:calc(100% - 0.0556em);margin-left:0.0556em;top:-3.4306em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.26em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.26em" viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M200 55.538c-77 0-168 73.953-177 73.953-3 0-7
+-2.175-9-5.437L2 97c-1-2-2-4-2-6 0-4 2-7 5-9l20-12C116 12 171 0 207 0c86 0
+ 114 68 191 68 78 0 168-68 177-68 4 0 7 2 9 5l12 19c1 2.175 2 4.35 2 6.525 0
+ 4.35-2 7.613-5 9.788l-19 13.05c-92 63.077-116.937 75.308-183 76.128
+-68.267.847-113-73.952-191-73.952z"/></svg></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4133em;vertical-align:-0.936em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4773em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">m</span><span class="mtight">i</span><span class="mtight">n</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="padding-left:0.833em;">ϵ</span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathcal" style="margin-right:0.0794em;">Z</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The sketch preserves a lower singular-value bound on the column basis and controls its interaction with b⊥; 0 &lt; ε &lt; 1.</li></ul>
+<h3>Source</h3><p class="small">Drineas &amp; Mahoney. Lectures on randomized numerical linear algebra.</p><p class="small">Source label: lem:suff_cond</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem lem_suff_cond {r n d : ℕ}
+    (A : Matrix (Fin n) (Fin d) ℝ) (b : Fin n → ℝ)
+    (U : Matrix (Fin n) (Fin d) ℝ)
+    (hU : IsTopLeftSingularVectors A U)
+    (hcol : matrixColumnSpace U = matrixColumnSpace A)
+    (Ap : Matrix (Fin d) (Fin n) ℝ) (hAp : IsMoorePenroseInverse A Ap)
+    (X : Matrix (Fin r) (Fin n) ℝ) (ε : ℝ) (hε0 : 0 &lt; ε) (hε1 : ε &lt; 1)
+    (h1 : Condition1 X U) (h2 : Condition2 X A U b ε)
+    (xt : Fin d → ℝ) (hxt : IsSketchedLSSolution X A b xt) :
+    l2Norm (A *ᵥ xt - b) ≤ (1 + ε) * lsOptimalResidual A b ∧
+    l2Norm (Ap *ᵥ b - xt) ≤
+      1 / sigmaMin A * Real.sqrt ε * lsOptimalResidual A b := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.DM2017SuffCond
+
+/-- `Z = min_{x ∈ ℝ^d} ‖A x - b‖₂` (Eqn. eqn:orig_ls_prob). -/
+noncomputable def lsOptimalResidual {n d : ℕ} (A : Matrix (Fin n) (Fin d) ℝ)
+    (b : Fin n → ℝ) : ℝ :=
+  ⨅ x : Fin d → ℝ, l2Norm (A *ᵥ x - b)
+
+/-- Moore–Penrose conditions: `Ap` is the generalized inverse `A†` of `A`. -/
+def IsMoorePenroseInverse {n d : ℕ} (A : Matrix (Fin n) (Fin d) ℝ)
+    (Ap : Matrix (Fin d) (Fin n) ℝ) : Prop :=
+  A * Ap * A = A ∧ Ap * A * Ap = Ap ∧ (A * Ap)ᵀ = A * Ap ∧ (Ap * A)ᵀ = Ap * A
+
+/-- Smallest singular value of an `r × d` real matrix, via the variational
+characterization `σ_min(M) = min_{‖z‖₂ = 1} ‖M z‖₂` (the least of its `d`
+singular values). -/
+noncomputable def sigmaMin {r d : ℕ} (M : Matrix (Fin r) (Fin d) ℝ) : ℝ :=
+  ⨅ z : {z : Fin d → ℝ // l2Norm z = 1}, l2Norm (M *ᵥ z.1)
+
+/-- `U` contains the top `d` left singular vectors of `A`: `U` has orthonormal
+columns and `A = U Σ Vᵀ` with `Σ` diagonal with nonnegative nonincreasing
+entries (the singular values) and `V` orthogonal. -/
+def IsTopLeftSingularVectors {n d : ℕ} (A : Matrix (Fin n) (Fin d) ℝ)
+    (U : Matrix (Fin n) (Fin d) ℝ) : Prop :=
+  Uᵀ * U = 1 ∧
+    ∃ (s : Fin d → ℝ) (V : Matrix (Fin d) (Fin d) ℝ),
+      Vᵀ * V = 1 ∧ (∀ i, 0 ≤ s i) ∧ Antitone s ∧
+      A = U * Matrix.diagonal s * Vᵀ
+
+/-- `b^⊥ = U_A^⊥ (U_A^⊥)ᵀ b = (I - U_A U_Aᵀ) b`, the part of `b` outside the
+column space of `A`. -/
+noncomputable def bPerp {n d : ℕ} (U : Matrix (Fin n) (Fin d) ℝ) (b : Fin n → ℝ) :
+    Fin n → ℝ :=
+  b - U *ᵥ (Uᵀ *ᵥ b)
+
+/-- Condition (eqn:lemma1_ass1): `σ_min²(X U_A) ≥ 1/√2`. -/
+def Condition1 {r n d : ℕ} (X : Matrix (Fin r) (Fin n) ℝ)
+    (U : Matrix (Fin n) (Fin d) ℝ) : Prop :=
+  sigmaMin (X * U) ^ 2 ≥ 1 / Real.sqrt 2
+
+/-- Condition (eqn:lemma1_ass2): `‖U_Aᵀ Xᵀ X b^⊥‖₂² ≤ ε Z² / 2`. -/
+def Condition2 {r n d : ℕ} (X : Matrix (Fin r) (Fin n) ℝ)
+    (A : Matrix (Fin n) (Fin d) ℝ) (U : Matrix (Fin n) (Fin d) ℝ)
+    (b : Fin n → ℝ) (ε : ℝ) : Prop :=
+  l2Norm ((Uᵀ * Xᵀ * X) *ᵥ bPerp U b) ^ 2 ≤ ε * lsOptimalResidual A b ^ 2 / 2
+
+/-- `x̃` solves the down-scaled least-squares problem induced by `X`
+(eqn:orig_ls_prob_Xrotated): it minimizes `‖X A x - X b‖₂` over `x ∈ ℝ^d`. -/
+def IsSketchedLSSolution {r n d : ℕ} (X : Matrix (Fin r) (Fin n) ℝ)
+    (A : Matrix (Fin n) (Fin d) ℝ) (b : Fin n → ℝ) (xt : Fin d → ℝ) : Prop :=
+  ∀ x : Fin d → ℝ, l2Norm ((X * A) *ᵥ xt - X *ᵥ b) ≤ l2Norm ((X * A) *ᵥ x - X *ᵥ b)
+
+/-- Lemma lem:suff_cond (Drineas–Mahoney 2017). -/
+theorem lem_suff_cond {r n d : ℕ}
+    (A : Matrix (Fin n) (Fin d) ℝ) (b : Fin n → ℝ)
+    (U : Matrix (Fin n) (Fin d) ℝ)
+    (hU : IsTopLeftSingularVectors A U)
+    (hcol : matrixColumnSpace U = matrixColumnSpace A)
+    (Ap : Matrix (Fin d) (Fin n) ℝ) (hAp : IsMoorePenroseInverse A Ap)
+    (X : Matrix (Fin r) (Fin n) ℝ) (ε : ℝ) (hε0 : 0 &lt; ε) (hε1 : ε &lt; 1)
+    (h1 : Condition1 X U) (h2 : Condition2 X A U b ε)
+    (xt : Fin d → ℝ) (hxt : IsSketchedLSSolution X A b xt) :
+    l2Norm (A *ᵥ xt - b) ≤ (1 + ε) * lsOptimalResidual A b ∧
+    l2Norm (Ap *ᵥ b - xt) ≤
+      1 / sigmaMin A * Real.sqrt ε * lsOptimalResidual A b := by
+  sorry
+
+end RNLAPhaseB.DM2017SuffCond
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The optimal residual, least-squares solution and Moore–Penrose inverse are explicitly represented. Both conclusions refer to the original unsketched problem.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-suff-cond2/">Relative solution error for sketched least squares →</a><a href="../dm2017--lem-sample-lem40pf/">Control of the sketched least-squares cross term →</a><a href="../hmt2011--thm-tail-frob-error-gauss/">Frobenius tail bound for Gaussian rangefinding →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../dm2017--lem-sample-lem40pfn4/"><span class="small-caps">Previous statement</span>Relative-error guarantee for RandLowRank →</a><a href="../dm2017--lem-suff-cond2/"><span class="small-caps">Next statement</span>Relative solution error for sketched least squares →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost of randomized HBS construction · FARMS</title><meta name="description" content="An HBS-compressible matrix admits a randomized construction with separate application, entry-access and arithmetic costs.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Cost of randomized HBS construction · FARMS"><meta property="og:description" content="An HBS-compressible matrix admits a randomized construction with separate application, entry-access and arithmetic costs."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Cost of randomized HBS construction</h1><p class="lead">An HBS-compressible matrix admits a randomized construction with separate application, entry-access and arithmetic costs.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: thm:randHBS</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-randhbs.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>An HBS-compressible matrix admits a randomized construction with separate application, entry-access and arithmetic costs.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo>≤</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">y</mi></mrow></msub><mo>+</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">y</mi></mrow></msub><mtext> </mtext><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>k</mi><mo stretchy="false">)</mo><mo>+</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi></mrow></msub><mtext> </mtext><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T_{\rm total}\le T_{\rm apply}+T_{\rm entry}\,O(nk)+T_{\rm flop}\,O(nk^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">total</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight" style="margin-right:0.0139em;">apply</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight" style="margin-right:0.0139em;">entry</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">nk</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1502em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">flop</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>K is compressible at rank k on a cluster tree with controlled leaf size and node count; the sampling matrix is standard Gaussian.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: thm:randHBS</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem randHBS :
+    ∃ prog : ChargedRAM.Program, Admissible prog ∧
+    ∀ c : ℕ, ∃ C : ℝ, 0 &lt; C ∧ ∃ N : ℕ,
+    ∀ (n k : ℕ) (T : ClusterTree n), T.LeafSizeAtMost (c * k) →
+      k * T.numNodes ≤ c * n →
+    ∀ K : Matrix (Fin n) (Fin n) ℂ, HBSCompressible T k K →
+    ∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω) (G : Ω → Matrix (Fin n) (Fin k) ℝ),
+      RNLAPhaseB.StandardGaussianTestMatrix P G →
+      (∀ ω, ∃ (final : ChargedRAM.State) (e f : ℕ),
+        CountedRun prog (entryAccess K) (sampleInput T K (G ω)) {} e f final ∧
+        prog.halted final ∧
+        (N ≤ n → ∀ Tapply Tentry Tflop : ℝ, 0 ≤ Tapply → 0 ≤ Tentry → 0 ≤ Tflop →
+          Tapply + Tentry * (e : ℝ) + Tflop * (f : ℝ) ≤
+            Tapply + Tentry * (C * ((n : ℝ) * k)) + Tflop * (C * ((n : ℝ) * (k : ℝ) ^ 2)))) ∧
+      (∀ᵐ ω ∂P, ∀ (final : ChargedRAM.State) (e f : ℕ),
+        CountedRun prog (entryAccess K) (sampleInput T K (G ω)) {} e f final →
+        prog.halted final → IsFullHBSOutput T k K final.output) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020.RandHBS
+
+open RNLAPhaseB.Complexity
+
+noncomputable section
+
+/-- Perfect binary cluster tree of Sec. 20.4: node (l, j) with l ≤ depth and j &lt; 2^l
+carries the index vector `box l j`. The root holds the full index set. Each parent is
+the disjoint union of its two children. The leaves sit at level `depth`.
+The source stops splitting once an index vector is short, and calls the meaning of
+short application-dependent. That rule is not formalized here. Instead, the HBS
+convention&#x27;s stated consequences (O(k) indices per leaf, O(n/k) nodes) are imposed as
+hypotheses of the theorem. -/
+structure ClusterTree (n : ℕ) where
+  depth : ℕ
+  box : ℕ → ℕ → Finset (Fin n)
+  root : box 0 0 = Finset.univ
+  split : ∀ l, l &lt; depth → ∀ j, j &lt; 2 ^ l →
+    box l j = box (l + 1) (2 * j) ∪ box (l + 1) (2 * j + 1) ∧
+    Disjoint (box (l + 1) (2 * j)) (box (l + 1) (2 * j + 1))
+
+/-- Sec. 20.6 convention: each leaf index vector holds O(k) indices, i.e. at most `b`. -/
+def ClusterTree.LeafSizeAtMost {n : ℕ} (T : ClusterTree n) (b : ℕ) : Prop :=
+  ∀ j, j &lt; 2 ^ T.depth → (T.box T.depth j).card ≤ b
+
+/-- Number of nodes of the perfect binary tree: levels 0..depth, with 2^l nodes at level l. -/
+def ClusterTree.numNodes {n : ℕ} (T : ClusterTree n) : ℕ :=
+  2 ^ (T.depth + 1) - 1
+
+/-- Data of an HBS representation of rank k (Sec. 20.4-20.6). It consists of:
+* the leaf diagonal blocks D_tau;
+* the leaf (long) bases U_tau and V_tau, with rows indexed by the box;
+* the short 2k x k nested bases U_tau and V_tau of the parents;
+* the k x k sibling matrices Ktilde_{alpha,beta} (false) and Ktilde_{beta,alpha} (true). -/
+structure HBSRep (n k : ℕ) where
+  diag : ℕ → Matrix (Fin n) (Fin n) ℂ
+  leafU : ℕ → Matrix (Fin n) (Fin k) ℂ
+  leafV : ℕ → Matrix (Fin n) (Fin k) ℂ
+  shortU : ℕ → ℕ → Matrix (Fin k ⊕ Fin k) (Fin k) ℂ
+  shortV : ℕ → ℕ → Matrix (Fin k ⊕ Fin k) (Fin k) ℂ
+  sib : ℕ → ℕ → Bool → Matrix (Fin k) (Fin k) ℂ
+
+/-- Long basis of the node at distance m above the leaves, built by the nested-basis
+relation (eq:nestedbasis): U_tau^long = [U_alpha^long 0; 0 U_beta^long] U_tau.
+Rows outside the node&#x27;s box are zero. -/
+def nestedLong {n k : ℕ} (depth : ℕ) (box : ℕ → ℕ → Finset (Fin n))
+    (leaf : ℕ → Matrix (Fin n) (Fin k) ℂ)
+    (short : ℕ → ℕ → Matrix (Fin k ⊕ Fin k) (Fin k) ℂ) :
+    ℕ → ℕ → Matrix (Fin n) (Fin k) ℂ
+  | 0, j =&gt; fun i c =&gt; if i ∈ box depth j then leaf j i c else 0
+  | m + 1, j =&gt; fun i c =&gt;
+      if i ∈ box (depth - m) (2 * j) then
+        ∑ c&#x27;, nestedLong depth box leaf short m (2 * j) i c&#x27; *
+          short (depth - (m + 1)) j (Sum.inl c&#x27;) c
+      else if i ∈ box (depth - m) (2 * j + 1) then
+        ∑ c&#x27;, nestedLong depth box leaf short m (2 * j + 1) i c&#x27; *
+          short (depth - (m + 1)) j (Sum.inr c&#x27;) c
+      else 0
+
+def HBSRep.longU {n k : ℕ} (R : HBSRep n k) (T : ClusterTree n) (l j : ℕ) :
+    Matrix (Fin n) (Fin k) ℂ :=
+  nestedLong T.depth T.box R.leafU R.shortU (T.depth - l) j
+
+def HBSRep.longV {n k : ℕ} (R : HBSRep n k) (T : ClusterTree n) (l j : ℕ) :
+    Matrix (Fin n) (Fin k) ℂ :=
+  nestedLong T.depth T.box R.leafV R.shortV (T.depth - l) j
+
+/-- `R` represents `K` exactly on the tessellation (eq:siblingboxes, eq:diagbox).
+The leaf diagonal blocks equal D_tau. Every sibling block K(I_alpha, I_beta) equals
+U_alpha^long Ktilde_{alpha,beta} (V_beta^long)^*, and symmetrically for (beta, alpha). -/
+def HBSRep.Represents {n k : ℕ} (R : HBSRep n k) (T : ClusterTree n)
+    (K : Matrix (Fin n) (Fin n) ℂ) : Prop :=
+  (∀ j, j &lt; 2 ^ T.depth → ∀ i ∈ T.box T.depth j, ∀ i&#x27; ∈ T.box T.depth j,
+      K i i&#x27; = R.diag j i i&#x27;) ∧
+  (∀ l, l &lt; T.depth → ∀ j, j &lt; 2 ^ l →
+    (∀ i ∈ T.box (l + 1) (2 * j), ∀ i&#x27; ∈ T.box (l + 1) (2 * j + 1),
+      K i i&#x27; = (R.longU T (l + 1) (2 * j) * R.sib l j false *
+        (R.longV T (l + 1) (2 * j + 1))ᴴ) i i&#x27;) ∧
+    (∀ i ∈ T.box (l + 1) (2 * j + 1), ∀ i&#x27; ∈ T.box (l + 1) (2 * j),
+      K i i&#x27; = (R.longU T (l + 1) (2 * j + 1) * R.sib l j true *
+        (R.longV T (l + 1) (2 * j))ᴴ) i i&#x27;))
+
+/-- K is compressible in the HBS format of Sec. 20.6 with rank k on tree T. -/
+def HBSCompressible {n : ℕ} (T : ClusterTree n) (k : ℕ)
+    (K : Matrix (Fin n) (Fin n) ℂ) : Prop :=
+  ∃ R : HBSRep n k, R.Represents T K
+
+def cpx (z : ℂ) : List ℝ := [z.re, z.im]
+
+def boxList {n : ℕ} (T : ClusterTree n) (l j : ℕ) : List (Fin n) :=
+  (List.finRange n).filter (fun i =&gt; decide (i ∈ T.box l j))
+
+def twoK (k : ℕ) : List (Fin k ⊕ Fin k) :=
+  (List.finRange k).map Sum.inl ++ (List.finRange k).map Sum.inr
+
+/-- Explicit emitted HBS data in level order. Each node contributes the following:
+* a leaf: D_tau over box x box, and, when below the root, the leaf U and V over box x k;
+* a parent below the root: its short 2k x k U and V;
+* a parent: its two k x k sibling matrices.
+Complex scalars are emitted as (re, im). -/
+def encodeRep {n k : ℕ} (T : ClusterTree n) (R : HBSRep n k) : List ℝ :=
+  (List.range (T.depth + 1)).flatMap fun l =&gt; (List.range (2 ^ l)).flatMap fun j =&gt;
+    if l = T.depth then
+      (boxList T l j).flatMap (fun i =&gt; (boxList T l j).flatMap fun i&#x27; =&gt; cpx (R.diag j i i&#x27;)) ++
+      (if 1 ≤ l then
+        (boxList T l j).flatMap (fun i =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.leafU j i c)) ++
+        (boxList T l j).flatMap (fun i =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.leafV j i c))
+       else [])
+    else
+      (if 1 ≤ l then
+        (twoK k).flatMap (fun a =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.shortU l j a c)) ++
+        (twoK k).flatMap (fun a =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.shortV l j a c))
+       else []) ++
+      (List.finRange k).flatMap (fun a =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.sib l j false a c)) ++
+      (List.finRange k).flatMap (fun a =&gt; (List.finRange k).flatMap fun c =&gt; cpx (R.sib l j true a c))
+
+/-- The output is a full (exact) HBS representation of K on T. -/
+def IsFullHBSOutput {n : ℕ} (T : ClusterTree n) (k : ℕ) (K : Matrix (Fin n) (Fin n) ℂ)
+    (out : OutputEncoding.Buffer) : Prop :=
+  ∃ R : HBSRep n k, R.Represents T K ∧ out = ⟨[], encodeRep T R⟩
+
+def gaussC {n k : ℕ} (G : Matrix (Fin n) (Fin k) ℝ) : Matrix (Fin n) (Fin k) ℂ :=
+  G.map (fun x =&gt; (x : ℂ))
+
+/-- Supplied input. It contains the tree, the Gaussian G, Y = K G and Z = K^* G. -/
+def encodeInput {n k : ℕ} (T : ClusterTree n) (G : Matrix (Fin n) (Fin k) ℝ)
+    (Y Z : Matrix (Fin n) (Fin k) ℂ) : RealRAM.Input :=
+  ⟨[n, k, T.depth] ++ (List.range (T.depth + 1)).flatMap (fun l =&gt;
+      (List.range (2 ^ l)).flatMap fun j =&gt;
+        (boxList T l j).length :: (boxList T l j).map Fin.val),
+   (List.finRange n).flatMap (fun i =&gt; (List.finRange k).map fun c =&gt; G i c) ++
+   (List.finRange n).flatMap (fun i =&gt; (List.finRange k).flatMap fun c =&gt; cpx (Y i c)) ++
+   (List.finRange n).flatMap (fun i =&gt; (List.finRange k).flatMap fun c =&gt; cpx (Z i c))⟩
+
+/-- The input for the draw G: the tree, G, Y = K G and Z = K^* G (eq:randomhudsonsample1-2). -/
+def sampleInput {n k : ℕ} (T : ClusterTree n) (K : Matrix (Fin n) (Fin n) ℂ)
+    (G : Matrix (Fin n) (Fin k) ℝ) : RealRAM.Input :=
+  encodeInput T G (K * gaussC G) (Kᴴ * gaussC G)
+
+/-- Entry access: request 0 with indices [i, j] returns (re, im) of K(i, j). -/
+def entryOracle {n : ℕ} (K : Matrix (Fin n) (Fin n) ℂ) : Oracle.Interface where
+  answer := fun request input =&gt;
+    if request = 0 then
+      match input.indices with
+      | [i, j] =&gt;
+          if hi : i &lt; n then
+            if hj : j &lt; n then some ⟨[], cpx (K ⟨i, hi⟩ ⟨j, hj⟩)⟩ else none
+          else none
+      | _ =&gt; none
+    else none
+  work := fun _ _ =&gt; 1
+  setupCost := 0
+
+/-- Placeholder sampling interface. It is unreachable because admissible programs
+contain no `sample` instruction; the only randomness is the supplied G. -/
+def unusedSampling : Sampling.Model where
+  law := fun _ =&gt; Measure.dirac 0
+  probability := fun _ =&gt; inferInstance
+  setupCost := 0
+  drawCost := fun _ =&gt; 1
+  positiveCost := fun _ =&gt; Nat.one_pos
+
+def entryAccess {n : ℕ} (K : Matrix (Fin n) (Fin n) ℂ) : ChargedRAM.Access :=
+  ⟨unusedSampling, entryOracle K, .unboundedUnit⟩
+
+/-- Programs have no sampling, no uncharged subroutine calls and no random bits.
+All computation therefore occurs in charged base steps. -/
+def Admissible (p : ChargedRAM.Program) : Prop :=
+  ∀ ins ∈ p.code, match ins with
+    | .sample _ _ =&gt; False
+    | .call _ _ _ =&gt; False
+    | .base (.randomBit _) =&gt; False
+    | _ =&gt; True
+
+/-- One entry evaluation per oracle query. -/
+def entryCharge (p : ChargedRAM.Program) (s : ChargedRAM.State) : ℕ :=
+  match p.code[s.ram.pc]? with
+  | some (.query _ _ _ _) =&gt; 1
+  | _ =&gt; 0
+
+/-- One floating point operation per scalar arithmetic, square root or scalar comparison. -/
+def flopCharge (p : ChargedRAM.Program) (s : ChargedRAM.State) : ℕ :=
+  match p.code[s.ram.pc]? with
+  | some (.base (.scalarBinary _ _ _ _)) =&gt; 1
+  | some (.base (.squareRoot _ _)) =&gt; 1
+  | some (.base (.branchScalar _ _ _ _)) =&gt; 1
+  | _ =&gt; 0
+
+/-- An actual ChargedRAM execution, counting entry evaluations and flops along its steps. -/
+inductive CountedRun (p : ChargedRAM.Program) (a : ChargedRAM.Access) (input : RealRAM.Input) :
+    ChargedRAM.State → ℕ → ℕ → ChargedRAM.State → Prop
+  | done (s : ChargedRAM.State) : CountedRun p a input s 0 0 s
+  | next {s u t : ChargedRAM.State} {c e f : ℕ} :
+      ChargedRAM.Step p a input (fun _ =&gt; false) (fun _ =&gt; 0) s c u →
+      CountedRun p a input u e f t →
+      CountedRun p a input s (entryCharge p s + e) (flopCharge p s + f) t
+
+/-- mt2020 Theorem thm:randHBS.
+
+One fixed program receives the tree, the Gaussian G, Y = K G and Z = K^* G. Producing
+these samples is what costs T_apply. The program has entry access to K at T_entry per
+entry and charges T_flop per floating point operation.
+
+The tree domain follows the Sec. 20.6 HBS convention: each leaf index vector holds O(k)
+indices, which means there are overall O(n/k) nodes. Both are imposed with one constant c:
+leaf size at most c k, and k times the number of nodes at most c n.
+
+The claim has two parts:
+* for every draw, the run halts with total cost at most
+  T_apply + T_entry * O(nk) + T_flop * O(nk^2);
+* almost surely in G, the output of that halted run is a full HBS representation of K.
+The O-constants depend only on c. -/
+theorem randHBS :
+    ∃ prog : ChargedRAM.Program, Admissible prog ∧
+    ∀ c : ℕ, ∃ C : ℝ, 0 &lt; C ∧ ∃ N : ℕ,
+    ∀ (n k : ℕ) (T : ClusterTree n), T.LeafSizeAtMost (c * k) →
+      k * T.numNodes ≤ c * n →
+    ∀ K : Matrix (Fin n) (Fin n) ℂ, HBSCompressible T k K →
+    ∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω) (G : Ω → Matrix (Fin n) (Fin k) ℝ),
+      RNLAPhaseB.StandardGaussianTestMatrix P G →
+      (∀ ω, ∃ (final : ChargedRAM.State) (e f : ℕ),
+        CountedRun prog (entryAccess K) (sampleInput T K (G ω)) {} e f final ∧
+        prog.halted final ∧
+        (N ≤ n → ∀ Tapply Tentry Tflop : ℝ, 0 ≤ Tapply → 0 ≤ Tentry → 0 ≤ Tflop →
+          Tapply + Tentry * (e : ℝ) + Tflop * (f : ℝ) ≤
+            Tapply + Tentry * (C * ((n : ℝ) * k)) + Tflop * (C * ((n : ℝ) * (k : ℝ) ^ 2)))) ∧
+      (∀ᵐ ω ∂P, ∀ (final : ChargedRAM.State) (e f : ℕ),
+        CountedRun prog (entryAccess K) (sampleInput T K (G ω)) {} e f final →
+        prog.halted final → IsFullHBSOutput T k K final.output) := by
+  sorry
+
+end
+
+end RNLAPhaseB.MT2020.RandHBS
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The formal statement asserts a single admissible program. Its counted runs halt within the cost bound for every draw, while correct HBS reconstruction is an almost-everywhere assertion.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--prop-bidiag/">Bidiagonal representation of a Gaussian matrix →</a><a href="../mt2020--thm-mtx-sampling/">Expectation and tail bounds for matrix sampling →</a><a href="../mt2020--lem-powering/">Residual inequality for Hermitian powers →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--thm-rand-power/"><span class="small-caps">Previous statement</span>Expected eigenvalue error of randomized power iteration →</a><a href="../mt2020--thm-rrf-deterministic/"><span class="small-caps">Next statement</span>Deterministic spectral error of a rangefinder →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

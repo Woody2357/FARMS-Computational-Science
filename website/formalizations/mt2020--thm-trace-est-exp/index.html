@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exponential bounds for Gaussian trace estimation · FARMS</title><meta name="description" content="Intrinsic dimension controls upper and lower deviations of a Gaussian trace estimator.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Exponential bounds for Gaussian trace estimation · FARMS"><meta property="og:description" content="Intrinsic dimension controls upper and lower deviations of a Gaussian trace estimator."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Exponential bounds for Gaussian trace estimation</h1><p class="lead">Intrinsic dimension controls upper and lower deviations of a Gaussian trace estimator.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: Theorem trace-est-exp</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-trace-est-exp.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Intrinsic dimension controls upper and lower deviations of a Gaussian trace estimator.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi>Pr</mi><mo>⁡</mo><mo stretchy="false">{</mo><msub><mover accent="true"><mi>X</mi><mo stretchy="true">‾</mo></mover><mi>k</mi></msub><mo>≥</mo><mi>τ</mi><mi mathvariant="normal">tr</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>k</mi><mtext> </mtext><mi mathvariant="normal">intdim</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msqrt><mi>τ</mi></msqrt><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msup><mo separator="true">,</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi>Pr</mi><mo>⁡</mo><mo stretchy="false">{</mo><msub><mover accent="true"><mi>X</mi><mo stretchy="true">‾</mo></mover><mi>k</mi></msub><mo>≤</mo><msup><mi>τ</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi mathvariant="normal">tr</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≤</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mi>k</mi><mtext> </mtext><mi mathvariant="normal">intdim</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msup><mi>τ</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msup><mi mathvariant="normal">.</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}\Pr\{\overline X_k\ge\tau\operatorname{tr}(A)\}&amp;\le e^{-\frac12 k\,\operatorname{intdim}(A)(\sqrt\tau-1)^2},\\ \Pr\{\overline X_k\le\tau^{-1}\operatorname{tr}(A)\}&amp;\le e^{-\frac14 k\,\operatorname{intdim}(A)(\tau^{-1}-1)^2}.\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:3.0938em;vertical-align:-1.2969em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.7969em;"><span style="top:-3.7969em;"><span class="pstrut" style="height:3.0369em;"></span><span class="mord"><span class="mop">Pr</span><span class="mopen">{</span><span class="mord"><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.1132em;">τ</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mord mathrm">tr</span></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)}</span></span></span><span style="top:-2.1em;"><span class="pstrut" style="height:3.0369em;"></span><span class="mord"><span class="mop">Pr</span><span class="mopen">{</span><span class="mord"><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1132em;">τ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mord mathrm">tr</span></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)}</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2969em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.7969em;"><span style="top:-3.7969em;"><span class="pstrut" style="height:3.0369em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.0369em;"><span style="top:-3.413em;margin-right:0.05em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight"><span class="mopen nulldelimiter katex-sizing reset-size3 size6"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8443em;"><span style="top:-2.656em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.2255em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line mtight" style="border-bottom-width:0.049em;"></span></span><span style="top:-3.384em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.344em;"><span></span></span></span></span></span><span class="mclose nulldelimiter katex-sizing reset-size3 size6"></span></span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mop mtight"><span class="mord mathrm mtight">intdim</span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">A</span><span class="mclose mtight">)</span><span class="mopen mtight">(</span><span class="mord sqrt mtight"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8059em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal mtight" style="margin-right:0.1132em;padding-left:0.833em;">τ</span></span><span style="top:-2.7659em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail mtight" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2341em;"><span></span></span></span></span></span><span class="mbin mtight">−</span><span class="mord mtight">1</span><span class="mclose mtight"><span class="mclose mtight">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span class="mpunct">,</span></span></span><span style="top:-2.1em;"><span class="pstrut" style="height:3.0369em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.0369em;"><span style="top:-3.413em;margin-right:0.05em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight"><span class="mopen nulldelimiter katex-sizing reset-size3 size6"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8443em;"><span style="top:-2.656em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.2255em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line mtight" style="border-bottom-width:0.049em;"></span></span><span style="top:-3.384em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.344em;"><span></span></span></span></span></span><span class="mclose nulldelimiter katex-sizing reset-size3 size6"></span></span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mop mtight"><span class="mord mathrm mtight">intdim</span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">A</span><span class="mclose mtight">)</span><span class="mopen mtight">(</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1132em;">τ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mbin mtight">−</span><span class="mord mtight">1</span><span class="mclose mtight"><span class="mclose mtight">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span class="mord">.</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2969em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A is nonzero positive semidefinite, τ &gt; 1, k ≤ n, and the probes are independent standard normal. The intrinsic dimension is tr(A)/‖A‖.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: Theorem trace-est-exp</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem trace_estimator_exp (n : ℕ) :
+    (∀ (A : Matrix (Fin n) (Fin n) ℝ), PsdSymMatrix A → A ≠ 0 →
+      ∀ (τ : ℝ), 1 &lt; τ → ∀ (k : ℕ), k ≤ n →
+      ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω)
+        (W : Ω → Matrix (Fin k) (Fin n) ℝ),
+        StandardGaussianTestMatrix P W →
+          (P {ω | averageTraceSample A (W ω) ≥
+                τ * Matrix.trace A} ≤
+              ENNReal.ofReal (Real.exp
+                (-(1 / 2 : ℝ) * (k : ℝ) * intrinsicDimension A *
+                  (Real.sqrt τ - 1) ^ 2)) ∧
+           P {ω | averageTraceSample A (W ω) ≤
+                τ⁻¹ * Matrix.trace A} ≤
+              ENNReal.ofReal (Real.exp
+                (-(1 / 4 : ℝ) * (k : ℝ) * intrinsicDimension A *
+                  (τ⁻¹ - 1) ^ 2)))) ∧
+    (∀ (A : Matrix (Fin n) (Fin n) ℂ), PsdSymMatrix A → A ≠ 0 →
+      ∀ (τ : ℝ), 1 &lt; τ → ∀ (k : ℕ), k ≤ n →
+      ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω)
+        (G : Ω → Matrix (Fin k) (Fin n × Fin 2) ℝ),
+        StandardGaussianTestMatrix P G →
+          (P {ω | averageTraceSample A (complexStandardNormalSamples (G ω)) ≥
+                τ * RCLike.re (Matrix.trace A)} ≤
+              ENNReal.ofReal (Real.exp
+                (-(2 : ℝ) * ((1 / 2 : ℝ) * (k : ℝ) *
+                  intrinsicDimension A * (Real.sqrt τ - 1) ^ 2))) ∧
+           P {ω | averageTraceSample A (complexStandardNormalSamples (G ω)) ≤
+                τ⁻¹ * RCLike.re (Matrix.trace A)} ≤
+              ENNReal.ofReal (Real.exp
+                (-(2 : ℝ) * ((1 / 4 : ℝ) * (k : ℝ) *
+                  intrinsicDimension A * (τ⁻¹ - 1) ^ 2))))) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.TraceEstExp
+
+/-- A self-adjoint positive semidefinite matrix. -/
+def PsdSymMatrix {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) : Prop :=
+  Aᴴ = A ∧
+    ∀ v : Fin n → 𝕜,
+      0 ≤ RCLike.re (∑ j : Fin n, star (v j) * (A *ᵥ v) j)
+
+/-- The intrinsic dimension, with the matrix operator norm. -/
+noncomputable def intrinsicDimension {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) : ℝ :=
+  RCLike.re (Matrix.trace A) / ‖A‖
+
+/-- The quadratic-form trace sample. It is real for a self-adjoint matrix. -/
+def traceSample {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) (v : Fin n → 𝕜) : ℝ :=
+  RCLike.re (∑ j : Fin n, star (v j) * (A *ᵥ v) j)
+
+/-- The average of `k` trace samples, one from each row. -/
+noncomputable def averageTraceSample {𝕜 : Type*} [RCLike 𝕜] {n k : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜)
+    (W : Matrix (Fin k) (Fin n) 𝕜) : ℝ :=
+  (∑ i : Fin k, traceSample A (W i)) / (k : ℝ)
+
+/-- Unit-variance complex standard normal entries, constructed from independent
+standard real normal entries. -/
+noncomputable def complexStandardNormalSamples {n k : ℕ}
+    (G : Matrix (Fin k) (Fin n × Fin 2) ℝ) :
+    Matrix (Fin k) (Fin n) ℂ :=
+  fun i j =&gt;
+    ((G i (j, (0 : Fin 2)) : ℂ) +
+      Complex.I * (G i (j, (1 : Fin 2)) : ℂ)) / (Real.sqrt 2 : ℂ)
+
+/-- Exponential upper and lower tails for the averaged Gaussian trace
+estimator, in the real and complex settings. The complex exponents carry the
+source&#x27;s extra factor of two. -/
+theorem trace_estimator_exp (n : ℕ) :
+    (∀ (A : Matrix (Fin n) (Fin n) ℝ), PsdSymMatrix A → A ≠ 0 →
+      ∀ (τ : ℝ), 1 &lt; τ → ∀ (k : ℕ), k ≤ n →
+      ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω)
+        (W : Ω → Matrix (Fin k) (Fin n) ℝ),
+        StandardGaussianTestMatrix P W →
+          (P {ω | averageTraceSample A (W ω) ≥
+                τ * Matrix.trace A} ≤
+              ENNReal.ofReal (Real.exp
+                (-(1 / 2 : ℝ) * (k : ℝ) * intrinsicDimension A *
+                  (Real.sqrt τ - 1) ^ 2)) ∧
+           P {ω | averageTraceSample A (W ω) ≤
+                τ⁻¹ * Matrix.trace A} ≤
+              ENNReal.ofReal (Real.exp
+                (-(1 / 4 : ℝ) * (k : ℝ) * intrinsicDimension A *
+                  (τ⁻¹ - 1) ^ 2)))) ∧
+    (∀ (A : Matrix (Fin n) (Fin n) ℂ), PsdSymMatrix A → A ≠ 0 →
+      ∀ (τ : ℝ), 1 &lt; τ → ∀ (k : ℕ), k ≤ n →
+      ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω)
+        (G : Ω → Matrix (Fin k) (Fin n × Fin 2) ℝ),
+        StandardGaussianTestMatrix P G →
+          (P {ω | averageTraceSample A (complexStandardNormalSamples (G ω)) ≥
+                τ * RCLike.re (Matrix.trace A)} ≤
+              ENNReal.ofReal (Real.exp
+                (-(2 : ℝ) * ((1 / 2 : ℝ) * (k : ℝ) *
+                  intrinsicDimension A * (Real.sqrt τ - 1) ^ 2))) ∧
+           P {ω | averageTraceSample A (complexStandardNormalSamples (G ω)) ≤
+                τ⁻¹ * RCLike.re (Matrix.trace A)} ≤
+              ENNReal.ofReal (Real.exp
+                (-(2 : ℝ) * ((1 / 4 : ℝ) * (k : ℝ) *
+                  intrinsicDimension A * (τ⁻¹ - 1) ^ 2))))) := by
+  sorry
+
+end RNLAPhaseB.TraceEstExp</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Real and complex cases are stated separately. In the complex case both exponents receive an additional factor of two.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--thm-inv-gauss-frob-tail/">Tail of the squared Frobenius norm of a Gaussian pseudoinverse →</a><a href="../hmt2011--prop-inv-gauss-spec-expect/">Expected spectral norm of a rectangular Gaussian pseudoinverse →</a><a href="../mt2020--thm-rand-krylov/">Expected eigenvalue error of randomized Krylov iteration →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--thm-singleview/"><span class="small-caps">Previous statement</span>Expected error of single-view matrix approximation →</a><a href="../larsson-thomee--thm-2-1/"><span class="small-caps">Next statement</span>Maximum principle for a one-dimensional elliptic operator →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

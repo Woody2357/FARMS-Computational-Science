@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second-order approximation of the first interval eigenvalue · FARMS</title><meta name="description" content="The smallest eigenvalue of the one-dimensional difference operator approximates its continuous counterpart to second order.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Second-order approximation of the first interval eigenvalue · FARMS"><meta property="og:description" content="The smallest eigenvalue of the one-dimensional difference operator approximates its continuous counterpart to second order."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Second-order approximation of the first interval eigenvalue</h1><p class="lead">The smallest eigenvalue of the one-dimensional difference operator approximates its continuous counterpart to second order.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 6.6 · printed p. 89</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-6-6.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The smallest eigenvalue of the one-dimensional difference operator approximates its continuous counterpart to second order.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><msub><mi>λ</mi><mrow><mn>1</mn><mo separator="true">,</mo><mi>h</mi></mrow></msub><mo>−</mo><msub><mi>λ</mi><mn>1</mn></msub><mi mathvariant="normal">∣</mi><mo>≤</mo><mi>C</mi><msup><mi>h</mi><mn>2</mn></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">|\lambda_{1,h}-\lambda_1|\le Ch^2.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord">∣</span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">h</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8641em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A uniform mesh with at least two intervals, smooth uniformly positive diffusion, and nonnegative reaction.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 6.6 · printed p. 89</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_6_6 (a c : ℝ → ℝ) (a₀ : ℝ) (ha₀ : 0 &lt; a₀)
+    (ha : ContDiffOn ℝ (⊤ : ℕ∞) a (Set.Icc 0 1))
+    (hc : ContDiffOn ℝ (⊤ : ℕ∞) c (Set.Icc 0 1))
+    (haa₀ : ∀ x ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a x)
+    (hc0 : ∀ x ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c x) :
+    ∃ C : ℝ, ∀ M : ℕ, 2 ≤ M → ∀ Λ₁ lam₁ : ℝ,
+      IsLeast {Λ | IsDiscreteEigenvalue a c M Λ} Λ₁ →
+      IsLeast {lam | ∃ φ, IsContEigenpair a c lam φ} lam₁ →
+      |Λ₁ - lam₁| ≤ C * (1 / (M : ℝ)) ^ 2 := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm66
+
+/-- Classical eigenpair of (6.26): `-(a φ&#x27;)&#x27; + c φ = lam φ` in `Ω = (0,1)`, with
+`φ(0) = φ(1) = 0`. Here `φ ∈ C²(Ω) ∩ C(Ω̄)` and `φ` is not identically zero. -/
+def IsContEigenpair (a c : ℝ → ℝ) (lam : ℝ) (φ : ℝ → ℝ) : Prop :=
+  ContinuousOn φ (Set.Icc 0 1) ∧ ContDiffOn ℝ 2 φ (Set.Ioo 0 1) ∧
+  φ 0 = 0 ∧ φ 1 = 0 ∧ (∃ x ∈ Set.Ioo (0 : ℝ) 1, φ x ≠ 0) ∧
+  ∀ x ∈ Set.Ioo (0 : ℝ) 1,
+    -(deriv (fun y =&gt; a y * deriv φ y) x) + c x * φ x = lam * φ x
+
+/-- The difference operator of (6.27) at the mesh point `x_j = j h`, `h = 1/M`:
+`A_h U_j = -∂̄(a_{j+1/2} ∂U_j) + c_j U_j`, with `∂U_j = (U_{j+1}-U_j)/h`,
+`∂̄V_j = (V_j - V_{j-1})/h`, `a_{j+1/2} = a(x_j + h/2)`, `c_j = c(x_j)`. -/
+def meshOp (a c : ℝ → ℝ) (M : ℕ) (U : ℕ → ℝ) (j : ℕ) : ℝ :=
+  let h : ℝ := 1 / (M : ℝ);
+  let x : ℝ := (j : ℝ) * h;
+  -(a (x + h / 2) * ((U (j + 1) - U j) / h) - a (x - h / 2) * ((U j - U (j - 1)) / h)) / h
+    + c x * U j
+
+/-- `Λ` is an eigenvalue of the finite-dimensional problem (6.27): there is a mesh function
+`U` with `U_0 = U_M = 0`, nonzero at some interior mesh point, satisfying
+`A_h U_j = Λ U_j` for `j = 1, …, M-1` (equivalently `A Ū = Λ Ū` with `Ū ≠ 0`). -/
+def IsDiscreteEigenvalue (a c : ℝ → ℝ) (M : ℕ) (Λ : ℝ) : Prop :=
+  ∃ U : ℕ → ℝ, U 0 = 0 ∧ U M = 0 ∧ (∃ j, 1 ≤ j ∧ j ≤ M - 1 ∧ U j ≠ 0) ∧
+    ∀ j, 1 ≤ j → j ≤ M - 1 → meshOp a c M U j = Λ * U j
+
+/-- Theorem 6.6: if `Λ₁` and `λ₁` are the smallest eigenvalues of (6.27) and (6.26),
+then `|Λ₁ - λ₁| ≤ C h²`, where `h = 1/M` and `C` depends only on the data `a, c`
+(not on `h`). -/
+theorem thm_6_6 (a c : ℝ → ℝ) (a₀ : ℝ) (ha₀ : 0 &lt; a₀)
+    (ha : ContDiffOn ℝ (⊤ : ℕ∞) a (Set.Icc 0 1))
+    (hc : ContDiffOn ℝ (⊤ : ℕ∞) c (Set.Icc 0 1))
+    (haa₀ : ∀ x ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a x)
+    (hc0 : ∀ x ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c x) :
+    ∃ C : ℝ, ∀ M : ℕ, 2 ≤ M → ∀ Λ₁ lam₁ : ℝ,
+      IsLeast {Λ | IsDiscreteEigenvalue a c M Λ} Λ₁ →
+      IsLeast {lam | ∃ φ, IsContEigenpair a c lam φ} lam₁ →
+      |Λ₁ - lam₁| ≤ C * (1 / (M : ℝ)) ^ 2 := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm66
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Both the continuous and discrete quantities are specified as least eigenvalues.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-2-1/">Maximum principle for a one-dimensional elliptic operator →</a><a href="../larsson-thomee--thm-4-1/">Second-order error for an elliptic difference scheme →</a><a href="../larsson-thomee--lem-4-2/">Maximum-norm stability of a one-dimensional difference operator →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-6-5/"><span class="small-caps">Previous statement</span>Min–max characterization of Dirichlet eigenvalues →</a><a href="../larsson-thomee--thm-6-7/"><span class="small-caps">Next statement</span>Finite-element eigenvalue bounds →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

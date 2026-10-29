@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expected error of single-view matrix approximation · FARMS</title><meta name="description" content="Independent Gaussian sketches support a single-view approximation with an expected squared Frobenius-error bound.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Expected error of single-view matrix approximation · FARMS"><meta property="og:description" content="Independent Gaussian sketches support a single-view approximation with an expected squared Frobenius-error bound."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Expected error of single-view matrix approximation</h1><p class="lead">Independent Gaussian sketches support a single-view approximation with an expected squared Frobenius-error bound.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: thm:singleview</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-singleview.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Independent Gaussian sketches support a single-view approximation with an expected squared Frobenius-error bound.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="double-struck">E</mi><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><mi>Q</mi><mi>C</mi><msup><mi>P</mi><mo>∗</mo></msup><msubsup><mi mathvariant="normal">∥</mi><mi>F</mi><mn>2</mn></msubsup><mo>≤</mo><mfrac><mi>s</mi><mrow><mi>s</mi><mo>−</mo><mi mathvariant="normal">ℓ</mi></mrow></mfrac><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mn>0</mn><mo>≤</mo><mi>k</mi><mo>&lt;</mo><mi mathvariant="normal">ℓ</mi></mrow></munder><mrow><mo fence="true">(</mo><mfrac><mrow><mi mathvariant="normal">ℓ</mi><mo>+</mo><mi>k</mi></mrow><mrow><mi mathvariant="normal">ℓ</mi><mo>−</mo><mi>k</mi></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>m</mi><mo separator="true">,</mo><mi>n</mi><mo stretchy="false">)</mo></mrow></munderover><msubsup><mi>σ</mi><mi>j</mi><mn>2</mn></msubsup><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbb E\|A-QCP^*\|_F^2\le\frac{s}{s-\ell}\min_{0\le k&lt;\ell}\left(\frac{\ell+k}{\ell-k}\sum_{j=k+1}^{\min(m,n)}\sigma_j^2\right)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbb">E</span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">QC</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7387em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">F</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:3.6em;vertical-align:-1.55em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">ℓ</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">s</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3479em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span><span class="mrel mtight">≤</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mrel mtight">&lt;</span><span class="mord mtight">ℓ</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8473em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M863,9c0,-2,-2,-5,-6,-9c0,0,-17,0,-17,0c-12.7,0,-19.3,0.3,-20,1
+c-5.3,5.3,-10.3,11,-15,17c-242.7,294.7,-395.3,682,-458,1162c-21.3,163.3,-33.3,349,
+-36,557 l0,84c0.2,6,0,26,0,60c2,159.3,10,310.7,24,454c53.3,528,210,
+949.7,470,1265c4.7,6,9.7,11.7,15,17c0.7,0.7,7,1,19,1c0,0,18,0,18,0c4,-4,6,-7,6,-9
+c0,-2.7,-3.3,-8.7,-10,-18c-135.3,-192.7,-235.5,-414.3,-300.5,-665c-65,-250.7,-102.5,
+-544.7,-112.5,-882c-2,-104,-3,-167,-3,-189
+l0,-92c0,-162.7,5.7,-314,17,-454c20.7,-272,63.7,-513,129,-723c65.3,
+-210,155.3,-396.3,270,-559c6.7,-9.3,10,-15.3,10,-18z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">ℓ</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">ℓ</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.961em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span><span class="mrel mtight">=</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.386em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">m</span><span class="mtight">i</span><span class="mtight">n</span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">m</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">n</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4382em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M76,0c-16.7,0,-25,3,-25,9c0,2,2,6.3,6,13c21.3,28.7,42.3,60.3,
+63,95c96.7,156.7,172.8,332.5,228.5,527.5c55.7,195,92.8,416.5,111.5,664.5
+c11.3,139.3,17,290.7,17,454c0,28,1.7,43,3.3,45l0,9
+c-3,4,-3.3,16.7,-3.3,38c0,162,-5.7,313.7,-17,455c-18.7,248,-55.8,469.3,-111.5,664
+c-55.7,194.7,-131.8,370.3,-228.5,527c-20.7,34.7,-41.7,66.3,-63,95c-2,3.3,-4,7,-6,11
+c0,7.3,5.7,11,17,11c0,0,11,0,11,0c9.3,0,14.3,-0.3,15,-1c5.3,-5.3,10.3,-11,15,-17
+c242.7,-294.7,395.3,-681.7,458,-1161c21.3,-164.7,33.3,-350.7,36,-558
+l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
+-470,-1265c-4.7,-6,-9.7,-11.7,-15,-17c-0.7,-0.7,-6.7,-1,-18,-1z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A is complex, ℓ &gt; 0, s ≥ 2ℓ, and the four Gaussian test matrices are independent. P,Q are obtained by the specified economy QR constructions.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: thm:singleview</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem singleView_expected_frobenius_error
+    {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+    (m n ℓ s : ℕ) (A : Matrix (Fin m) (Fin n) ℂ)
+    (hℓ : 0 &lt; ℓ) (hs : 2 * ℓ ≤ s)
+    (Ups : Ω → Matrix (Fin m) (Fin ℓ) ℂ) (Om : Ω → Matrix (Fin n) (Fin ℓ) ℂ)
+    (Phi : Ω → Matrix (Fin m) (Fin s) ℂ) (Psi : Ω → Matrix (Fin n) (Fin s) ℂ)
+    (hG : IndependentStandardComplexGaussianTestMatrices μ Ups Om Phi Psi)
+    (qrQ : Matrix (Fin m) (Fin ℓ) ℂ → Matrix (Fin m) (Fin (min m ℓ)) ℂ)
+    (hqrQ : ∀ Y, IsEconQR Y (qrQ Y))
+    (qrP : Matrix (Fin n) (Fin ℓ) ℂ → Matrix (Fin n) (Fin (min n ℓ)) ℂ)
+    (hqrP : ∀ X, IsEconQR X (qrP X)) :
+    ∫⁻ ω, ENNReal.ofReal (frobSq (A -
+        singleViewQ qrQ A (Om ω) *
+          singleViewC A (Phi ω) (Psi ω) (singleViewP qrP A (Ups ω)) (singleViewQ qrQ A (Om ω)) *
+          (singleViewP qrP A (Ups ω))ᴴ)) ∂μ
+      ≤ ENNReal.ofReal ((s : ℝ) / ((s : ℝ) - (ℓ : ℝ)) *
+        ⨅ k : Fin ℓ, (((ℓ : ℝ) + ((k : ℕ) : ℝ)) / ((ℓ : ℝ) - ((k : ℕ) : ℝ)) *
+          ∑ j ∈ Finset.Icc ((k : ℕ) + 1) (min m n), singularValue A j ^ 2)) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020SingleView
+
+/-- Squared Frobenius norm of a complex matrix: the sum of the squared moduli of its entries. -/
+noncomputable def frobSq {a b : ℕ} (M : Matrix (Fin a) (Fin b) ℂ) : ℝ :=
+  ∑ i, ∑ j, ‖M i j‖ ^ 2
+
+/-- The `j`-th largest value (1-based) of a finite real family, counted with multiplicity.
+It is zero-padded: it equals `0` for `j` larger than the family size. -/
+noncomputable def kthLargest {d : ℕ} (f : Fin d → ℝ) (j : ℕ) : ℝ := by
+  classical
+  exact sSup {x : ℝ | j ≤ (Finset.univ.filter (fun i =&gt; x ≤ f i)).card}
+
+/-- `σ_j`: the `j`-th largest singular value of `A`, 1-based and zero-padded. It is computed
+from `A` as square roots of the eigenvalues of `Aᴴ A`. -/
+noncomputable def singularValue {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℂ) (j : ℕ) : ℝ :=
+  kthLargest (fun i =&gt; Real.sqrt ((Matrix.isHermitian_conjTranspose_mul_self A).eigenvalues i)) j
+
+/-- The four Moore-Penrose conditions characterizing `X = M^†`. -/
+def IsMoorePenroseInverse {a b : ℕ} (M : Matrix (Fin a) (Fin b) ℂ)
+    (X : Matrix (Fin b) (Fin a) ℂ) : Prop :=
+  M * X * M = M ∧ X * M * X = X ∧ (M * X)ᴴ = M * X ∧ (X * M)ᴴ = X * M
+
+/-- The Moore-Penrose pseudoinverse `M^†`. It exists and is unique, and is selected by choice. -/
+noncomputable def pinv {a b : ℕ} (M : Matrix (Fin a) (Fin b) ℂ) : Matrix (Fin b) (Fin a) ℂ := by
+  classical
+  exact if h : ∃ X, IsMoorePenroseInverse M X then Classical.choose h else 0
+
+/-- `[Q,~] = qr_econ(Y)`: `Q` has `min(a,b)` orthonormal columns. Also `Y = Q R` for some
+upper-triangular `R` of size `min(a,b) × b`, as in economy-size QR. -/
+def IsEconQR {a b : ℕ} (Y : Matrix (Fin a) (Fin b) ℂ)
+    (Q : Matrix (Fin a) (Fin (min a b)) ℂ) : Prop :=
+  Qᴴ * Q = 1 ∧ ∃ R : Matrix (Fin (min a b)) (Fin b) ℂ,
+    (∀ (i : Fin (min a b)) (j : Fin b), (j : ℕ) &lt; (i : ℕ) → R i j = 0) ∧ Y = Q * R
+
+/-- Coordinates of the four test matrices: an entry index and a flag (false: real part,
+true: imaginary part). -/
+abbrev TestCoord (m n ℓ s : ℕ) :=
+  ((Fin m × Fin ℓ) ⊕ (Fin n × Fin ℓ) ⊕ (Fin m × Fin s) ⊕ (Fin n × Fin s)) × Bool
+
+/-- Real and imaginary parts of all entries of `Υ, Ω, Φ, Ψ` as real random variables. -/
+def testEntries {Ω : Type*} {m n ℓ s : ℕ}
+    (Ups : Ω → Matrix (Fin m) (Fin ℓ) ℂ) (Om : Ω → Matrix (Fin n) (Fin ℓ) ℂ)
+    (Phi : Ω → Matrix (Fin m) (Fin s) ℂ) (Psi : Ω → Matrix (Fin n) (Fin s) ℂ)
+    (t : TestCoord m n ℓ s) (ω : Ω) : ℝ :=
+  let z : ℂ := match t.1 with
+    | Sum.inl p =&gt; Ups ω p.1 p.2
+    | Sum.inr (Sum.inl p) =&gt; Om ω p.1 p.2
+    | Sum.inr (Sum.inr (Sum.inl p)) =&gt; Phi ω p.1 p.2
+    | Sum.inr (Sum.inr (Sum.inr p)) =&gt; Psi ω p.1 p.2
+  if t.2 then z.im else z.re
+
+/-- The test matrices `Υ, Ω, Φ, Ψ` are drawn from the standard normal distribution over ℂ.
+All entries are independent standard circular complex Gaussians. Real and imaginary parts
+are independent `N(0, 1/2)`, so each entry has variance one. -/
+structure IndependentStandardComplexGaussianTestMatrices {Ω : Type*} [MeasurableSpace Ω]
+    {m n ℓ s : ℕ} (μ : Measure Ω)
+    (Ups : Ω → Matrix (Fin m) (Fin ℓ) ℂ) (Om : Ω → Matrix (Fin n) (Fin ℓ) ℂ)
+    (Phi : Ω → Matrix (Fin m) (Fin s) ℂ) (Psi : Ω → Matrix (Fin n) (Fin s) ℂ) : Prop where
+  isProbabilityMeasure : IsProbabilityMeasure μ
+  coord_hasLaw : ∀ t, ProbabilityTheory.HasLaw (testEntries Ups Om Phi Psi t)
+    (ProbabilityTheory.gaussianReal 0 (1 / 2 : NNReal)) μ
+  coords_iIndep : ProbabilityTheory.iIndepFun (testEntries Ups Om Phi Psi) μ
+
+/-- Line 4: `[P,~] = qr_econ(X)` with `X = Aᴴ Υ`. -/
+noncomputable def singleViewP {m n ℓ : ℕ}
+    (qrP : Matrix (Fin n) (Fin ℓ) ℂ → Matrix (Fin n) (Fin (min n ℓ)) ℂ)
+    (A : Matrix (Fin m) (Fin n) ℂ) (Ups : Matrix (Fin m) (Fin ℓ) ℂ) :
+    Matrix (Fin n) (Fin (min n ℓ)) ℂ :=
+  qrP (Aᴴ * Ups)
+
+/-- Line 4: `[Q,~] = qr_econ(Y)` with `Y = A Ω`. -/
+noncomputable def singleViewQ {m n ℓ : ℕ}
+    (qrQ : Matrix (Fin m) (Fin ℓ) ℂ → Matrix (Fin m) (Fin (min m ℓ)) ℂ)
+    (A : Matrix (Fin m) (Fin n) ℂ) (Om : Matrix (Fin n) (Fin ℓ) ℂ) :
+    Matrix (Fin m) (Fin (min m ℓ)) ℂ :=
+  qrQ (A * Om)
+
+/-- Line 5: `C = (Φᴴ Q)^† Z (Pᴴ Ψ)^†` with `Z = Φᴴ A Ψ`. -/
+noncomputable def singleViewC {m n ℓ s : ℕ}
+    (A : Matrix (Fin m) (Fin n) ℂ) (Phi : Matrix (Fin m) (Fin s) ℂ)
+    (Psi : Matrix (Fin n) (Fin s) ℂ)
+    (P : Matrix (Fin n) (Fin (min n ℓ)) ℂ) (Q : Matrix (Fin m) (Fin (min m ℓ)) ℂ) :
+    Matrix (Fin (min m ℓ)) (Fin (min n ℓ)) ℂ :=
+  pinv (Phiᴴ * Q) * (Phiᴴ * A * Psi) * pinv (Pᴴ * Psi)
+
+/-- mt2020 thm:singleview (complex field). Algorithm alg:SingleViewSVD is run on
+`A ∈ ℂ^{m×n}` with sampling sizes `ℓ, s`, where `s ≥ 2ℓ`. The test matrices `Υ, Ω, Φ, Ψ` are
+independent standard normal complex matrices. `qr_econ` is any economy-QR routine, a fixed
+function of its argument. Then
+`E ‖A - Q C Pᴴ‖_F^2 ≤ s/(s-ℓ) · min_{k&lt;ℓ} (ℓ+k)/(ℓ-k) ∑_{j=k+1}^{min(m,n)} σ_j^2`.
+The expectation is a lower Lebesgue integral. The hypothesis `0 &lt; ℓ` is the domain on which
+`min_{k&lt;ℓ}` is defined. The informal remark about the real field is not formalized. -/
+theorem singleView_expected_frobenius_error
+    {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+    (m n ℓ s : ℕ) (A : Matrix (Fin m) (Fin n) ℂ)
+    (hℓ : 0 &lt; ℓ) (hs : 2 * ℓ ≤ s)
+    (Ups : Ω → Matrix (Fin m) (Fin ℓ) ℂ) (Om : Ω → Matrix (Fin n) (Fin ℓ) ℂ)
+    (Phi : Ω → Matrix (Fin m) (Fin s) ℂ) (Psi : Ω → Matrix (Fin n) (Fin s) ℂ)
+    (hG : IndependentStandardComplexGaussianTestMatrices μ Ups Om Phi Psi)
+    (qrQ : Matrix (Fin m) (Fin ℓ) ℂ → Matrix (Fin m) (Fin (min m ℓ)) ℂ)
+    (hqrQ : ∀ Y, IsEconQR Y (qrQ Y))
+    (qrP : Matrix (Fin n) (Fin ℓ) ℂ → Matrix (Fin n) (Fin (min n ℓ)) ℂ)
+    (hqrP : ∀ X, IsEconQR X (qrP X)) :
+    ∫⁻ ω, ENNReal.ofReal (frobSq (A -
+        singleViewQ qrQ A (Om ω) *
+          singleViewC A (Phi ω) (Psi ω) (singleViewP qrP A (Ups ω)) (singleViewQ qrQ A (Om ω)) *
+          (singleViewP qrP A (Ups ω))ᴴ)) ∂μ
+      ≤ ENNReal.ofReal ((s : ℝ) / ((s : ℝ) - (ℓ : ℝ)) *
+        ⨅ k : Fin ℓ, (((ℓ : ℝ) + ((k : ℕ) : ℝ)) / ((ℓ : ℝ) - ((k : ℕ) : ℝ)) *
+          ∑ j ∈ Finset.Icc ((k : ℕ) + 1) (min m n), singularValue A j ^ 2)) := by
+  sorry
+
+end RNLAPhaseB.MT2020SingleView
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The expectation is a nonnegative integral. The finite minimum is represented over k in Fin ℓ; the page states the complex-field result saved in Lean.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a><a href="../mt2020--thm-rand-krylov/">Expected eigenvalue error of randomized Krylov iteration →</a><a href="../mt2020--thm-rand-nys/">Expected spectral error of randomized Nyström approximation →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--thm-rsv-gauss/"><span class="small-caps">Previous statement</span>Restricted singular values of Gaussian matrices →</a><a href="../mt2020--thm-trace-est-exp/"><span class="small-caps">Next statement</span>Exponential bounds for Gaussian trace estimation →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

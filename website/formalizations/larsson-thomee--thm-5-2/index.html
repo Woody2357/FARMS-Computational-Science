@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second-order L2 error for interval finite elements · FARMS</title><meta name="description" content="The piecewise-linear Galerkin solution has second-order error in the square-integrable norm.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Second-order L2 error for interval finite elements · FARMS"><meta property="og:description" content="The piecewise-linear Galerkin solution has second-order error in the square-integrable norm."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Second-order L2 error for interval finite elements</h1><p class="lead">The piecewise-linear Galerkin solution has second-order error in the square-integrable norm.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 5.2 · printed p. 55</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-5-2.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The piecewise-linear Galerkin solution has second-order error in the square-integrable norm.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mi>h</mi></msub><mo>−</mo><mi>u</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup></msub><mo>≤</mo><mi>C</mi><msup><mi>h</mi><mn>2</mn></msup><mi mathvariant="normal">∥</mi><mi>u</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u_h-u\|_{L^2}\le Ch^2\|u\|_{H^2}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">∥</span><span class="mord mathnormal">u</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>An interval partition, smooth positive diffusion and nonnegative reaction, and a weak solution in the second-order Sobolev space.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 5.2 · printed p. 55</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_5_2 (a c : ℝ → ℝ)
+    (ha : ∀ n : ℕ, ContDiffOn ℝ n a (Set.Icc (0 : ℝ) 1))
+    (hc : ∀ n : ℕ, ContDiffOn ℝ n c (Set.Icc (0 : ℝ) 1))
+    (ha0 : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ t ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a t)
+    (hc0 : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c t) :
+    ∃ C : ℝ, ∀ (P : Partition) (f u uh u&#x27; u&#x27;&#x27; : Euclidean 1 → ℝ),
+      InL2 Ω f →
+      IsVariationalSolution a c f u →
+      IsGalerkinSolution P a c f uh →
+      HasWeakPartial Ω u (0 : Fin 1) u&#x27; → InL2 Ω u&#x27; →
+      HasWeakPartial Ω u&#x27; (0 : Fin 1) u&#x27;&#x27; → InL2 Ω u&#x27;&#x27; →
+      (eLpNorm (fun x =&gt; uh x - u x) 2 (domainMeasure Ω)).toReal ≤
+        C * meshSize P ^ 2 * h2Norm u u&#x27; u&#x27;&#x27; := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm52
+
+/-- The coordinate of a point of the one-dimensional Euclidean space. -/
+def coord (x : Euclidean 1) : ℝ := (EuclideanSpace.proj (0 : Fin 1) : Euclidean 1 →L[ℝ] ℝ) x
+
+/-- The point of `Euclidean 1` with coordinate `t`. -/
+def pt (t : ℝ) : Euclidean 1 := EuclideanSpace.single (0 : Fin 1) t
+
+/-- `Ω = (0,1)`, realized in `Euclidean 1`. -/
+def Ω : Set (Euclidean 1) := {x | 0 &lt; coord x ∧ coord x &lt; 1}
+
+/-- `Ω̄ = [0,1]`. -/
+def Ωbar : Set (Euclidean 1) := {x | 0 ≤ coord x ∧ coord x ≤ 1}
+
+/-- A partition `0 = x_0 &lt; x_1 &lt; ⋯ &lt; x_M = 1` of `Ω`. -/
+structure Partition where
+  M : ℕ
+  x : Fin (M + 1) → ℝ
+  strictMono : StrictMono x
+  first : x 0 = 0
+  last : x (Fin.last M) = 1
+
+/-- `h = max_j h_j`, `h_j = x_j - x_{j-1}`, `j = 1,…,M`. -/
+def meshSize (P : Partition) : ℝ :=
+  ⨆ j : Fin P.M, (P.x j.succ - P.x j.castSucc)
+
+/-- `v ∈ S_h`: `v ∈ C(Ω̄)`, `v` linear on each `K_j = [x_{j-1}, x_j]`, `v(0) = v(1) = 0`. -/
+def InSh (P : Partition) (v : Euclidean 1 → ℝ) : Prop :=
+  ContinuousOn v Ωbar ∧
+  (∀ j : Fin P.M, ∃ α β : ℝ, ∀ y : Euclidean 1,
+      P.x j.castSucc ≤ coord y → coord y ≤ P.x j.succ → v y = α * coord y + β) ∧
+  v (pt 0) = 0 ∧ v (pt 1) = 0
+
+/-- `a(v,w) = ∫_Ω (a v&#x27; w&#x27; + c v w) dx`, with `v&#x27;`, `w&#x27;` the (weak) derivatives. -/
+def bilinForm (a c : ℝ → ℝ) (v v&#x27; w w&#x27; : Euclidean 1 → ℝ) : ℝ :=
+  ∫ x in Ω, (a (coord x) * v&#x27; x * w&#x27; x + c (coord x) * v x * w x)
+
+/-- `(f, v) = ∫_Ω f v dx`. -/
+def l2Pair (f v : Euclidean 1 → ℝ) : ℝ := ∫ x in Ω, f x * v x
+
+/-- `u ∈ H_0^1` solves (5.2): `a(u, φ) = (f, φ)` for all `φ ∈ H_0^1`. -/
+def IsVariationalSolution (a c f u : Euclidean 1 → ℝ) : Prop := False
+
+end PDETextbook.LarssonThomee.Thm52
+
+namespace PDETextbook.LarssonThomee.Thm52&#x27;
+
+open PDETextbook.LarssonThomee.Thm52
+
+/-- `u ∈ H_0^1` solves (5.2): `a(u, φ) = (f, φ)` for all `φ ∈ H_0^1`.
+Weak derivatives are a.e. unique, so the choice of representative `u&#x27;`, `φ&#x27;` is immaterial. -/
+def IsVariationalSolution (a c : ℝ → ℝ) (f u : Euclidean 1 → ℝ) : Prop :=
+  InH10Closure Ω u ∧
+  ∃ u&#x27; : Euclidean 1 → ℝ, HasWeakPartial Ω u (0 : Fin 1) u&#x27; ∧ InL2 Ω u&#x27; ∧
+    ∀ φ φ&#x27; : Euclidean 1 → ℝ, InH10Closure Ω φ → HasWeakPartial Ω φ (0 : Fin 1) φ&#x27; →
+      bilinForm a c u u&#x27; φ φ&#x27; = l2Pair f φ
+
+/-- `u_h ∈ S_h` solves (5.3): `a(u_h, χ) = (f, χ)` for all `χ ∈ S_h`. -/
+def IsGalerkinSolution (P : Partition) (a c : ℝ → ℝ) (f uh : Euclidean 1 → ℝ) : Prop :=
+  InSh P uh ∧
+  ∃ uh&#x27; : Euclidean 1 → ℝ, HasWeakPartial Ω uh (0 : Fin 1) uh&#x27; ∧
+    ∀ χ χ&#x27; : Euclidean 1 → ℝ, InSh P χ → HasWeakPartial Ω χ (0 : Fin 1) χ&#x27; →
+      bilinForm a c uh uh&#x27; χ χ&#x27; = l2Pair f χ
+
+/-- `‖v‖_2 = (‖v‖² + ‖v&#x27;‖² + ‖v&#x27;&#x27;‖²)^{1/2}` on `Ω`, given weak derivatives `v&#x27;`, `v&#x27;&#x27;`. -/
+def h2Norm (v v&#x27; v&#x27;&#x27; : Euclidean 1 → ℝ) : ℝ :=
+  Real.sqrt ((eLpNorm v 2 (domainMeasure Ω)).toReal ^ 2 +
+    (eLpNorm v&#x27; 2 (domainMeasure Ω)).toReal ^ 2 +
+    (eLpNorm v&#x27;&#x27; 2 (domainMeasure Ω)).toReal ^ 2)
+
+/-- Theorem 5.2 (Larsson–Thomée): for `-(a u&#x27;)&#x27; + c u = f` on `(0,1)`, `u(0)=u(1)=0`,
+with `a, c` smooth on `[0,1]`, `a ≥ a₀ &gt; 0`, `c ≥ 0`, `f ∈ L₂`, the piecewise linear
+finite element solution satisfies `‖u_h - u‖ ≤ C h² ‖u‖₂`, with `C` independent of the
+partition, `f` and `u`. -/
+theorem thm_5_2 (a c : ℝ → ℝ)
+    (ha : ∀ n : ℕ, ContDiffOn ℝ n a (Set.Icc (0 : ℝ) 1))
+    (hc : ∀ n : ℕ, ContDiffOn ℝ n c (Set.Icc (0 : ℝ) 1))
+    (ha0 : ∃ a₀ : ℝ, 0 &lt; a₀ ∧ ∀ t ∈ Set.Icc (0 : ℝ) 1, a₀ ≤ a t)
+    (hc0 : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 ≤ c t) :
+    ∃ C : ℝ, ∀ (P : Partition) (f u uh u&#x27; u&#x27;&#x27; : Euclidean 1 → ℝ),
+      InL2 Ω f →
+      IsVariationalSolution a c f u →
+      IsGalerkinSolution P a c f uh →
+      HasWeakPartial Ω u (0 : Fin 1) u&#x27; → InL2 Ω u&#x27; →
+      HasWeakPartial Ω u&#x27; (0 : Fin 1) u&#x27;&#x27; → InL2 Ω u&#x27;&#x27; →
+      (eLpNorm (fun x =&gt; uh x - u x) 2 (domainMeasure Ω)).toReal ≤
+        C * meshSize P ^ 2 * h2Norm u u&#x27; u&#x27;&#x27; := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm52&#x27;
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The complete file makes the weak derivatives and the norms used in the error estimate explicit.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-10-1/">L2 error of semidiscrete heat finite elements →</a><a href="../larsson-thomee--thm-5-1/">Energy approximation by linear elements on an interval →</a><a href="../larsson-thomee--thm-5-4/">Second-order L2 error on convex polygonal domains →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-5-1/"><span class="small-caps">Previous statement</span>Energy approximation by linear elements on an interval →</a><a href="../larsson-thomee--thm-5-3/"><span class="small-caps">Next statement</span>Energy error for triangular finite elements →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

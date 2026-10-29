@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eigenfunction solution of the Dirichlet wave equation · FARMS</title><meta name="description" content="The wave eigenfunction series converges and solves the Dirichlet initial-boundary problem.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Eigenfunction solution of the Dirichlet wave equation · FARMS"><meta property="og:description" content="The wave eigenfunction series converges and solves the Dirichlet initial-boundary problem."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Eigenfunction solution of the Dirichlet wave equation</h1><p class="lead">The wave eigenfunction series converges and solves the Dirichlet initial-boundary problem.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 11.1 · printed p. 167</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-11-1.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The wave eigenfunction series converges and solves the Dirichlet initial-boundary problem.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mi>j</mi></munder><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mo stretchy="false">(</mo><mi>v</mi><mo separator="true">,</mo><msub><mi>φ</mi><mi>j</mi></msub><mo stretchy="false">)</mo><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><msqrt><msub><mi>λ</mi><mi>j</mi></msub></msqrt><mi>t</mi><mo stretchy="false">)</mo><mo>+</mo><mfrac><mrow><mo stretchy="false">(</mo><mi>w</mi><mo separator="true">,</mo><msub><mi>φ</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow><msqrt><msub><mi>λ</mi><mi>j</mi></msub></msqrt></mfrac><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><msqrt><msub><mi>λ</mi><mi>j</mi></msub></msqrt><mi>t</mi><mo stretchy="false">)</mo><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><msub><mi>φ</mi><mi>j</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">u(t)=\sum_j\Bigl((v,\varphi_j)\cos(\sqrt{\lambda_j}t)+\frac{(w,\varphi_j)}{\sqrt{\lambda_j}}\sin(\sqrt{\lambda_j}t)\Bigr)\varphi_j.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.5638em;vertical-align:-1.4138em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4138em;"><span></span></span></span></span></span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">φ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span><span class="mopen">(</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.898em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.302em;"><span></span></span></span></span></span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.557em;vertical-align:-1.13em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.2208em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8892em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.8492em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3508em;"><span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">φ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.13em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mopen">(</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.898em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.302em;"><span></span></span></span></span></span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mclose"><span class="delimsizing size2">)</span></span><span class="mord"><span class="mord mathnormal">φ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A bounded connected domain with a Dirichlet eigenbasis, initial displacement in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>H</mi><mn>2</mn></msup><mo>∩</mo><msubsup><mi>H</mi><mn>0</mn><mn>1</mn></msubsup></mrow><annotation encoding="application/x-tex">H^2\cap H_0^1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∩</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0622em;vertical-align:-0.2481em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-2.4519em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2481em;"><span></span></span></span></span></span></span></span></span></span>, and initial velocity in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mn>0</mn><mn>1</mn></msubsup></mrow><annotation encoding="application/x-tex">H_0^1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0622em;vertical-align:-0.2481em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-2.4519em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2481em;"><span></span></span></span></span></span></span></span></span></span>.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 11.1 · printed p. 167</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_11_1 {d : ℕ} (Ω : Set (Euclidean d))
+    (hΩopen : IsOpen Ω) (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (φ : ℕ → Euclidean d → ℝ) (lam : ℕ → ℝ) (b : HilbertBasis ℕ ℝ (L2 ℝ Ω))
+    (hb : IsDirichletEigenbasis Ω φ lam b)
+    (v w : Euclidean d → ℝ)
+    (hv2 : InH2 Ω v) (hv0 : InH10Closure Ω v) (hw0 : InH10Closure Ω w) :
+    (∀ t : ℝ, 0 ≤ t → Summable (seriesTerm Ω φ lam b v w t)) ∧
+    IsSolution_11_5 Ω v w (fun t =&gt; ∑&#x27; j, seriesTerm Ω φ lam b v w t j) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm11_1
+
+open PDETextbook
+
+/-- The Dirichlet eigensystem of `-Δ` recalled in (8.11), in its weak form
+`a(φ_j, ψ) = λ_j (φ_j, ψ)` for all `ψ ∈ H¹₀`, with `φ_j ∈ H¹₀`. The `φ_j` are
+representatives of an orthonormal basis `b` of `L₂(Ω)`. The recalled properties of the
+eigenvalues are `0 &lt; λ₁ &lt; λ₂ ≤ ⋯` and `λ_j → ∞`. Index `j` here is `j+1` in the book. -/
+def IsDirichletEigenbasis {d : ℕ} (Ω : Set (Euclidean d))
+    (φ : ℕ → Euclidean d → ℝ) (lam : ℕ → ℝ) (b : HilbertBasis ℕ ℝ (L2 ℝ Ω)) : Prop :=
+  (∀ j, ((b j : L2 ℝ Ω) : Euclidean d → ℝ) =ᵐ[domainMeasure Ω] φ j) ∧
+  (∀ j, InH10Closure Ω (φ j)) ∧
+  (∀ j, ∃ Gφ : Fin d → Euclidean d → ℝ, HasH1Gradient Ω (φ j) Gφ ∧
+     ∀ (ψ : Euclidean d → ℝ) (Gψ : Fin d → Euclidean d → ℝ),
+       InH10Closure Ω ψ → HasH1Gradient Ω ψ Gψ →
+       (∫ x in Ω, ∑ i, Gφ i x * Gψ i x) = lam j * ∫ x in Ω, φ j x * ψ x) ∧
+  (0 &lt; lam 0) ∧ (lam 0 &lt; lam 1) ∧ Monotone lam ∧
+  Filter.Tendsto lam Filter.atTop Filter.atTop
+
+/-- Fourier coefficient `\hat f_j = (f, φ_j)`. -/
+def coeff {d : ℕ} (Ω : Set (Euclidean d)) (φ : ℕ → Euclidean d → ℝ)
+    (f : Euclidean d → ℝ) (j : ℕ) : ℝ :=
+  ∫ x in Ω, f x * φ j x
+
+/-- The `j`-th term of the series (11.6) at time `t`, as an element of `L₂(Ω)`:
+`(v̂_j cos(√λ_j t) + ŵ_j λ_j^{-1/2} sin(√λ_j t)) φ_j`. -/
+def seriesTerm {d : ℕ} (Ω : Set (Euclidean d)) (φ : ℕ → Euclidean d → ℝ)
+    (lam : ℕ → ℝ) (b : HilbertBasis ℕ ℝ (L2 ℝ Ω)) (v w : Euclidean d → ℝ)
+    (t : ℝ) (j : ℕ) : L2 ℝ Ω :=
+  (coeff Ω φ v j * Real.cos (Real.sqrt (lam j) * t) +
+    coeff Ω φ w j * (Real.sqrt (lam j))⁻¹ * Real.sin (Real.sqrt (lam j) * t)) • b j
+
+/-- `f = Δu` in the weak sense: `u ∈ H¹` with gradient `G`, each `G i` has weak
+partial `H i` in direction `i`, and `f = Σ_i H i` a.e. on `Ω`. -/
+def HasWeakLaplacian {d : ℕ} (Ω : Set (Euclidean d)) (u f : Euclidean d → ℝ) : Prop :=
+  ∃ G H : Fin d → Euclidean d → ℝ,
+    HasH1Gradient Ω u G ∧ (∀ i, HasWeakPartial Ω (G i) i (H i)) ∧
+    f =ᵐ[domainMeasure Ω] fun x =&gt; ∑ i, H i x
+
+/-- Solution of (11.5) in the `L₂`-valued sense. `U` is twice differentiable in time
+as an `L₂`-valued map on `[0,∞)`. For `t &gt; 0`, `U(t) ∈ H¹₀` (the boundary condition
+`u = 0` on `Γ`) and `u_tt = Δu` with a weak Laplacian, i.e. `u_tt - Δu = 0`.
+The initial conditions are `U(0) = v` and `U_t(0) = w`. No `H²` regularity of `U(t)`
+is required, because (11.5) does not demand it. -/
+def IsSolution_11_5 {d : ℕ} (Ω : Set (Euclidean d)) (v w : Euclidean d → ℝ)
+    (U : ℝ → L2 ℝ Ω) : Prop :=
+  ∃ U&#x27; U&#x27;&#x27; : ℝ → L2 ℝ Ω,
+    (∀ t, 0 ≤ t → HasDerivWithinAt U (U&#x27; t) (Set.Ici 0) t ∧
+      HasDerivWithinAt U&#x27; (U&#x27;&#x27; t) (Set.Ici 0) t) ∧
+    (∀ t, 0 &lt; t →
+      InH10Closure Ω ((U t : L2 ℝ Ω) : Euclidean d → ℝ) ∧
+      HasWeakLaplacian Ω ((U t : L2 ℝ Ω) : Euclidean d → ℝ)
+        ((U&#x27;&#x27; t : L2 ℝ Ω) : Euclidean d → ℝ)) ∧
+    (((U 0 : L2 ℝ Ω) : Euclidean d → ℝ) =ᵐ[domainMeasure Ω] v) ∧
+    (((U&#x27; 0 : L2 ℝ Ω) : Euclidean d → ℝ) =ᵐ[domainMeasure Ω] w)
+
+/-- Theorem 11.1 (Larsson–Thomée). Let `Ω` be a bounded domain in `ℝ^d`.
+Let `{φ_j, λ_j}` be the Dirichlet eigensystem of `-Δ`.
+If `v ∈ H² ∩ H¹₀` and `w ∈ H¹₀`, then the series (11.6) converges in `L₂` for every
+`t ≥ 0` and its sum is a solution of (11.5). -/
+theorem thm_11_1 {d : ℕ} (Ω : Set (Euclidean d))
+    (hΩopen : IsOpen Ω) (hΩconn : IsConnected Ω) (hΩbdd : Bornology.IsBounded Ω)
+    (φ : ℕ → Euclidean d → ℝ) (lam : ℕ → ℝ) (b : HilbertBasis ℕ ℝ (L2 ℝ Ω))
+    (hb : IsDirichletEigenbasis Ω φ lam b)
+    (v w : Euclidean d → ℝ)
+    (hv2 : InH2 Ω v) (hv0 : InH10Closure Ω v) (hw0 : InH10Closure Ω w) :
+    (∀ t : ℝ, 0 ≤ t → Summable (seriesTerm Ω φ lam b v w t)) ∧
+    IsSolution_11_5 Ω v w (fun t =&gt; ∑&#x27; j, seriesTerm Ω φ lam b v w t j) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm11_1
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>Summability at each nonnegative time and satisfaction of the wave problem are explicit, separate conclusions.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-8-3/">Dirichlet heat expansion and smoothing →</a><a href="../larsson-thomee--thm-11-2/">Energy conservation for the Dirichlet wave equation →</a><a href="../larsson-thomee--thm-8-1/">Heat-kernel solution for bounded continuous data →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-10-6/"><span class="small-caps">Previous statement</span>Crank–Nicolson finite-element heat error →</a><a href="../larsson-thomee--thm-11-2/"><span class="small-caps">Next statement</span>Energy conservation for the Dirichlet wave equation →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

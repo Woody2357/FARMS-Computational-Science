@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residual-based a posteriori control of L2 error · FARMS</title><meta name="description" content="Element residuals and jumps in normal flux give an a posteriori bound for the finite-element error.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Residual-based a posteriori control of L2 error · FARMS"><meta property="og:description" content="Element residuals and jumps in normal flux give an a posteriori bound for the finite-element error."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Residual-based a posteriori control of L2 error</h1><p class="lead">Element residuals and jumps in normal flux give an a posteriori bound for the finite-element error.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 5.6 · printed p. 66</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-5-6.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Element residuals and jumps in normal flux give an a posteriori bound for the finite-element error.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mi>h</mi></msub><mo>−</mo><mi>u</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>L</mi><mn>2</mn></msup></msub><mo>≤</mo><mi>C</mi><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><munder><mo>∑</mo><mi>K</mi></munder><msubsup><mi>R</mi><mi>K</mi><mn>2</mn></msubsup><msup><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup><mo separator="true">,</mo><mspace width="1em"/><msub><mi>R</mi><mi>K</mi></msub><mo>=</mo><msubsup><mi>h</mi><mi>K</mi><mn>2</mn></msubsup><mi mathvariant="normal">∥</mi><mi>A</mi><msub><mi>u</mi><mi>h</mi></msub><mo>−</mo><mi>f</mi><msub><mi mathvariant="normal">∥</mi><mi>K</mi></msub><mo>+</mo><msubsup><mi>h</mi><mi>K</mi><mrow><mn>3</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msubsup><mi mathvariant="normal">∥</mi><mi>a</mi><mo stretchy="false">[</mo><msub><mi mathvariant="normal">∂</mi><mi>n</mi></msub><msub><mi>u</mi><mi>h</mi></msub><mo stretchy="false">]</mo><msub><mi mathvariant="normal">∥</mi><mrow><mi mathvariant="normal">∂</mi><mi>K</mi><mo>∖</mo><mi mathvariant="normal">∂</mi><mi mathvariant="normal">Ω</mi></mrow></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u_h-u\|_{L^2}\le C\Bigl(\sum_KR_K^2\Bigr)^{1/2},\quad R_K=h_K^2\|Au_h-f\|_K+h_K^{3/2}\|a[\partial_nu_h]\|_{\partial K\setminus\partial\Omega}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.7222em;vertical-align:-1.2943em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8557em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2943em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose"><span class="delimsizing size2">)</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.4279em;"><span style="top:-3.6029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/2</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.4em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.0448em;"><span style="top:-2.4065em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span></span></span><span style="top:-3.2198em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3/2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2935em;"><span></span></span></span></span></span></span><span class="mord">∥</span><span class="mord mathnormal">a</span><span class="mopen">[</span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0556em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">]</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight" style="margin-right:0.0556em;">∂</span><span class="mord mathnormal mtight" style="margin-right:0.0715em;">K</span><span class="mbin mtight">∖</span><span class="mord mtight" style="margin-right:0.0556em;">∂</span><span class="mord mtight">Ω</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A convex polygonal domain, the stated regularity assumptions, and a regular triangular mesh.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 5.6 · printed p. 66</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_5_6 (Ω : Set E2) (hΩ : ConvexPolygonalDomain Ω)
+    (a : E2 → ℝ) (ha : ContDiffOn ℝ (⊤ : ℕ∞) a (closure Ω))
+    (ha0 : ∃ a0 : ℝ, 0 &lt; a0 ∧ ∀ x ∈ closure Ω, a0 ≤ a x) :
+    ∀ θ0 : ℝ, 0 &lt; θ0 → ∃ C : ℝ,
+      ∀ T : Finset (Affine.Simplex ℝ E2 2), IsTriangulation Ω T →
+      (∃ h : ℝ, IsMeshsize T h ∧ 0 &lt; h ∧ h &lt; 1) →
+      (∀ K ∈ T, MinAngleGE K θ0) →
+      ∀ f : E2 → ℝ, InL2 Ω f →
+      ∀ u uh : E2 → ℝ, IsWeakSolution Ω a f u → IsFESolution Ω T a f uh →
+      ∀ L : Affine.Simplex ℝ E2 2 → (E2 →ᵃ[ℝ] ℝ),
+        (∀ K ∈ T, Set.EqOn uh (fun x =&gt; L K x) (tri K)) →
+        (eLpNorm (fun x =&gt; uh x - u x) 2 (domainMeasure Ω)).toReal ≤
+          C * Real.sqrt (∑ K ∈ T, (RK Ω T a f L K) ^ 2) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm56
+
+open PDETextbook
+open Classical
+
+abbrev E2 := Euclidean 2
+
+/-- Closed triangle K: convex hull of the vertices of a nondegenerate 2-simplex. -/
+def tri (K : Affine.Simplex ℝ E2 2) : Set E2 := convexHull ℝ (Set.range K.points)
+
+/-- Edge of K opposite vertex i. -/
+def edge (K : Affine.Simplex ℝ E2 2) (i : Fin 3) : Set E2 :=
+  segment ℝ (K.points (i + 1)) (K.points (i + 2))
+
+/-- h_K = diam(K). -/
+def hK (K : Affine.Simplex ℝ E2 2) : ℝ := Metric.diam (tri K)
+
+/-- Convex polygonal domain in the plane: open, nonempty, convex, with polygonal boundary
+(closure is the convex hull of finitely many points). -/
+def ConvexPolygonalDomain (Ω : Set E2) : Prop :=
+  IsOpen Ω ∧ Ω.Nonempty ∧ Convex ℝ Ω ∧
+    ∃ P : Finset E2, closure Ω = convexHull ℝ (P : Set E2)
+
+/-- Triangulation of Ω (Sect. 5.2): closed triangles covering closure Ω; two distinct triangles
+meet in the empty set, a common node, or a common edge; no node lies in the interior of an edge. -/
+def IsTriangulation (Ω : Set E2) (T : Finset (Affine.Simplex ℝ E2 2)) : Prop :=
+  T.Nonempty ∧ closure Ω = (⋃ K ∈ T, tri K) ∧
+  (∀ K ∈ T, ∀ K&#x27; ∈ T, K ≠ K&#x27; →
+    (tri K ∩ tri K&#x27; = ∅ ∨
+     (∃ P, P ∈ Set.range K.points ∧ P ∈ Set.range K&#x27;.points ∧ tri K ∩ tri K&#x27; = {P}) ∨
+     (∃ P Q, P ≠ Q ∧ P ∈ Set.range K.points ∧ P ∈ Set.range K&#x27;.points ∧
+        Q ∈ Set.range K.points ∧ Q ∈ Set.range K&#x27;.points ∧
+        tri K ∩ tri K&#x27; = segment ℝ P Q))) ∧
+  (∀ K ∈ T, ∀ K&#x27; ∈ T, ∀ i j : Fin 3,
+    K&#x27;.points j ∉ openSegment ℝ (K.points (i + 1)) (K.points (i + 2)))
+
+/-- h = max_K h_K. -/
+def IsMeshsize (T : Finset (Affine.Simplex ℝ E2 2)) (h : ℝ) : Prop :=
+  (∀ K ∈ T, hK K ≤ h) ∧ ∃ K ∈ T, hK K = h
+
+/-- All angles of K are at least θ0. -/
+def MinAngleGE (K : Affine.Simplex ℝ E2 2) (θ0 : ℝ) : Prop :=
+  ∀ i j k : Fin 3, i ≠ j → i ≠ k → j ≠ k →
+    θ0 ≤ EuclideanGeometry.angle (K.points j) (K.points i) (K.points k)
+
+/-- S_h: continuous on closure Ω, linear (affine) on each K, vanishing on Γ. -/
+def InSh (Ω : Set E2) (T : Finset (Affine.Simplex ℝ E2 2)) (v : E2 → ℝ) : Prop :=
+  ContinuousOn v (closure Ω) ∧
+  (∀ K ∈ T, ∃ L : E2 →ᵃ[ℝ] ℝ, Set.EqOn v (fun x =&gt; L x) (tri K)) ∧
+  ∀ x ∈ frontier Ω, v x = 0
+
+/-- a(v,w) = ∫_Ω a ∇v·∇w dx, with weak gradients G, H. -/
+def aForm (Ω : Set E2) (a : E2 → ℝ) (G H : Fin 2 → E2 → ℝ) : ℝ :=
+  ∫ x in Ω, a x * ∑ i, G i x * H i x
+
+/-- u solves (5.24): u ∈ H₀¹ and a(u,v) = (f,v) for all v ∈ H₀¹. -/
+def IsWeakSolution (Ω : Set E2) (a f u : E2 → ℝ) : Prop :=
+  InH10Closure Ω u ∧ ∃ G, HasH1Gradient Ω u G ∧
+    ∀ (v : E2 → ℝ) (Gv : Fin 2 → E2 → ℝ), InH10Closure Ω v → HasH1Gradient Ω v Gv →
+      aForm Ω a G Gv = ∫ x in Ω, f x * v x
+
+/-- u_h solves (5.26): u_h ∈ S_h and a(u_h,χ) = (f,χ) for all χ ∈ S_h. -/
+def IsFESolution (Ω : Set E2) (T : Finset (Affine.Simplex ℝ E2 2)) (a f uh : E2 → ℝ) : Prop :=
+  InSh Ω T uh ∧ ∃ G, HasH1Gradient Ω uh G ∧
+    ∀ (χ : E2 → ℝ) (Gχ : Fin 2 → E2 → ℝ), InSh Ω T χ → HasH1Gradient Ω χ Gχ →
+      aForm Ω a G Gχ = ∫ x in Ω, f x * χ x
+
+/-- 𝒜 u_h = -∇·(a∇u_h) on K, computed classically from the affine piece L of u_h on K. -/
+def elemOp (a : E2 → ℝ) (L : E2 →ᵃ[ℝ] ℝ) (x : E2) : ℝ :=
+  -∑ i : Fin 2, partialDeriv (fun y =&gt; a y * partialDeriv (fun z =&gt; L z) i y) i x
+
+/-- Outward unit normal of K on the edge opposite vertex i. -/
+def edgeNormal (K : Affine.Simplex ℝ E2 2) (i : Fin 3) : E2 :=
+  let p := K.points (i + 1)
+  let d := K.points (i + 2) - p
+  let w := p - K.points i
+  let m := w - (inner ℝ w d / inner ℝ d d) • d
+  ‖m‖⁻¹ • m
+
+/-- Jump [n·∇u_h] across the edge opposite vertex i of K (neighbour K&#x27; sharing that edge). -/
+def normalJump (T : Finset (Affine.Simplex ℝ E2 2))
+    (L : Affine.Simplex ℝ E2 2 → (E2 →ᵃ[ℝ] ℝ)) (K : Affine.Simplex ℝ E2 2) (i : Fin 3) : ℝ :=
+  ∑ K&#x27; ∈ T, if K&#x27; ≠ K ∧ edge K i ⊆ tri K&#x27; then
+    (L K).linear (edgeNormal K i) - (L K&#x27;).linear (edgeNormal K i) else 0
+
+/-- ‖a[n·∇u_h]‖_{∂K∖Γ}, L² w.r.t. arc length (1-dim Hausdorff measure). -/
+def jumpNorm (Ω : Set E2) (T : Finset (Affine.Simplex ℝ E2 2)) (a : E2 → ℝ)
+    (L : Affine.Simplex ℝ E2 2 → (E2 →ᵃ[ℝ] ℝ)) (K : Affine.Simplex ℝ E2 2) : ℝ :=
+  Real.sqrt (∑ i : Fin 3,
+    ((eLpNorm (fun x =&gt; a x * normalJump T L K i) 2
+      ((Measure.hausdorffMeasure (1 : ℝ)).restrict (edge K i \ frontier Ω))).toReal) ^ 2)
+
+/-- R_K = h_K² ‖𝒜u_h − f‖_K + h_K^{3/2} ‖a[n·∇u_h]‖_{∂K∖Γ}. -/
+def RK (Ω : Set E2) (T : Finset (Affine.Simplex ℝ E2 2)) (a f : E2 → ℝ)
+    (L : Affine.Simplex ℝ E2 2 → (E2 →ᵃ[ℝ] ℝ)) (K : Affine.Simplex ℝ E2 2) : ℝ :=
+  hK K ^ 2 * (eLpNorm (fun x =&gt; elemOp a (L K) x - f x) 2 (volume.restrict (tri K))).toReal
+  + hK K ^ (3 / 2 : ℝ) * jumpNorm Ω T a L K
+
+/-- Theorem 5.6 (a posteriori estimate).
+
+Standing assumptions of Sect. 5.2: a is smooth on closure Ω with a ≥ a0 &gt; 0, and f ∈ L₂.
+
+The family convention of Sect. 5.3 says the triangulations {T_h}_{0&lt;h&lt;1} have angles bounded
+below independently of h. It is realised by fixing a lower angle bound θ0 &gt; 0. The constant C
+is then uniform over every conforming triangulation T of Ω with meshsize h = max_K h_K ∈ (0,1)
+and all angles ≥ θ0, and over all f.
+
+This quantification is equivalent to requiring a uniform C for each family with an arbitrary
+index set: the class of all such T is itself a family. It does not require a triangulation of
+meshsize exactly h for every real h, so no size restriction on Ω is imposed.
+
+L K is the linear piece of u_h on K. -/
+theorem thm_5_6 (Ω : Set E2) (hΩ : ConvexPolygonalDomain Ω)
+    (a : E2 → ℝ) (ha : ContDiffOn ℝ (⊤ : ℕ∞) a (closure Ω))
+    (ha0 : ∃ a0 : ℝ, 0 &lt; a0 ∧ ∀ x ∈ closure Ω, a0 ≤ a x) :
+    ∀ θ0 : ℝ, 0 &lt; θ0 → ∃ C : ℝ,
+      ∀ T : Finset (Affine.Simplex ℝ E2 2), IsTriangulation Ω T →
+      (∃ h : ℝ, IsMeshsize T h ∧ 0 &lt; h ∧ h &lt; 1) →
+      (∀ K ∈ T, MinAngleGE K θ0) →
+      ∀ f : E2 → ℝ, InL2 Ω f →
+      ∀ u uh : E2 → ℝ, IsWeakSolution Ω a f u → IsFESolution Ω T a f uh →
+      ∀ L : Affine.Simplex ℝ E2 2 → (E2 →ᵃ[ℝ] ℝ),
+        (∀ K ∈ T, Set.EqOn uh (fun x =&gt; L K x) (tri K)) →
+        (eLpNorm (fun x =&gt; uh x - u x) 2 (domainMeasure Ω)).toReal ≤
+          C * Real.sqrt (∑ K ∈ T, (RK Ω T a f L K) ^ 2) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm56
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The estimator combines cell contributions and interior-edge flux jumps; it is not only an algebraic residual.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-5-4/">Second-order L2 error on convex polygonal domains →</a><a href="../larsson-thomee--thm-12-2/">L2 convergence of stable transport schemes →</a><a href="../dm2017--lem-suff-cond/">Sufficient sketch conditions for least squares →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-5-5/"><span class="small-caps">Previous statement</span>Ritz-projection approximation in L2 and H1 →</a><a href="../larsson-thomee--thm-5-7/"><span class="small-caps">Next statement</span>Finite-element error with numerical quadrature →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

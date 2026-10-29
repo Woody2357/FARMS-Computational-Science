@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A necessary Fourier condition for maximum-norm stability · FARMS</title><meta name="description" content="Maximum-norm stability of a finite-stencil scheme requires its Fourier symbol to have modulus at most one.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="A necessary Fourier condition for maximum-norm stability · FARMS"><meta property="og:description" content="Maximum-norm stability of a finite-stencil scheme requires its Fourier symbol to have modulus at most one."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>A necessary Fourier condition for maximum-norm stability</h1><p class="lead">Maximum-norm stability of a finite-stencil scheme requires its Fourier symbol to have modulus at most one.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 9.2 · printed p. 132</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-9-2.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Maximum-norm stability of a finite-stencil scheme requires its Fourier symbol to have modulus at most one.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><mover accent="true"><mi>E</mi><mo stretchy="true">~</mo></mover><mo stretchy="false">(</mo><mi>ξ</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi><mo>=</mo><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">∣</mo><munder><mo>∑</mo><mi>β</mi></munder><msub><mi>a</mi><mi>β</mi></msub><msup><mi>e</mi><mrow><mo>−</mo><mi>i</mi><mi>β</mi><mi>ξ</mi></mrow></msup><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">∣</mo><mo>≤</mo><mn>1</mn><mspace width="2em"/><mo stretchy="false">(</mo><mi>ξ</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">|\widetilde E(\xi)|=\Bigl|\sum_{\beta}a_\beta e^{-i\beta\xi}\Bigr|\le1\qquad(\xi\in\mathbb R).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1933em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9433em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span></span><span class="svg-align" style="width:calc(100% - 0.1667em);margin-left:0.1667em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.26em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.26em" viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M200 55.538c-77 0-168 73.953-177 73.953-3 0-7
+-2.175-9-5.437L2 97c-1-2-2-4-2-6 0-4 2-7 5-9l20-12C116 12 171 0 207 0c86 0
+ 114 68 191 68 78 0 168-68 177-68 4 0 7 2 9 5l12 19c1 2.175 2 4.35 2 6.525 0
+ 4.35-2 7.613-5 9.788l-19 13.05c-92 63.077-116.937 75.308-183 76.128
+-68.267.847-113-73.952-191-73.952z"/></svg></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.046em;">ξ</span><span class="mclose">)</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.5882em;vertical-align:-1.4382em;"></span><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.15em;"><span style="top:-3.15em;"><span class="pstrut" style="height:3.8em;"></span><span style="width:0.333em;height:1.8em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="1.8em" viewBox="0 0 333 1800"><path d="M145 15 v585 v600 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-600 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v600 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.65em;"><span></span></span></span></span></span></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0528em;">β</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4382em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0528em;">β</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight" style="margin-right:0.0528em;">β</span><span class="mord mathnormal mtight" style="margin-right:0.046em;">ξ</span></span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.15em;"><span style="top:-3.15em;"><span class="pstrut" style="height:3.8em;"></span><span style="width:0.333em;height:1.8em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="1.8em" viewBox="0 0 333 1800"><path d="M145 15 v585 v600 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-600 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v600 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.65em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.046em;">ξ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbb">R</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A finite stencil with complex coefficients and the stated uniform stability of its iterates.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 9.2 · printed p. 132</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_9_2 (S : Finset ℤ) (a : ℤ → ℂ) (hstab : IsMaxNormStable S a) :
+    ∀ ξ : ℝ, ‖symbol S a ξ‖ ≤ 1 := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm92
+
+/-- The explicit difference operator of (9.8): `(E_k U)_j = ∑_p a_p U_{j-p}`.
+The sum ranges over the finite index set `S`; the source states &quot;the sum is finite&quot;.
+The coefficients `a_p = a_p(λ)` are taken at the fixed value of `λ = k/h²` for this operator.
+The source does not restrict `a_p` or the mesh functions to be real, and its proof of Theorem 9.2
+uses the complex mesh function `v_j = e^{ijξ₀} ε`. So coefficients and mesh functions are
+complex-valued here. Real coefficients and real data are the special case of real values in `ℂ`. -/
+def Ek (S : Finset ℤ) (a : ℤ → ℂ) (U : ℤ → ℂ) : ℤ → ℂ :=
+  fun j =&gt; ∑ p ∈ S, a p * U (j - p)
+
+/-- A mesh function `v = (v_j)_{j ∈ ℤ}` with finite discrete maximum-norm. -/
+def IsBoundedMesh (v : ℤ → ℂ) : Prop :=
+  BddAbove (Set.range fun j =&gt; ‖v j‖)
+
+/-- The discrete maximum-norm (9.5): `‖v‖_{∞,h} = sup_{j ∈ ℤ} |v_j|`, with `|·|` the complex
+modulus. -/
+def maxNormH (v : ℤ → ℂ) : ℝ :=
+  ⨆ j : ℤ, ‖v j‖
+
+/-- Stability of `E_k` with respect to the discrete maximum-norm, as in (9.6):
+`‖E_k^n v‖_{∞,h} ≤ ‖v‖_{∞,h}` for all `n ≥ 0` and all mesh functions `v` with finite
+maximum-norm. There is no constant factor; the l_{2,h} notion is defined &quot;analogously to (9.6),
+but allowing a constant factor C&quot;. -/
+def IsMaxNormStable (S : Finset ℤ) (a : ℤ → ℂ) : Prop :=
+  ∀ v : ℤ → ℂ, IsBoundedMesh v → ∀ n : ℕ, maxNormH ((Ek S a)^[n] v) ≤ maxNormH v
+
+/-- The trigonometric polynomial (9.9) associated with `E_k`:
+`Ẽ(ξ) = ∑_p a_p e^{-i p ξ}`. -/
+def symbol (S : Finset ℤ) (a : ℤ → ℂ) (ξ : ℝ) : ℂ :=
+  ∑ p ∈ S, a p * Complex.exp (-((p : ℂ) * (ξ : ℂ)) * Complex.I)
+
+/-- Theorem 9.2: a necessary condition for stability of `E_k` in (9.8) with respect to the
+discrete maximum-norm (9.5) is `|Ẽ(ξ)| ≤ 1` for all `ξ ∈ ℝ` (9.10). -/
+theorem thm_9_2 (S : Finset ℤ) (a : ℤ → ℂ) (hstab : IsMaxNormStable S a) :
+    ∀ ξ : ℝ, ‖symbol S a ξ‖ ≤ 1 := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm92
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>This direction is necessary only; the statement does not assert sufficiency in the maximum norm.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--lem-4-2/">Maximum-norm stability of a one-dimensional difference operator →</a><a href="../larsson-thomee--lem-4-4/">Maximum-norm stability of the five-point Laplacian →</a><a href="../larsson-thomee--thm-9-1/">Maximum-norm error of explicit heat differences →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-9-1/"><span class="small-caps">Previous statement</span>Maximum-norm error of explicit heat differences →</a><a href="../larsson-thomee--thm-9-3/"><span class="small-caps">Next statement</span>Von Neumann criterion for discrete L2 stability →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

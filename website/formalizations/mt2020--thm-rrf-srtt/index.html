@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spectral error of an SRTT rangefinder · FARMS</title><meta name="description" content="A randomized trigonometric embedding gives a residual bound with failure probability O(1/k).">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Spectral error of an SRTT rangefinder · FARMS"><meta property="og:description" content="A randomized trigonometric embedding gives a residual bound with failure probability O(1/k)."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Spectral error of an SRTT rangefinder</h1><p class="lead">A randomized trigonometric embedding gives a residual bound with failure probability O(1/k).</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: thm:rrf-srtt</p>
+<div class="actions"><a class="button" href="../../artifacts/mt2020--thm-rrf-srtt.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>A randomized trigonometric embedding gives a residual bound with failure probability O(1/k).</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mo stretchy="false">(</mo><mi>I</mi><mo>−</mo><msub><mi>P</mi><mrow><mi>B</mi><mi mathvariant="normal">Ω</mi></mrow></msub><mo stretchy="false">)</mo><mi>B</mi><mi mathvariant="normal">∥</mi><mo>≤</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>3</mn><msqrt><mrow><mi>n</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">ℓ</mi></mrow></msqrt><mo stretchy="false">)</mo><msub><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\|(I-P_{B\Omega})B\|\le(1+3\sqrt{n/\ell})\sigma_{k+1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mord mtight">Ω</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.24em;vertical-align:-0.2561em;"></span><span class="mord">3</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9839em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord mathnormal">n</span><span class="mord">/</span><span class="mord">ℓ</span></span></span><span style="top:-2.9439em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2561em;"><span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>The transform is unitary, the signs or phases, permutation and sampled indices follow SRTTLaw, and ℓ ≥ 8(k+8 log(kn)) log k.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: thm:rrf-srtt</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem rrf_srtt {𝕜 : Type*} [RCLike 𝕜] [MeasurableSpace 𝕜] [BorelSpace 𝕜] :
+    ∃ C : ℝ, 0 &lt; C ∧
+      ∀ (m n k ℓ : ℕ) (B : Matrix (Fin m) (Fin n) 𝕜) (F : Matrix (Fin n) (Fin n) 𝕜),
+        IsUnitaryTrigTransform F →
+        (ℓ : ℝ) ≥ 8 * ((k : ℝ) + 8 * Real.log ((k : ℝ) * (n : ℝ))) * Real.log (k : ℝ) →
+        ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) (ι : Ω → Fin ℓ → Fin n)
+          (π : Ω → Equiv.Perm (Fin n)) (e : Ω → Fin n → 𝕜),
+          SRTTLaw P ι π e →
+          P {ω | (1 + 3 * Real.sqrt ((n : ℝ) / ℓ)) * singularValue B (k + 1) &lt;
+              ‖(1 - orthogonalProjector (B * srttTestMatrix F (ι ω) (π ω) (e ω))) * B‖}
+            ≤ ENNReal.ofReal C * ((k : ℝ≥0∞))⁻¹ := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.MT2020RrfSrtt
+
+/-- Unitary DFT, entries n^{-1/2} exp(-2πi jk/n) (complex field only). -/
+noncomputable def dftMatrix (𝕜 : Type*) [RCLike 𝕜] (n : ℕ) : Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun j k =&gt;
+    ((Real.cos (2 * Real.pi * ((j : ℕ) : ℝ) * ((k : ℕ) : ℝ) / n) : 𝕜)
+      - RCLike.I * (Real.sin (2 * Real.pi * ((j : ℕ) : ℝ) * ((k : ℕ) : ℝ) / n) : 𝕜))
+      / (Real.sqrt n : 𝕜)
+
+/-- Orthonormal DCT-II. -/
+noncomputable def dct2Matrix (𝕜 : Type*) [RCLike 𝕜] (n : ℕ) : Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun j k =&gt;
+    ((Real.sqrt (2 / n) * (if (j : ℕ) = 0 then 1 / Real.sqrt 2 else 1)
+      * Real.cos (Real.pi * (2 * ((k : ℕ) : ℝ) + 1) * ((j : ℕ) : ℝ) / (2 * n)) : ℝ) : 𝕜)
+
+/-- Unitary discrete Hartley transform, entries n^{-1/2} cas(2π jk/n). -/
+noncomputable def dhtMatrix (𝕜 : Type*) [RCLike 𝕜] (n : ℕ) : Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun j k =&gt;
+    (((Real.cos (2 * Real.pi * ((j : ℕ) : ℝ) * ((k : ℕ) : ℝ) / n)
+      + Real.sin (2 * Real.pi * ((j : ℕ) : ℝ) * ((k : ℕ) : ℝ) / n)) / Real.sqrt n : ℝ) : 𝕜)
+
+/-- Unitary Walsh–Hadamard transform for n = 2^p: entries (-1)^{⟨j,k⟩}/√n,
+with ⟨j,k⟩ the number of common one-bits among the p binary digits. -/
+noncomputable def whtMatrix (𝕜 : Type*) [RCLike 𝕜] (n p : ℕ) : Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun j k =&gt;
+    ((((-1 : ℝ) ^ ((Finset.range p).filter
+        (fun z =&gt; ((j : ℕ).testBit z &amp;&amp; (k : ℕ).testBit z) = true)).card) / Real.sqrt n : ℝ) : 𝕜)
+
+/-- The source&#x27;s unitary trigonometric transforms F (DFT in the complex case;
+DCT2, DHT; WHT when n is a power of two). -/
+def IsUnitaryTrigTransform {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (F : Matrix (Fin n) (Fin n) 𝕜) : Prop :=
+  ((RCLike.I : 𝕜) ≠ 0 ∧ F = dftMatrix 𝕜 n) ∨ F = dct2Matrix 𝕜 n ∨ F = dhtMatrix 𝕜 n ∨
+    ∃ p : ℕ, n = 2 ^ p ∧ F = whtMatrix 𝕜 n p
+
+/-- Random restriction R ∈ F^{ℓ×n}: for ℓ ≤ n row i selects coordinate ι i
+(ι a uniformly random injection, see `SRTTLaw`); for ℓ &gt; n, the source&#x27;s
+extension R_{ij} = 1 iff i = j. -/
+def restrictionMatrix {𝕜 : Type*} [RCLike 𝕜] {ℓ n : ℕ} (ι : Fin ℓ → Fin n) :
+    Matrix (Fin ℓ) (Fin n) 𝕜 :=
+  Matrix.of fun i j =&gt;
+    if ℓ ≤ n then (if j = ι i then 1 else 0) else (if (i : ℕ) = (j : ℕ) then 1 else 0)
+
+/-- Permutation matrix of σ. -/
+def permutationMatrix {𝕜 : Type*} [RCLike 𝕜] {n : ℕ} (σ : Equiv.Perm (Fin n)) :
+    Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun i j =&gt; if σ i = j then 1 else 0
+
+/-- SRTT embedding S = sqrt(n/ℓ) R F E Π ∈ F^{ℓ×n}. -/
+noncomputable def srttEmbedding {𝕜 : Type*} [RCLike 𝕜] {ℓ n : ℕ}
+    (F : Matrix (Fin n) (Fin n) 𝕜) (ι : Fin ℓ → Fin n) (σ : Equiv.Perm (Fin n))
+    (e : Fin n → 𝕜) : Matrix (Fin ℓ) (Fin n) 𝕜 :=
+  let R : Matrix (Fin ℓ) (Fin n) 𝕜 := restrictionMatrix (𝕜 := 𝕜) ι
+  let RF : Matrix (Fin ℓ) (Fin n) 𝕜 := R * F
+  let RFE : Matrix (Fin ℓ) (Fin n) 𝕜 := RF * Matrix.diagonal e
+  let RFEP : Matrix (Fin ℓ) (Fin n) 𝕜 := RFE * permutationMatrix (𝕜 := 𝕜) σ
+  (Real.sqrt ((n : ℝ) / ℓ) : 𝕜) • RFEP
+
+/-- SRTT test matrix Ω = S^* ∈ F^{n×ℓ}. -/
+noncomputable def srttTestMatrix {𝕜 : Type*} [RCLike 𝕜] {ℓ n : ℕ}
+    (F : Matrix (Fin n) (Fin n) 𝕜) (ι : Fin ℓ → Fin n) (σ : Equiv.Perm (Fin n))
+    (e : Fin n → 𝕜) : Matrix (Fin n) (Fin ℓ) 𝕜 :=
+  (srttEmbedding F ι σ e)ᴴ
+
+open Classical in
+/-- Law of the SRTT randomness: E is a random sign flip (iid entries uniform on
+{z ∈ F : |z| = 1}, expressed as unit modulus plus invariance under every unit
+multiplier), Π a uniform permutation, the restriction a uniform injection
+(when ℓ ≤ n), and the three factors independent. -/
+structure SRTTLaw {𝕜 : Type*} [RCLike 𝕜] [MeasurableSpace 𝕜] {Ω : Type*} [MeasurableSpace Ω]
+    {ℓ n : ℕ} (P : Measure Ω) (ι : Ω → Fin ℓ → Fin n) (π : Ω → Equiv.Perm (Fin n))
+    (e : Ω → Fin n → 𝕜) : Prop where
+  isProbabilityMeasure : IsProbabilityMeasure P
+  sign_measurable : ∀ i, Measurable (fun ω =&gt; e ω i)
+  sign_unit : ∀ i, ∀ᵐ ω ∂P, ‖e ω i‖ = 1
+  sign_uniform : ∀ i (u : 𝕜), ‖u‖ = 1 →
+    P.map (fun ω =&gt; u * e ω i) = P.map (fun ω =&gt; e ω i)
+  sign_iIndep : ProbabilityTheory.iIndepFun (fun i ω =&gt; e ω i) P
+  joint : ∀ (f : Fin ℓ → Fin n) (σ : Equiv.Perm (Fin n)) (A : Set (Fin n → 𝕜)),
+    MeasurableSet A →
+    P {ω | (ℓ ≤ n → ι ω = f) ∧ π ω = σ ∧ e ω ∈ A} =
+      (if ℓ ≤ n then (if Function.Injective f then ((n.descFactorial ℓ : ℝ≥0∞))⁻¹ else 0)
+        else 1) * (((n.factorial : ℝ≥0∞))⁻¹ * P {ω | e ω ∈ A})
+
+/-- σ_j(B) (1-based): the j-th largest square root of the eigenvalues of B^*B,
+and 0 for j &gt; n (sSup ∅ = 0). -/
+noncomputable def singularValue {𝕜 : Type*} [RCLike 𝕜] {m n : ℕ}
+    (B : Matrix (Fin m) (Fin n) 𝕜) (j : ℕ) : ℝ :=
+  sSup {t : ℝ | j ≤ (Finset.univ.filter (fun i : Fin n =&gt;
+    t ≤ Real.sqrt ((Matrix.isHermitian_conjTranspose_mul_self B).eigenvalues i))).card}
+
+/-- mt2020 thm:rrf-srtt. For B ∈ F^{m×n}, natural k, SRTT test matrix
+Ω ∈ F^{n×ℓ} with ℓ ≥ 8(k + 8 log(kn)) log k and Y = BΩ:
+‖(I - P_Y)B‖ ≤ (1 + 3√(n/ℓ)) σ_{k+1}, failure probability O(k^{-1}) with one
+constant C uniform over all inputs (k = 0 makes the bound ⊤). log = natural log. -/
+theorem rrf_srtt {𝕜 : Type*} [RCLike 𝕜] [MeasurableSpace 𝕜] [BorelSpace 𝕜] :
+    ∃ C : ℝ, 0 &lt; C ∧
+      ∀ (m n k ℓ : ℕ) (B : Matrix (Fin m) (Fin n) 𝕜) (F : Matrix (Fin n) (Fin n) 𝕜),
+        IsUnitaryTrigTransform F →
+        (ℓ : ℝ) ≥ 8 * ((k : ℝ) + 8 * Real.log ((k : ℝ) * (n : ℝ))) * Real.log (k : ℝ) →
+        ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) (ι : Ω → Fin ℓ → Fin n)
+          (π : Ω → Equiv.Perm (Fin n)) (e : Ω → Fin n → 𝕜),
+          SRTTLaw P ι π e →
+          P {ω | (1 + 3 * Real.sqrt ((n : ℝ) / ℓ)) * singularValue B (k + 1) &lt;
+              ‖(1 - orthogonalProjector (B * srttTestMatrix F (ι ω) (π ω) (e ω))) * B‖}
+            ≤ ENNReal.ofReal C * ((k : ℝ≥0∞))⁻¹ := by
+  sorry
+
+end RNLAPhaseB.MT2020RrfSrtt
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The O(1/k) constant is quantified before all matrix and sampling parameters. The real and complex sampling cases are represented within the same interface.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--thm-srft/">Approximation error of an SRFT rangefinder →</a><a href="../mt2020--thm-rrf-deterministic/">Deterministic spectral error of a rangefinder →</a><a href="../mt2020--thm-rrf-gauss/">Expected error of a Gaussian rangefinder →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../mt2020--prop-rrf-schur/"><span class="small-caps">Previous statement</span>Rangefinder error as a Schur complement →</a><a href="../mt2020--thm-rsv-gauss/"><span class="small-caps">Next statement</span>Restricted singular values of Gaussian matrices →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

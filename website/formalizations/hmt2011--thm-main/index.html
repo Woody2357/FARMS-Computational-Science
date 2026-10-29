@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expected spectral error of randomized SVD · FARMS</title><meta name="description" content="Randomized SVD with power iteration approximates A with an expected error proportional to its next singular value.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Expected spectral error of randomized SVD · FARMS"><meta property="og:description" content="Randomized SVD with power iteration approximates A with an expected error proportional to its next singular value."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Expected spectral error of randomized SVD</h1><p class="lead">Randomized SVD with power iteration approximates A with an expected error proportional to its next singular value.</p>
+<p class="source-line"><a href="https://doi.org/10.1137/090771806">Halko, Martinsson &amp; Tropp ↗</a><br>Source label: thm:main</p>
+<div class="actions"><a class="button" href="../../artifacts/hmt2011--thm-main.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>Randomized SVD with power iteration approximates A with an expected error proportional to its next singular value.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="double-struck">E</mi><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><mover accent="true"><mi>A</mi><mo stretchy="true">^</mo></mover><mi mathvariant="normal">∥</mi><mo>≤</mo><msup><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><mn>4</mn><msqrt><mfrac><mrow><mn>2</mn><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>m</mi><mo separator="true">,</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></msqrt><mo fence="true">)</mo></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msup><msub><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\mathbb E\|A-\widehat A\|\le\left(1+4\sqrt{\frac{2\min(m,n)}{k-1}}\right)^{1/(2q+1)}\sigma_{k+1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbb">E</span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1733em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9233em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">A</span></span><span class="svg-align" style="width:calc(100% - 0.2778em);margin-left:0.2778em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.24em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.24em" viewBox="0 0 1062 239" preserveAspectRatio="none"><path d="M529 0h5l519 115c5 1 9 5 9 10 0 1-1 2-1 3l-4 22
+c-1 5-5 9-11 9h-2L532 67 19 159h-2c-5 0-9-4-11-9l-5-22c-1-6 2-12 8-13z"/></svg></span></span></span></span></span></span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:3.2779em;vertical-align:-1.25em;"></span><span class="minner"><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size4">(</span></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6627em;"><span class="svg-align" style="top:-4.4em;"><span class="pstrut" style="height:4.4em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">min</span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.6227em;"><span class="pstrut" style="height:4.4em;"></span><span class="hide-tail" style="min-width:1.02em;height:2.48em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="2.48em" viewBox="0 0 400000 2592" preserveAspectRatio="xMinYMin slice"><path d="M424,2478
+c-1.3,-0.7,-38.5,-172,-111.5,-514c-73,-342,-109.8,-513.3,-110.5,-514
+c0,-2,-10.7,14.3,-32,49c-4.7,7.3,-9.8,15.7,-15.5,25c-5.7,9.3,-9.8,16,-12.5,20
+s-5,7,-5,7c-4,-3.3,-8.3,-7.7,-13,-13s-13,-13,-13,-13s76,-122,76,-122s77,-121,77,-121
+s209,968,209,968c0,-2,84.7,-361.7,254,-1079c169.3,-717.3,254.7,-1077.7,256,-1081
+l0 -0c4,-6.7,10,-10,18,-10 H400000
+v40H1014.6
+s-87.3,378.7,-272.6,1166c-185.3,787.3,-279.3,1182.3,-282,1185
+c-2,6,-10,9,-24,9
+c-8,0,-12,-0.7,-12,-2z M1001 80
+h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7773em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size4">)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:2.0279em;"><span style="top:-4.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1/</span><span class="mopen mtight">(</span><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.0359em;">q</span><span class="mbin mtight">+</span><span class="mord mtight">1</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A is real, q is a nonnegative integer, and 2 ≤ k ≤ min(m,n)/2; the Gaussian test matrix has 2k columns.</li></ul>
+<h3>Source</h3><p class="small">Halko, Martinsson &amp; Tropp. Finding structure with randomness.</p><p class="small">Source label: thm:main</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem randomizedSVD_expected_spectral_error
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (q k : ℕ)
+    (hk2 : 2 ≤ k) (hkmin : (k : ℝ) ≤ 0.5 * ((min m n : ℕ) : ℝ))
+    (G : Ω → Matrix (Fin n) (Fin (2 * k)) ℝ)
+    (hG : StandardGaussianTestMatrix P G) :
+    ∫ ω, ‖A - randomizedSVDApprox A q (G ω)‖ ∂P ≤
+      (1 + 4 * Real.sqrt (2 * ((min m n : ℕ) : ℝ) / ((k : ℝ) - 1))) ^
+          ((1 : ℝ) / (2 * (q : ℝ) + 1)) * singularValue A (k + 1) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.HMT2011Main
+
+/-- The `j`th singular value (1-based) of a real `m × n` matrix `A`, written `σ_j` in the source.
+It is the square root of the `j`th largest eigenvalue of `Aᴴ A`. Mathlib&#x27;s `eigenvalues₀` lists
+these eigenvalues in decreasing order. For `j &gt; n` the value is padded with `0`. When
+`j ≤ min m n` this is the usual singular value. -/
+noncomputable def singularValue {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (j : ℕ) : ℝ :=
+  if h : 1 ≤ j ∧ j - 1 &lt; Fintype.card (Fin n) then
+    Real.sqrt ((Matrix.isHermitian_conjTranspose_mul_self A).eigenvalues₀ ⟨j - 1, h.2⟩)
+  else 0
+
+/-- Power-scheme sample matrix `Y = (A Aᵀ)^q A Ω` for an `n × 2k` test matrix `Ω`. -/
+noncomputable def powerSample {m n l : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (q : ℕ)
+    (G : Matrix (Fin n) (Fin l) ℝ) : Matrix (Fin m) (Fin l) ℝ :=
+  (A * Aᵀ) ^ q * A * G
+
+/-- The matrix represented by the rank-`2k` factorization `U Σ Vᵀ` returned by Randomized SVD.
+The algorithm takes `Q` with orthonormal columns spanning `range Y` and sets `B = Qᵀ A = Ũ Σ Vᵀ`
+and `U = Q Ũ`. Then `U Σ Vᵀ = Q Qᵀ A = P_Y A`, and this does not depend on the choice of `Q` or
+of the SVD. -/
+noncomputable def randomizedSVDApprox {m n l : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (q : ℕ)
+    (G : Matrix (Fin n) (Fin l) ℝ) : Matrix (Fin m) (Fin n) ℝ :=
+  orthogonalProjector (powerSample A q G) * A
+
+/-- HMT2011 Theorem (thm:main). Let `A` be a real `m × n` matrix, let `q` be the exponent, and let
+`2 ≤ k ≤ 0.5 min{m,n}`. Run Randomized SVD with a standard Gaussian `n × 2k` test matrix. Then the
+expected spectral-norm error satisfies
+`E ‖A - UΣVᵀ‖ ≤ [1 + 4 √(2 min{m,n}/(k-1))]^{1/(2q+1)} σ_{k+1}`. -/
+theorem randomizedSVD_expected_spectral_error
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (q k : ℕ)
+    (hk2 : 2 ≤ k) (hkmin : (k : ℝ) ≤ 0.5 * ((min m n : ℕ) : ℝ))
+    (G : Ω → Matrix (Fin n) (Fin (2 * k)) ℝ)
+    (hG : StandardGaussianTestMatrix P G) :
+    ∫ ω, ‖A - randomizedSVDApprox A q (G ω)‖ ∂P ≤
+      (1 + 4 * Real.sqrt (2 * ((min m n : ℕ) : ℝ) / ((k : ℝ) - 1))) ^
+          ((1 : ℝ) / (2 * (q : ℝ) + 1)) * singularValue A (k + 1) := by
+  sorry
+
+end RNLAPhaseB.HMT2011Main
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The formal approximation is determined by the powered sampled subspace. The factorization size is 2k, while the comparison singular value is σₖ₊₁.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../hmt2011--thm-avg-spec-error-gauss/">Expected spectral error of Gaussian rangefinding →</a><a href="../hmt2011--cor-power-method-spec-gauss/">Expected spectral error after power iteration →</a><a href="../mt2020--thm-rand-power/">Expected eigenvalue error of randomized power iteration →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../hmt2011--prop-inv-gauss-spec-tail/"><span class="small-caps">Previous statement</span>Spectral tail of a rectangular Gaussian pseudoinverse →</a><a href="../hmt2011--thm-main-error-bd/"><span class="small-caps">Next statement</span>Deterministic rangefinder error bound →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

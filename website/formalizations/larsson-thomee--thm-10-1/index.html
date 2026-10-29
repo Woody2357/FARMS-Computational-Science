@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L2 error of semidiscrete heat finite elements · FARMS</title><meta name="description" content="The spatially discrete heat solution has an L2 error controlled by its initial error and a second-order approximation term.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="L2 error of semidiscrete heat finite elements · FARMS"><meta property="og:description" content="The spatially discrete heat solution has an L2 error controlled by its initial error and a second-order approximation term."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>L2 error of semidiscrete heat finite elements</h1><p class="lead">The spatially discrete heat solution has an L2 error controlled by its initial error and a second-order approximation term.</p>
+<p class="source-line"><a href="https://doi.org/10.1007/978-3-540-88706-5">Larsson &amp; Thomée ↗</a><br>Theorem 10.1 · printed p. 152</p>
+<div class="actions"><a class="button" href="../../artifacts/larsson-thomee--thm-10-1.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The spatially discrete heat solution has an L2 error controlled by its initial error and a second-order approximation term.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mi>h</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∥</mi><mo>≤</mo><mi mathvariant="normal">∥</mi><msub><mi>v</mi><mi>h</mi></msub><mo>−</mo><mi>v</mi><mi mathvariant="normal">∥</mi><mo>+</mo><mi>C</mi><msup><mi>h</mi><mn>2</mn></msup><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mi mathvariant="normal">∥</mi><mi>v</mi><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><mi mathvariant="normal">∥</mi><msub><mi>u</mi><mi>t</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∥</mi><msup><mi>H</mi><mn>2</mn></msup></msub><mtext> </mtext><mi>d</mi><mi>s</mi><mo fence="true" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\|u_h(t)-u(t)\|\le\|v_h-v\|+Ch^2\Bigl(\|v\|_{H^2}+\int_0^t\|u_t(s)\|_{H^2}\,ds\Bigr).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4554em;vertical-align:-0.9119em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5435em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5224em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1776em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span><span class="mclose"><span class="delimsizing size2">)</span></span><span class="mord">.</span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A smooth bounded convex planar domain, an admissible family of linear finite-element meshes, and matching continuous and semidiscrete forced heat problems.</li></ul>
+<h3>Source</h3><p class="small">Larsson &amp; Thomée. Partial differential equations with numerical methods.</p><p class="small">Theorem 10.1 · printed p. 152</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem thm_10_1 (Ω : Set E2) (hΩ : IsBddConvexSmoothDomain Ω)
+    (T : ℝ → Finset Tri) (hT : IsAdmissibleFamily Ω T) :
+    ∃ C : ℝ, ∀ h ∈ Set.Ioo (0:ℝ) 1, ∀ (f : ℝ → E2 → ℝ) (v vh : E2 → ℝ)
+      (u ut uh uht : ℝ → E2 → ℝ),
+      InSh Ω (T h) vh → IsSolution10_1 Ω f v u ut → IsSemidiscrete10_3 Ω (T h) f vh uh uht →
+      ∀ t ≥ 0, eLpNorm (fun x =&gt; uh t x - u t x) 2 (domainMeasure Ω) ≤
+        eLpNorm (fun x =&gt; vh x - v x) 2 (domainMeasure Ω) +
+        ENNReal.ofReal (C * h ^ 2) * (h2Norm Ω v + ∫⁻ s in Set.Ioc 0 t, h2Norm Ω (ut s)) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import PDETextbook.Base
+
+open MeasureTheory
+open scoped BigOperators ENNReal
+
+noncomputable section
+
+namespace PDETextbook.LarssonThomee.Thm10_1
+
+open Filter Topology
+
+local notation &quot;E2&quot; =&gt; Euclidean 2
+
+/-- Bounded convex domain in R^2 with smooth (C^infty) boundary Gamma, via a smooth defining function. -/
+def IsBddConvexSmoothDomain (Ω : Set E2) : Prop :=
+  IsOpen Ω ∧ Ω.Nonempty ∧ Bornology.IsBounded Ω ∧ Convex ℝ Ω ∧
+  ∃ ρ : E2 → ℝ, ContDiff ℝ (⊤ : ℕ∞) ρ ∧ Ω = {x | ρ x &lt; 0} ∧
+    frontier Ω = {x | ρ x = 0} ∧ ∀ x, ρ x = 0 → fderiv ℝ ρ x ≠ 0
+
+/-- A triangle given by its three vertices; K is their convex hull. -/
+abbrev Tri := Fin 3 → E2
+
+def triSet (K : Tri) : Set E2 := convexHull ℝ (Set.range K)
+
+/-- Omega_h, the union of the triangles. -/
+def unionSet (T : Finset Tri) : Set E2 := ⋃ K ∈ T, triSet K
+
+/-- Sect. 5.2 triangulation of a smooth convex Omega: nondegenerate triangles in closure Omega,
+conforming (two triangles meet in the hull of their common vertices: empty, vertex or edge),
+boundary vertices of Omega_h lying on Gamma. -/
+def IsTriangulation (Ω : Set E2) (T : Finset Tri) : Prop :=
+  T.Nonempty ∧
+  (∀ K ∈ T, AffineIndependent ℝ K ∧ triSet K ⊆ closure Ω) ∧
+  (∀ K ∈ T, ∀ K&#x27; ∈ T, K ≠ K&#x27; →
+    triSet K ∩ triSet K&#x27; = convexHull ℝ (Set.range K ∩ Set.range K&#x27;)) ∧
+  (∀ K ∈ T, ∀ i, K i ∈ frontier (unionSet T) → K i ∈ frontier Ω)
+
+/-- Family {T_h}_{0&lt;h&lt;1}: h = max_K diam K, all angles bounded below independently of h. -/
+def IsAdmissibleFamily (Ω : Set E2) (T : ℝ → Finset Tri) : Prop :=
+  (∀ h ∈ Set.Ioo (0:ℝ) 1, IsTriangulation Ω (T h) ∧
+    (∀ K ∈ T h, Metric.diam (triSet K) ≤ h) ∧ ∃ K ∈ T h, Metric.diam (triSet K) = h) ∧
+  ∃ θ₀ : ℝ, 0 &lt; θ₀ ∧ ∀ h ∈ Set.Ioo (0:ℝ) 1, ∀ K ∈ T h, ∀ i j k : Fin 3,
+    i ≠ j → j ≠ k → i ≠ k → θ₀ ≤ EuclideanGeometry.angle (K i) (K j) (K k)
+
+/-- S_h: continuous on closure Omega, linear (affine) on each K, vanishing on Gamma and on Omega \ Omega_h. -/
+def InSh (Ω : Set E2) (T : Finset Tri) (χ : E2 → ℝ) : Prop :=
+  ContinuousOn χ (closure Ω) ∧
+  (∀ K ∈ T, ∃ g : E2 →ᵃ[ℝ] ℝ, Set.EqOn χ g (triSet K)) ∧
+  ∀ x ∈ closure Ω \ interior (unionSet T), χ x = 0
+
+/-- H^2 norm ||w||_2 from weak derivatives up to order 2; equals ⊤ if w ∉ H^2. -/
+def h2Norm (Ω : Set E2) (w : E2 → ℝ) : ℝ≥0∞ :=
+  ⨅ (G : Fin 2 → E2 → ℝ) (H : Fin 2 → Fin 2 → E2 → ℝ)
+    (_ : HasH1Gradient Ω w G ∧ ∀ i, HasH1Gradient Ω (G i) (H i)),
+    (eLpNorm w 2 (domainMeasure Ω) ^ 2 + ∑ i, eLpNorm (G i) 2 (domainMeasure Ω) ^ 2 +
+      ∑ i, ∑ j, eLpNorm (H i j) 2 (domainMeasure Ω) ^ 2) ^ (1/2 : ℝ)
+
+/-- w ∈ H^2 with weak Laplacian equal to L a.e. on Omega. -/
+def HasWeakLaplacian (Ω : Set E2) (w L : E2 → ℝ) : Prop :=
+  ∃ (G : Fin 2 → E2 → ℝ) (H : Fin 2 → Fin 2 → E2 → ℝ),
+    HasH1Gradient Ω w G ∧ (∀ i, HasH1Gradient Ω (G i) (H i)) ∧
+    ∀ᵐ x ∂(domainMeasure Ω), L x = ∑ i, H i i x
+
+/-- Time derivative in L^2(Omega) at t. -/
+def HasL2TimeDeriv (Ω : Set E2) (u : ℝ → E2 → ℝ) (ut : E2 → ℝ) (t : ℝ) : Prop :=
+  Tendsto (fun s =&gt; eLpNorm (fun x =&gt; (s - t)⁻¹ * (u s x - u t x) - ut x) 2 (domainMeasure Ω))
+    (𝓝[≠] t) (𝓝 0)
+
+def L2RightContAtZero (Ω : Set E2) (u : ℝ → E2 → ℝ) : Prop :=
+  Tendsto (fun s =&gt; eLpNorm (fun x =&gt; u s x - u 0 x) 2 (domainMeasure Ω)) (𝓝[&gt;] 0) (𝓝 0)
+
+/-- (10.1): u_t - Δu = f in Omega x R_+, u = 0 on Gamma (H^1_0), u(.,0) = v; ut is u_t. -/
+def IsSolution10_1 (Ω : Set E2) (f : ℝ → E2 → ℝ) (v : E2 → ℝ) (u ut : ℝ → E2 → ℝ) : Prop :=
+  (∀ t &gt; 0, HasL2TimeDeriv Ω u (ut t) t ∧ InH10Closure Ω (u t) ∧
+    HasWeakLaplacian Ω (u t) (fun x =&gt; ut t x - f t x)) ∧
+  (∀ x ∈ Ω, u 0 x = v x) ∧ L2RightContAtZero Ω u
+
+/-- (10.3): (u_{h,t},χ) + a(u_h,χ) = (f,χ) for all χ ∈ S_h, t &gt; 0; u_h(0) = v_h;
+a(v,w) = ∫ ∇v·∇w with weak gradients. -/
+def IsSemidiscrete10_3 (Ω : Set E2) (T : Finset Tri) (f : ℝ → E2 → ℝ) (vh : E2 → ℝ)
+    (uh uht : ℝ → E2 → ℝ) : Prop :=
+  (∀ t ≥ 0, InSh Ω T (uh t)) ∧ (∀ x ∈ Ω, uh 0 x = vh x) ∧ L2RightContAtZero Ω uh ∧
+  ∀ t &gt; 0, HasL2TimeDeriv Ω uh (uht t) t ∧
+    ∀ χ, InSh Ω T χ → ∃ (G Gχ : Fin 2 → E2 → ℝ),
+      HasH1Gradient Ω (uh t) G ∧ HasH1Gradient Ω χ Gχ ∧
+      (∫ x in Ω, uht t x * χ x) + (∫ x in Ω, ∑ i, G i x * Gχ i x) = ∫ x in Ω, f t x * χ x
+
+/-- Theorem 10.1 (Larsson–Thomée). C is independent of h (may depend on Omega and the family).
+Norms are ENNReal-valued so that a missing H^2 regularity gives ⊤ rather than a Lean junk value. -/
+theorem thm_10_1 (Ω : Set E2) (hΩ : IsBddConvexSmoothDomain Ω)
+    (T : ℝ → Finset Tri) (hT : IsAdmissibleFamily Ω T) :
+    ∃ C : ℝ, ∀ h ∈ Set.Ioo (0:ℝ) 1, ∀ (f : ℝ → E2 → ℝ) (v vh : E2 → ℝ)
+      (u ut uh uht : ℝ → E2 → ℝ),
+      InSh Ω (T h) vh → IsSolution10_1 Ω f v u ut → IsSemidiscrete10_3 Ω (T h) f vh uh uht →
+      ∀ t ≥ 0, eLpNorm (fun x =&gt; uh t x - u t x) 2 (domainMeasure Ω) ≤
+        eLpNorm (fun x =&gt; vh x - v x) 2 (domainMeasure Ω) +
+        ENNReal.ofReal (C * h ^ 2) * (h2Norm Ω v + ∫⁻ s in Set.Ioc 0 t, h2Norm Ω (ut s)) := by
+  sorry
+
+end PDETextbook.LarssonThomee.Thm10_1
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The estimate separates the supplied discrete initial value from the regularity contribution of the continuous solution.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../larsson-thomee--thm-5-2/">Second-order L2 error for interval finite elements →</a><a href="../larsson-thomee--thm-13-3/">Semidiscrete finite elements for interval transport →</a><a href="../larsson-thomee--thm-10-2/">H1 error of semidiscrete heat finite elements →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../larsson-thomee--thm-9-6/"><span class="small-caps">Previous statement</span>Implicit Dirichlet heat error on an interval →</a><a href="../larsson-thomee--thm-10-2/"><span class="small-caps">Next statement</span>H1 error of semidiscrete heat finite elements →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

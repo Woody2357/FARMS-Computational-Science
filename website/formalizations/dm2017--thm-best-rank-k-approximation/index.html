@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimality of truncated SVD · FARMS</title><meta name="description" content="SVD truncation attains the optimal rank-k error in spectral and Frobenius norms.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Optimality of truncated SVD · FARMS"><meta property="og:description" content="SVD truncation attains the optimal rank-k error in spectral and Frobenius norms."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← ALL STATEMENTS</a>
+<div class="detail-heading"><span class="badge accepted">Accepted</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Optimality of truncated SVD</h1><p class="lead">SVD truncation attains the optimal rank-k error in spectral and Frobenius norms.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/1712.08880">Drineas &amp; Mahoney ↗</a><br>Source label: thm:best-rank-k-approximation</p>
+<div class="actions"><a class="button" href="../../artifacts/dm2017--thm-best-rank-k-approximation.lean" download>Download Lean file ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Formal statement.</strong> The assumptions and conclusion are explicit; the theorem proof is omitted (<code>sorry</code>).</p></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>SVD truncation attains the optimal rank-k error in spectral and Frobenius norms.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi mathvariant="normal">rank</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mi>k</mi></mrow></munder><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><mi>B</mi><msub><mi mathvariant="normal">∥</mi><mn>2</mn></msub><mo>=</mo><msub><mi>σ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo separator="true">,</mo><mspace width="2em"/><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi mathvariant="normal">rank</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mi>k</mi></mrow></munder><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><mi>B</mi><msubsup><mi mathvariant="normal">∥</mi><mi>F</mi><mn>2</mn></msubsup><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>&gt;</mo><mi>k</mi></mrow></munder><msubsup><mi>σ</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\min_{\operatorname{rank}(B)=k}\|A-B\|_2=\sigma_{k+1},\qquad \min_{\operatorname{rank}(B)=k}\|A-B\|_F^2=\sum_{j&gt;k}\sigma_j^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.716em;vertical-align:-0.966em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.309em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mord mathrm mtight">rank</span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mclose mtight">)</span><span class="mrel mtight">=</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.966em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.716em;vertical-align:-0.966em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.309em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mord mathrm mtight">rank</span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mclose mtight">)</span><span class="mrel mtight">=</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.966em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord"><span class="mord">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">F</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4882em;vertical-align:-1.4382em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span><span class="mrel mtight">&gt;</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4382em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A has a specified thin SVD and k is strictly smaller than its rank.</li></ul>
+<h3>Source</h3><p class="small">Drineas &amp; Mahoney. Lectures on randomized numerical linear algebra.</p><p class="small">Source label: thm:best-rank-k-approximation</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem best_rank_k_approximation {m n ρ : ℕ} (A : Matrix (Fin m) (Fin n) ℝ)
+    (U : Matrix (Fin m) (Fin ρ) ℝ) (σ : Fin ρ → ℝ) (V : Matrix (Fin n) (Fin ρ) ℝ)
+    (hSVD : IsThinSVD A U σ V) (hρ : A.rank = ρ) (k : ℕ) (hk : k &lt; ρ) :
+    (IsLeast {x : ℝ | ∃ B : Matrix (Fin m) (Fin n) ℝ, B.rank = k ∧ x = ‖A - B‖}
+        (σ ⟨k, hk⟩) ∧
+      ‖A - truncatedSVD U σ V k‖ = σ ⟨k, hk⟩) ∧
+    (IsLeast {x : ℝ | ∃ B : Matrix (Fin m) (Fin n) ℝ, B.rank = k ∧ x = frobeniusNormSq (A - B)}
+        (∑ j ∈ Finset.univ.filter (fun j : Fin ρ =&gt; k ≤ j.val), σ j ^ 2) ∧
+      frobeniusNormSq (A - truncatedSVD U σ V k) =
+        ∑ j ∈ Finset.univ.filter (fun j : Fin ρ =&gt; k ≤ j.val), σ j ^ 2) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+import RNLAPhaseB.Complexity
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.DM2017BestRankK
+
+/-- Thin SVD `A = U Σ Vᵀ` of `A ∈ ℝ^{m×n}` with `ρ = rank(A)`.
+`U ∈ ℝ^{m×ρ}` and `V ∈ ℝ^{n×ρ}` have orthonormal columns. `Σ = diag(σ₁,…,σ_ρ)` is
+`ρ × ρ` with `σ₁ ≥ … ≥ σ_ρ &gt; 0`, and index `i : Fin ρ` stands for `σ_{i+1}`.
+The source&#x27;s Linear Algebra section (book.md:105) takes the basic operations of transposition
+and matrix multiplication as known. They are realized here by Mathlib&#x27;s `ᵀ` and `*`. -/
+def IsThinSVD {m n ρ : ℕ} (A : Matrix (Fin m) (Fin n) ℝ)
+    (U : Matrix (Fin m) (Fin ρ) ℝ) (σ : Fin ρ → ℝ) (V : Matrix (Fin n) (Fin ρ) ℝ) : Prop :=
+  OrthonormalColumns U ∧ OrthonormalColumns V ∧ Antitone σ ∧ (∀ i, 0 &lt; σ i) ∧
+    A = U * Matrix.diagonal σ * Vᵀ
+
+/-- `A_k = ∑_{i=1}^k σ_i u_i v_iᵀ = U_k Σ_k V_kᵀ`, where `u_i`, `v_i` are the columns of
+`U`, `V`. In 0-based indexing these are the indices `i` with `i.val &lt; k`.
+The outer product `u_i v_iᵀ` is one of the basic operations assumed by the source&#x27;s Linear Algebra
+section (book.md:105). It is realized by `Matrix.vecMulVec`, whose `(a,b)` entry is
+`u_i a * v_i b`. -/
+noncomputable def truncatedSVD {m n ρ : ℕ} (U : Matrix (Fin m) (Fin ρ) ℝ) (σ : Fin ρ → ℝ)
+    (V : Matrix (Fin n) (Fin ρ) ℝ) (k : ℕ) : Matrix (Fin m) (Fin n) ℝ :=
+  ∑ i ∈ Finset.univ.filter (fun i : Fin ρ =&gt; i.val &lt; k),
+    σ i • Matrix.vecMulVec (fun a =&gt; U a i) (fun b =&gt; V b i)
+
+/-- The squared Frobenius norm `‖M‖_F^2 = ∑_{i,j} M_{ij}^2`. -/
+def frobeniusNormSq {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) : ℝ :=
+  ∑ i, ∑ j, M i j ^ 2
+
+/-- Best rank-k approximation (Eckart–Young–Mirsky), as stated in dm2017.
+Let `A = UΣVᵀ` be the thin SVD of `A`, with `k &lt; rank(A) = ρ` an integer.
+The first part is `σ_{k+1} = min_{rank(B)=k} ‖A - B‖₂ = ‖A - A_k‖₂`.
+The second part is `∑_{j=k+1}^ρ σ_j² = min_{rank(B)=k} ‖A - B‖_F² = ‖A - A_k‖_F²`.
+Here `‖·‖` is the spectral (ℓ₂ operator) norm. `σ_{k+1}` is `σ ⟨k, hk⟩`, and the tail
+sum runs over the 0-based indices `j` with `k ≤ j.val`. -/
+theorem best_rank_k_approximation {m n ρ : ℕ} (A : Matrix (Fin m) (Fin n) ℝ)
+    (U : Matrix (Fin m) (Fin ρ) ℝ) (σ : Fin ρ → ℝ) (V : Matrix (Fin n) (Fin ρ) ℝ)
+    (hSVD : IsThinSVD A U σ V) (hρ : A.rank = ρ) (k : ℕ) (hk : k &lt; ρ) :
+    (IsLeast {x : ℝ | ∃ B : Matrix (Fin m) (Fin n) ℝ, B.rank = k ∧ x = ‖A - B‖}
+        (σ ⟨k, hk⟩) ∧
+      ‖A - truncatedSVD U σ V k‖ = σ ⟨k, hk⟩) ∧
+    (IsLeast {x : ℝ | ∃ B : Matrix (Fin m) (Fin n) ℝ, B.rank = k ∧ x = frobeniusNormSq (A - B)}
+        (∑ j ∈ Finset.univ.filter (fun j : Fin ρ =&gt; k ≤ j.val), σ j ^ 2) ∧
+      frobeniusNormSq (A - truncatedSVD U σ V k) =
+        ∑ j ∈ Finset.univ.filter (fun j : Fin ρ =&gt; k ≤ j.val), σ j ^ 2) := by
+  sorry
+
+end RNLAPhaseB.DM2017BestRankK
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The source minimizes over matrices of rank exactly k. The Lean statement preserves this domain and uses IsLeast to express attainment.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../dm2017--lem-projected-rank-k-error/">Error decomposition for a sampled low-rank approximation →</a><a href="../hmt2011--thm-avg-frob-error-gauss/">Expected Frobenius error of Gaussian rangefinding →</a><a href="../hmt2011--lem-convert-id/">Error bound for SVD via row extraction →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"><a href="../dm2017--def-cumulative-distribution-function/"><span class="small-caps">Next statement</span>Cumulative distribution function →</a></nav><a class="back-to-list" href="../">← Back to all statements</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>
