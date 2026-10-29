@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Make the mathematics reusable.</title>
+  <desc id="desc">FARMS connects source context, faithful formal statements and computational guarantees.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f4f5ea"/><stop offset="1" stop-color="#e3ecdf"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#174d43" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#paper)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <circle cx="1120" cy="18" r="152" fill="none" stroke="#174d43" stroke-opacity=".09"/>
+  <circle cx="1120" cy="18" r="117" fill="none" stroke="#174d43" stroke-opacity=".09"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#173c32">Make the mathematics <tspan font-style="italic">reusable.</tspan></text>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+    <rect x="64" y="103" width="310" height="92" rx="8" fill="#ffffff" fill-opacity=".75" stroke="#c3d1bf"/>
+    <text x="219" y="137" font-size="19" font-weight="bold" fill="#174d43">Source context</text>
+    <text x="219" y="169" font-size="15" fill="#546356">Objects · assumptions · algorithms</text>
+    <path d="M390 149h32m-8-8 8 8-8 8" stroke="#779077" stroke-width="2" fill="none"/>
+    <rect x="445" y="103" width="310" height="92" rx="8" fill="#174d43"/>
+    <text x="600" y="137" font-size="19" font-weight="bold" fill="#ffffff">Faithful formal statements</text>
+    <text x="600" y="169" font-size="15" fill="#d9e8d5">Explicit conditions · source alignment</text>
+    <path d="M771 149h32m-8-8 8 8-8 8" stroke="#779077" stroke-width="2" fill="none"/>
+    <rect x="826" y="103" width="310" height="92" rx="8" fill="#ffffff" fill-opacity=".75" stroke="#c3d1bf"/>
+    <text x="981" y="137" font-size="19" font-weight="bold" fill="#174d43">Computational use</text>
+    <text x="981" y="169" font-size="15" fill="#546356">Accuracy · applicability · guarantees</text>
+    <text x="600" y="233" font-size="12" letter-spacing="2.5" fill="#5f725d">FROM MATHEMATICAL LITERATURE TO SCIENTIFIC COMPUTING</text>
+  </g>
+</svg>
