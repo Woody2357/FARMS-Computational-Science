@@ -9,6 +9,9 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Reader-facing statement and source-defect presentation. */
+.site-header nav a.project-link{color:var(--green);font-weight:650}
+.hero-explore{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:12px}
+@media(min-width:761px) and (max-width:900px){.header-inner{flex-wrap:wrap;gap:0;padding-top:12px}.site-header nav{flex-basis:100%;overflow-x:auto;white-space:nowrap}.site-header nav a{padding:12px 0}}
 .collection-intro{font-size:13px;color:var(--muted)}
 .notice.source-defect{background:var(--amber-bg);border-left-color:var(--amber);color:#66491f}
 .bibliography strong{font-weight:600}

@@ -12,7 +12,7 @@ University of Maryland, College Park · The University of Tennessee, Knoxville
 
 <sup>✉</sup> Corresponding author
 
-**[🌐 Project Website](https://woody2357.github.io/FARMS-Computational-Science/)** &nbsp; · &nbsp; **[∑ Formalizations](https://woody2357.github.io/FARMS-Computational-Science/formalizations/)** &nbsp; · &nbsp; **[↗ Applications](https://woody2357.github.io/FARMS-Computational-Science/#applications)** &nbsp; · &nbsp; **[❞ Citation](#citation)**
+**[📄 Paper](https://arxiv.org/abs/2610.40560)** &nbsp; · &nbsp; **[🌐 Project Website](https://woody2357.github.io/FARMS-Computational-Science/)** &nbsp; · &nbsp; **[❞ Citation](#citation)**
 
 <img src="website/assets/research-banner.svg" width="100%" alt="Make the mathematics reusable. FARMS connects source context, faithful formal statements and computational use.">
 
@@ -95,15 +95,15 @@ This **source defect is excluded from the accepted formalizations**. The case pr
 
 ## Citation
 
-arXiv: `ARXIV_ID` (placeholder)
+[arXiv:2610.40560](https://arxiv.org/abs/2610.40560)
 
 ```bibtex
 @misc{farms,
-  title = {A Verifiable Foundation for Automated Computational Science},
+  title = {{FARMS}: A Verifiable Foundation for Automated Computational Science},
   author = {Wu, Di and Liang, Ling and Yang, Haizhao},
   archivePrefix = {arXiv},
-  eprint = {ARXIV_ID},
-  url = {https://arxiv.org/abs/ARXIV_ID}
+  eprint = {2610.40560},
+  url = {https://arxiv.org/abs/2610.40560}
 }
 ```
 
