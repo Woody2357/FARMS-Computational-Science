@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expected spectral error of randomized Nyström approximation · FARMS</title><meta name="description" content="The source relates Nyström approximation error to the eigenvalue tail of a positive semidefinite matrix.">
+<meta name="theme-color" content="#f6f5ef"><meta property="og:title" content="Expected spectral error of randomized Nyström approximation · FARMS"><meta property="og:description" content="The source relates Nyström approximation error to the eigenvalue tail of a positive semidefinite matrix."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../" aria-label="FARMS home"><img src="../../assets/mark.svg" width="30" height="30" alt="">FARMS<span> / Computational Science</span></a><nav aria-label="Main navigation"><a class="project-link" href="https://arxiv.org/abs/2610.40560">Paper ↗</a><a class="project-link" href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub ↗</a><a href="../../">Overview</a><a href="../../#method">Method</a><a href="../../#applications">Applications</a><a href="../../formalizations/" aria-current="page">Formalizations</a><a href="../../resources/">References</a></nav></div></header>
+<main id="main"><section class="container detail-intro"><a class="eyebrow back-to-list" href="../">← SOURCE DIAGNOSTICS</a>
+<div class="detail-heading"><span class="badge warning">Not accepted · Source inconsistency</span><span class="small">Theorem · Statement with omitted proof</span></div>
+<h1>Expected spectral error of randomized Nyström approximation</h1><p class="lead">The source relates Nyström approximation error to the eigenvalue tail of a positive semidefinite matrix.</p>
+<p class="source-line"><a href="https://arxiv.org/abs/2002.01387">Martinsson &amp; Tropp ↗</a><br>Source label: Theorem rand-nys</p>
+<div class="actions"><a class="button" href="../../cases/mt2020--thm-rand-nys/source-claim.lean" download>Download source claim ↓</a><button class="button secondary" type="button" data-copy-link>Copy page link</button></div><p class="copy-status small" role="status" aria-live="polite"></p></section>
+<div class="container"><p class="notice"><strong>Source claim with omitted proof.</strong> This declaration preserves the source as written. The confirmed source inconsistency excludes it from the accepted collection; compilation does not establish the claim.</p><aside class="notice source-defect"><strong>Source inconsistency.</strong> The allowed range includes ℓ = k + 1, where the denominator ℓ−k−1 vanishes. The source bound is undefined there in ordinary arithmetic. Lean’s totalized real division makes the fraction zero, which does not justify the resulting stronger bound.</aside></div>
+<div class="container comparison"><section class="math-panel" aria-labelledby="math-title"><p class="eyebrow">01 / MATHEMATICAL STATEMENT</p>
+<h2 id="math-title">Meaning & conditions</h2><p class="editorial-label">Mathematical summary</p><p>The source relates Nyström approximation error to the eigenvalue tail of a positive semidefinite matrix.</p><div class="formula math-display" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="double-struck">E</mi><mi mathvariant="normal">∥</mi><mi>A</mi><mo>−</mo><msub><mover accent="true"><mi>A</mi><mo stretchy="true">^</mo></mover><mi>k</mi></msub><mi mathvariant="normal">∥</mi><mo>≤</mo><msub><mi>λ</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mfrac><mi>k</mi><mrow><mi mathvariant="normal">ℓ</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munder><mo>∑</mo><mrow><mi>j</mi><mo>&gt;</mo><mi>k</mi></mrow></munder><msub><mi>λ</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\mathbb E\|A-\widehat A_k\|\le\lambda_{k+1}+\frac{k}{\ell-k-1}\sum_{j&gt;k}\lambda_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbb">E</span><span class="mord">∥</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1733em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9233em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">A</span></span><span class="svg-align" style="width:calc(100% - 0.2778em);margin-left:0.2778em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.24em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.24em" viewBox="0 0 1062 239" preserveAspectRatio="none"><path d="M529 0h5l519 115c5 1 9 5 9 10 0 1-1 2-1 3l-4 22
+c-1 5-5 9-11 9h-2L532 67 19 159h-2c-5 0-9-4-11-9l-5-22c-1-6 2-12 8-13z"/></svg></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9028em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.8097em;vertical-align:-1.4382em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">ℓ</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span><span class="mrel mtight">&gt;</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4382em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3>Assumptions & context</h3><ul><li>A is real or complex positive semidefinite, 1 ≤ k &lt; ℓ ≤ n, and Ω is standard normal. The output is a best rank-k Frobenius truncation of the Nyström matrix.</li></ul>
+<h3>Source</h3><p class="small">Martinsson &amp; Tropp. Randomized numerical linear algebra: Foundations and algorithms.</p><p class="small">Source label: Theorem rand-nys</p></section>
+<section class="lean-panel" aria-labelledby="lean-title"><div class="code-heading"><div><p class="eyebrow">02 / LEAN REPRESENTATION</p><h2 id="lean-title">Formal statement</h2></div><button class="text-button" type="button" data-copy-code>Copy code</button></div>
+<p class="small">Statement with omitted proof. Expand the complete file below to read imports, local definitions and surrounding context.</p>
+<pre tabindex="0"><code id="lean-code">theorem expected_spectral_error_random_nystrom
+    {𝕜 : Type} {Ω : Type*} [RCLike 𝕜] [MeasurableSpace Ω]
+    (hF : 𝕜 = ℝ ∨ 𝕜 = ℂ)
+    (n : ℕ) (A : Matrix (Fin n) (Fin n) 𝕜) (hPSD : IsPSD A)
+    (k ℓ : ℕ) (hk : 1 ≤ k) (hkℓ : k &lt; ℓ) (hℓn : ℓ ≤ n)
+    (P : Measure Ω) (Omega : Ω → Matrix (Fin n) (Fin ℓ) 𝕜)
+    (hOmega : StandardNormalTestMatrix P Omega)
+    (AhatK : Ω → Matrix (Fin n) (Fin n) 𝕜)
+    (hAhatK : ∀ ω,
+      let Y : Matrix (Fin n) (Fin ℓ) 𝕜 := A * Omega ω
+      ∃ G : Matrix (Fin ℓ) (Fin ℓ) 𝕜,
+        IsMoorePenroseInverse ((Omega ω)ᴴ * Y) G ∧
+          BestRankKApproximation k (Y * G * Yᴴ) (AhatK ω)) :
+    (∫ ω, ‖A - AhatK ω‖ ∂P) ≤
+      orderedEigenvalue A ⟨k, lt_of_lt_of_le hkℓ hℓn⟩ +
+        ((k : ℝ) / ((ℓ : ℝ) - (k : ℝ) - 1)) *
+          (∑ j : Fin n,
+            if k ≤ j.val then orderedEigenvalue A j else 0) := by
+  sorry
+</code></pre>
+<details class="full-lean"><summary>Complete Lean file and local definitions</summary><pre tabindex="0"><code>import RNLAPhaseB.B3Base
+
+open MeasureTheory
+open scoped Matrix
+open scoped Matrix.Norms.L2Operator
+open scoped BigOperators
+open scoped ENNReal
+
+namespace RNLAPhaseB.RandomNystrom
+
+/-- Positive semidefiniteness for a real or complex square matrix. -/
+def IsPSD {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) : Prop :=
+  Aᴴ = A ∧
+    ∀ v : Fin n → 𝕜,
+      0 ≤ RCLike.re
+        (∑ i : Fin n, star (v i) * (∑ j : Fin n, A i j * v j))
+
+/-- The Frobenius distance, used to specify the rank truncation. -/
+noncomputable def frobeniusDistance {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (X Y : Matrix (Fin n) (Fin n) 𝕜) : ℝ :=
+  Real.sqrt (∑ i : Fin n, ∑ j : Fin n, ‖X i j - Y i j‖ ^ (2 : ℕ))
+
+/-- A best approximation of rank at most `k` in Frobenius norm. -/
+def BestRankKApproximation {𝕜 : Type*} [RCLike 𝕜] {n : ℕ}
+    (k : ℕ) (X Z : Matrix (Fin n) (Fin n) 𝕜) : Prop :=
+  Matrix.rank Z ≤ k ∧
+    ∀ C : Matrix (Fin n) (Fin n) 𝕜,
+      Matrix.rank C ≤ k →
+        frobeniusDistance X Z ≤ frobeniusDistance X C
+
+/-- The Moore–Penrose conditions specifying the pseudoinverse in the Nyström formula. -/
+def IsMoorePenroseInverse {𝕜 : Type*} [RCLike 𝕜] {ℓ : ℕ}
+    (M G : Matrix (Fin ℓ) (Fin ℓ) 𝕜) : Prop :=
+  M * G * M = M ∧ G * M * G = G ∧
+    (M * G)ᴴ = M * G ∧ (G * M)ᴴ = G * M
+
+/-- Standard normal entries: real standard Gaussians over `ℝ`, and independent
+real and imaginary Gaussians of variance `1/2` over `ℂ`. -/
+noncomputable def StandardNormalTestMatrix {Ω : Type*} {𝕜 : Type} [MeasurableSpace Ω]
+    [RCLike 𝕜] {n ℓ : ℕ} (P : Measure Ω)
+    (Omega : Ω → Matrix (Fin n) (Fin ℓ) 𝕜) : Prop := by
+  classical
+  exact if hR : 𝕜 = ℝ then
+    RNLAPhaseB.StandardGaussianTestMatrix P (fun ω =&gt; hR ▸ Omega ω)
+  else
+    IsProbabilityMeasure P ∧
+      (∀ i : Fin n, ∀ j : Fin ℓ,
+        ProbabilityTheory.HasLaw (fun ω =&gt; RCLike.re (Omega ω i j))
+          (ProbabilityTheory.gaussianReal 0 (1 / 2)) P ∧
+        ProbabilityTheory.HasLaw (fun ω =&gt; RCLike.im (Omega ω i j))
+          (ProbabilityTheory.gaussianReal 0 (1 / 2)) P) ∧
+      ProbabilityTheory.iIndepFun
+        (fun p : (Fin n × Fin ℓ) × Bool =&gt;
+          if p.2 then fun ω =&gt; RCLike.re (Omega ω p.1.1 p.1.2)
+          else fun ω =&gt; RCLike.im (Omega ω p.1.1 p.1.2)) P
+
+/-- The `(j + 1)`st eigenvalue in decreasing order, expressed by the
+Courant–Fischer variational characterization. -/
+noncomputable def orderedEigenvalue {𝕜 : Type} [RCLike 𝕜] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) 𝕜) (j : Fin n) : ℝ :=
+  sSup {r : ℝ | ∃ V : Submodule 𝕜 (Fin n → 𝕜),
+    Module.finrank 𝕜 V = j.val + 1 ∧
+      ∀ v : Fin n → 𝕜, v ∈ V →
+        r * (∑ i : Fin n, ‖v i‖ ^ (2 : ℕ)) ≤
+          RCLike.re
+            (∑ i : Fin n, star (v i) * (∑ h : Fin n, A i h * v h))}
+
+/-- SOURCE WARNING sw1: The source permits `ℓ = k + 1`, making its denominator
+`ℓ − k − 1` zero. Lean&#x27;s real division assigns the resulting `k / 0` the
+value zero; no restriction on `ℓ` has been added.
+SOURCE WARNING sw2: The stated range `1 ≤ k &lt; ℓ ≤ n` likewise includes
+`ℓ = k + 1`, where the displayed fraction is undefined in ordinary arithmetic. -/
+theorem expected_spectral_error_random_nystrom
+    {𝕜 : Type} {Ω : Type*} [RCLike 𝕜] [MeasurableSpace Ω]
+    (hF : 𝕜 = ℝ ∨ 𝕜 = ℂ)
+    (n : ℕ) (A : Matrix (Fin n) (Fin n) 𝕜) (hPSD : IsPSD A)
+    (k ℓ : ℕ) (hk : 1 ≤ k) (hkℓ : k &lt; ℓ) (hℓn : ℓ ≤ n)
+    (P : Measure Ω) (Omega : Ω → Matrix (Fin n) (Fin ℓ) 𝕜)
+    (hOmega : StandardNormalTestMatrix P Omega)
+    (AhatK : Ω → Matrix (Fin n) (Fin n) 𝕜)
+    (hAhatK : ∀ ω,
+      let Y : Matrix (Fin n) (Fin ℓ) 𝕜 := A * Omega ω
+      ∃ G : Matrix (Fin ℓ) (Fin ℓ) 𝕜,
+        IsMoorePenroseInverse ((Omega ω)ᴴ * Y) G ∧
+          BestRankKApproximation k (Y * G * Yᴴ) (AhatK ω)) :
+    (∫ ω, ‖A - AhatK ω‖ ∂P) ≤
+      orderedEigenvalue A ⟨k, lt_of_lt_of_le hkℓ hℓn⟩ +
+        ((k : ℝ) / ((ℓ : ℝ) - (k : ℝ) - 1)) *
+          (∑ j : Fin n,
+            if k ≤ j.val then orderedEigenvalue A j else 0) := by
+  sorry
+
+end RNLAPhaseB.RandomNystrom
+</code></pre></details><p class="copy-status small" role="status" aria-live="polite"></p></section></div>
+<div class="container detail-notes"><section><h2>How to read the formalization</h2><ul><li>The declaration retains 1 ≤ k &lt; ℓ ≤ n. A valid version needs an appropriate oversampling restriction and a separately checked bound.</li><li>The source claim and its Lean representation are preserved for inspection. Compilation with an omitted proof does not resolve the invalid boundary case.</li></ul></section><section class="related"><h2>Related statements</h2><a href="../../formalizations/mt2020--thm-rand-krylov/">Expected eigenvalue error of randomized Krylov iteration →</a><a href="../../formalizations/mt2020--thm-rand-power/">Expected eigenvalue error of randomized power iteration →</a><a href="../../formalizations/hmt2011--thm-main/">Expected spectral error of randomized SVD →</a></section>
+<nav class="statement-navigation" aria-label="Statement navigation"></nav><a class="back-to-list" href="../">← Back to source diagnostics</a></div></main>
+<footer><div class="container footer-inner"><div><a class="wordmark" href="../../">FARMS</a><p>Faithful Alignment and Representation<br>of Mathematical Statements</p></div><div><p>Di Wu · Ling Liang · Haizhao Yang*</p><p>University of Maryland, College Park<br>The University of Tennessee, Knoxville</p><p class="small">* Corresponding author</p></div><div><a href="../../formalizations/">Explore statements ↗</a><a href="../../#results">Research results ↗</a><a href="../../resources/">Mathematical references ↗</a><a href="https://arxiv.org/abs/2610.40560">Read the paper ↗</a><a href="https://github.com/Woody2357/FARMS-Computational-Science">GitHub repository ↗</a></div></div></footer></body></html>

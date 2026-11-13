@@ -28,18 +28,18 @@ University of Maryland, College Park · The University of Tennessee, Knoxville
 
 | Mathematical targets | Sources | Accepted statements | Computational applications |
 | :---: | :---: | :---: | :---: |
-| **171** | **4** | **157** | **2** |
+| **171** | **4** | **154** | **2** |
 
 </div>
 
-The accepted total includes 154 statements without source warnings and 3 with warnings. Mean estimated cost per target ranges from **US $0.85 to $2.29** across sources. Acceptance concerns statement construction and source alignment; the source theorem proofs are omitted.
+Of 171 targets, **154 (90.1%)** meet the final acceptance criteria and **17** are not accepted. Confirmed source inconsistencies are documented and excluded from acceptance. Mean estimated cost per target ranges from **US $0.85 to $2.29** across sources. Acceptance concerns statement construction and source alignment; the source theorem proofs are omitted.
 
 ## From literature to reusable mathematics
 
 <a href="website/assets/fig01-framework.pdf"><img src="website/assets/fig01-framework.png" width="100%" alt="FARMS framework: source preparation recovers mathematical context; formalization, compilation and semantic review produce reusable statements across randomized numerical linear algebra and numerical PDEs."></a>
 
 **① Recover context.** Gather the definitions, assumptions and algorithms needed to interpret a source claim.  
-**② Preserve meaning.** Make the objects and conditions explicit in Lean, and review the representation against the source.  
+**② Preserve meaning.** Make the objects and conditions explicit in Lean, and review the representation against the source. Final acceptance also requires no unresolved review findings or confirmed source inconsistencies.  
 **③ Connect to computation.** Use source premises and checked connecting implications to guide numerical accuracy decisions.
 
 [Explore the method and interactive walkthrough →](https://woody2357.github.io/FARMS-Computational-Science/#method)
@@ -60,13 +60,13 @@ The wave-response library decreases from **24 to 8.375 MiB** under the stated mo
 
 ## Formalizations
 
-Browse **all 157 accepted formalizations** with mathematical summaries, assumptions, source locators, exact Lean declarations, and complete downloadable files. The [Formalization Explorer](https://woody2357.github.io/FARMS-Computational-Science/formalizations/) supports text search and filters by domain, source, and statement type.
+Browse **all 154 accepted formalizations** with mathematical summaries, assumptions, source locators, exact Lean declarations, and complete downloadable files. The [Formalization Explorer](https://woody2357.github.io/FARMS-Computational-Science/formalizations/) supports text search and filters by domain, source, and statement type.
 
 | Mathematical source | Accepted statements |
 | --- | ---: |
-| [Drineas–Mahoney](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=dm2017) | 28 |
-| [Halko–Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=hmt2011) | 32 |
-| [Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=mt2020) | 16 |
+| [Drineas–Mahoney](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=dm2017) | 27 |
+| [Halko–Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=hmt2011) | 31 |
+| [Martinsson–Tropp](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=mt2020) | 15 |
 | [Larsson–Thomée](https://woody2357.github.io/FARMS-Computational-Science/formalizations/?source=larsson_thomee2009) | 81 |
 
 Two statements connect directly to the illustrated applications:
@@ -76,7 +76,7 @@ Two statements connect directly to the illustrated applications:
 | [Restricted singular values of Gaussian matrices](https://woody2357.github.io/FARMS-Computational-Science/formalizations/mt2020--thm-rsv-gauss/) | Martinsson–Tropp | [Statement](website/artifacts/mt2020--thm-rsv-gauss.lean) |
 | [Energy conservation for the wave equation](https://woody2357.github.io/FARMS-Computational-Science/formalizations/larsson-thomee--thm-11-2/) | Larsson–Thomée, Theorem 11.2 | [Statement](website/artifacts/larsson-thomee--thm-11-2.lean) |
 
-The collection distinguishes definitions from theorem statements with omitted proofs (`sorry`). Three accepted results have source warnings, explained on their respective pages. Mathematical formulas and Lean files remain readable without JavaScript.
+The collection distinguishes definitions from theorem statements with omitted proofs (`sorry`). Four claims with confirmed source inconsistencies are retained separately as [source diagnostics](https://woody2357.github.io/FARMS-Computational-Science/cases/), with explanations and downloadable source claims. They are excluded from the accepted collection; the other nonaccepted outcomes include incomplete or unsuccessful formalizations. Mathematical formulas and Lean files remain readable without JavaScript.
 
 ## Why faithfulness matters
 
@@ -89,7 +89,7 @@ The collection distinguishes definitions from theorem statements with omitted pr
 
 The claimed optimality would require **4 ≤ 1**. The source omits the restriction requiring positive sampling probability for every nonzero matrix contribution. Adding that restriction changes the claim's domain.
 
-This **source defect is excluded from the accepted formalizations**. The case preserves the source claim for inspection alongside the counterexample.
+Under the same acceptance rule used throughout the collection, this **confirmed source inconsistency blocks acceptance**. The case preserves the source claim for inspection alongside the counterexample.
 
 [Read the counterexample and its Lean representation →](https://woody2357.github.io/FARMS-Computational-Science/cases/sampling-optimality/)
 

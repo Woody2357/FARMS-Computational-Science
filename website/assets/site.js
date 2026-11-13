@@ -23,7 +23,7 @@ const cases = {
   sampling: [
     ["Source claim: E(p*) ≤ E(q) for every admissible q", "A claim about exact expected error", "This claim is false on the stated probability domain, which allows zero probability on nonzero matrix contributions."],
     ["A = [1, 1], B = [1, −1]ᵀ, c = 1\nE((½, ½)) = 4  >  E((1, 0)) = 1", "A concrete counterexample", "The exact product is zero. Norm-proportional sampling returns ±2, whereas the admissible alternative returns 1. Their squared errors are therefore 4 and 1."],
-    ["qᵢ > 0 whenever A[:,i] B[i,:] ≠ 0", "A missing support condition", "The source omits this restriction. The counterexample disproves the optimality claim as stated. This is a source defect, not an accepted computational guarantee."],
+    ["qᵢ > 0 whenever A[:,i] B[i,:] ≠ 0", "A missing support condition", "The source omits this restriction. The counterexample disproves the optimality claim as stated. Confirmed source inconsistencies block acceptance. The original claim is retained as a diagnostic case."],
   ],
 };
 document.querySelectorAll("[data-case]").forEach((button) => {
